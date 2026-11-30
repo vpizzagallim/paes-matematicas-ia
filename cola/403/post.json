@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Geometría",
+ "tema": "Tangente en contexto: ancho de un río",
+ "gancho": "Medir el río sin cruzarlo 🌊",
+ "enunciado": "Desde un punto $A$ en la orilla del río Biobío se ve un árbol justo enfrente. Se camina <b>30 m</b> por la orilla hasta $B$, desde donde la visual al árbol forma <b>60°</b> con la orilla. ¿Cuál es el ancho del río?",
+ "alternativas": [
+  "15 m",
+  "$10\\sqrt{3}$ m",
+  "60 m",
+  "$30\\sqrt{3}$ m"
+ ],
+ "valores": [
+  "15",
+  "10*sqrt(3)",
+  "60",
+  "30*sqrt(3)"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "El triángulo es rectángulo en $A$. El ancho es el cateto <b>opuesto</b> a 60° y los 30 m son el <b>adyacente</b>.",
+  "$$\\tan 60^\\circ = \\frac{x}{30} \\Rightarrow x = 30\\sqrt{3}$$"
+ ],
+ "trampa": "Dividir en vez de multiplicar, $\\dfrac{30}{\\sqrt{3}}$ (B), o usar coseno y obtener la hipotenusa (C).",
+ "clave": "Tangente = <b>opuesto</b> / <b>adyacente</b>. Recuerda: $\\tan 60^\\circ = \\sqrt{3}$.",
+ "verificacion": "x = symbols('x', positive=True); respuesta = solve(Eq(tan(pi/3), x/30), x)[0]",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Catetos",
+     "$\\tan 60^\\circ = \\dfrac{x}{30}$"
+    ],
+    "voz": "El ancho es opuesto al ángulo de sesenta grados, y los treinta metros son el cateto adyacente: usamos tangente."
+   },
+   {
+    "lineas": [
+     "Despejamos",
+     "$x = 30\\sqrt{3}$"
+    ],
+    "voz": "Tangente de sesenta es raíz de tres. El ancho es treinta raíz de tres metros, unos cincuenta y dos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: treinta raíz de tres metros. Ubica qué lado conoces y cuál buscas respecto del ángulo. Opuesto y adyacente, siempre tangente. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "403"
+}

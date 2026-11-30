@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Geometría",
+ "tema": "Simetría central: el videojuego",
+ "gancho": "Gira el personaje 🎮",
+ "enunciado": "En un videojuego, un personaje está en el punto $P(3, -4)$. Al activar un poder, se traslada a su punto <b>simétrico respecto del origen</b>. ¿Cuáles son las nuevas coordenadas?",
+ "alternativas": [
+  "$(-3, -4)$",
+  "$(-4, 3)$",
+  "$(-3, 4)$",
+  "$(3, 4)$"
+ ],
+ "valores": [
+  "-3-4*I",
+  "-4+3*I",
+  "-3+4*I",
+  "3+4*I"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "La simetría respecto del origen cambia el signo de <b>ambas</b> coordenadas: $$(x, y) \\to (-x, -y)$$",
+  "Se aplica: $$(3, -4) \\to (-3, 4)$$"
+ ],
+ "trampa": "Reflejar solo respecto del eje Y (A) o del eje X (D).",
+ "clave": "Simetría central en el origen = rotación de $180^\\circ$: $(x, y) \\to (-x, -y)$.",
+ "verificacion": "x, y = 3, -4; respuesta = -x + I*(-y)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Simetría con el origen",
+     "$(x, y) \\to (-x, -y)$"
+    ],
+    "voz": "La simetría respecto del origen cambia el signo de las dos coordenadas."
+   },
+   {
+    "lineas": [
+     "Aplicamos",
+     "$(3, -4) \\to (-3, 4)$"
+    ],
+    "voz": "Tres pasa a menos tres, y menos cuatro pasa a cuatro."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: el punto menos tres, cuatro. Simetría central es lo mismo que girar en ciento ochenta grados. Si cambias un solo signo, solo reflejaste en un eje. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "406"
+}

@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Probabilidad y estadística",
+ "tema": "Probabilidad sin reposición: dulces",
+ "gancho": "Dos dulces al azar 🍬",
+ "enunciado": "Una bolsa tiene <b>5 dulces de frutilla</b> y <b>3 de menta</b>. Se sacan <b>2 dulces</b> al azar, uno tras otro y <b>sin devolverlos</b>. ¿Cuál es la probabilidad de que ambos sean de frutilla?",
+ "alternativas": [
+  "$\\dfrac{25}{64}$",
+  "$\\dfrac{5}{14}$",
+  "$\\dfrac{5}{16}$",
+  "$\\dfrac{4}{7}$"
+ ],
+ "valores": [
+  "25/64",
+  "5/14",
+  "5/16",
+  "4/7"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "Primer dulce de frutilla: $$\\frac{5}{8}$$",
+  "Queda 1 dulce menos de frutilla y 1 menos en total: $$\\frac{5}{8} \\cdot \\frac{4}{7} = \\frac{20}{56} = \\frac{5}{14}$$"
+ ],
+ "trampa": "Calcular como si se devolviera el dulce, $\\left(\\dfrac{5}{8}\\right)^2$ (A), o no restar el total, $\\dfrac{5}{8} \\cdot \\dfrac{4}{8}$ (C).",
+ "clave": "Sin reposición, la segunda extracción cambia: se restan uno del grupo <b>y</b> uno del total.",
+ "verificacion": "fr, men = 5, 3; respuesta = Rational(fr, fr + men)*Rational(fr - 1, fr + men - 1)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Primera extracción",
+     "$\\dfrac{5}{8}$"
+    ],
+    "voz": "Al principio hay cinco de frutilla en ocho dulces."
+   },
+   {
+    "lineas": [
+     "Segunda, sin devolver",
+     "$\\dfrac{5}{8} \\cdot \\dfrac{4}{7} = \\dfrac{5}{14}$"
+    ],
+    "voz": "Ahora quedan cuatro de frutilla en siete. Cinco octavos por cuatro séptimos: cinco catorceavos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: cinco catorceavos. Si no se devuelve, baja el numerador y también el denominador. Si olvidas uno de los dos, caes en una alternativa trampa. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "439"
+}

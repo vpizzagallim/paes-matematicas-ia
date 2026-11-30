@@ -1,0 +1,84 @@
+{
+ "formato": "sketch",
+ "musica": "payaso",
+ "texto_post": "Benja tiene 3 poleras, 2 bermudas y 2 pares de zapatillas 👕🩳👟 ¿Cuántas tenidas distintas puede armar? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Combinatoria #Verano",
+ "escenas": [
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "nervioso",
+   "entrada": "caminando",
+   "voz": "No tengo nada que ponerme para el paseo.",
+   "efecto": "tictac"
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "sorpresa",
+   "cartel": "👕 3 poleras · 🩳 2 bermudas<br>👟 2 pares de zapatillas",
+   "tam": 60,
+   "efecto": "redoble",
+   "t_cartel": 0.1,
+   "dur_min": 2.4
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "feliz",
+   "voz": "Bueno… quizás sí tengo algo.",
+   "efecto": "boing",
+   "t_efecto": 0.3
+  },
+  {
+   "fondo": "aula",
+   "personaje": "profe",
+   "expresion": "feliz",
+   "entrada": "derecha",
+   "cartel": "¿Lo sacas en 15 segundos? 🧠",
+   "t_cartel": 0.9,
+   "y_cartel": 700,
+   "voz": "A ver, Benja: ¿cuántas tenidas distintas puedes armar?"
+  }
+ ],
+ "problema": {
+  "nivel": "M1",
+  "enunciado": "Benja tiene <b>3 poleras</b>, <b>2 bermudas</b> y <b>2 pares de zapatillas</b>. Si una tenida lleva una prenda de cada tipo, ¿cuántas tenidas <b>distintas</b> puede armar?",
+  "alternativas": [
+   "12",
+   "7",
+   "6",
+   "24"
+  ],
+  "valores": [
+   "12",
+   "7",
+   "6",
+   "24"
+  ],
+  "correcta": 0,
+  "verificacion": "import itertools\nrespuesta = Integer(len(list(itertools.product(range(3), range(2), range(2)))))",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Una elección por tipo",
+      "$3 \\cdot 2 \\cdot 2$"
+     ],
+     "voz": "Elige una polera, una bermuda y unas zapatillas: cada elección se combina con todas las demás."
+    },
+    {
+     "lineas": [
+      "Principio multiplicativo",
+      "$3 \\cdot 2 \\cdot 2 = 12$"
+     ],
+     "voz": "Tres por dos por dos: doce tenidas distintas."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta es la a: doce tenidas. Las opciones se multiplican, no se suman."
+   }
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-19"
+}

@@ -1,0 +1,1205 @@
+[
+ {
+  "formato": "sketch",
+  "musica": "payaso",
+  "texto_post": "Benja declaró vacaciones y durmió 14 horas seguidas 😴🛌 ¿Qué fracción del día pasó durmiendo? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Vacaciones #Fracciones",
+  "escenas": [
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "feliz",
+    "entrada": "caminando",
+    "voz": "¡Se acabaron las clases! Hoy duermo todo lo que quiera.",
+    "efecto": "boing",
+    "t_efecto": 0.75
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "sorpresa",
+    "cartel": "😴 Se acostó a las 2:00<br>Despertó a las 16:00",
+    "efecto": "bocina",
+    "t_cartel": 0.1,
+    "sacudir": true,
+    "dur_min": 2.4
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "nervioso",
+    "voz": "¿Por qué está oscureciendo? ¡Si recién desayuné!",
+    "efecto": "trombon"
+   },
+   {
+    "fondo": "aula",
+    "personaje": "profe",
+    "expresion": "feliz",
+    "entrada": "derecha",
+    "cartel": "¿Lo sacas en 15 segundos? 🧠",
+    "t_cartel": 0.9,
+    "y_cartel": 700,
+    "voz": "Benja, al menos dime qué parte del día te pasaste durmiendo."
+   }
+  ],
+  "problema": {
+   "nivel": "M1",
+   "enunciado": "Benja se acuesta a las <b>2:00</b> y despierta a las <b>16:00</b> del mismo día. ¿Qué <b>fracción del día</b> (24 horas) pasó durmiendo?",
+   "alternativas": [
+    "$\\dfrac{7}{12}$",
+    "$\\dfrac{7}{50}$",
+    "$\\dfrac{5}{12}$",
+    "$\\dfrac{2}{3}$"
+   ],
+   "valores": [
+    "7/12",
+    "7/50",
+    "5/12",
+    "2/3"
+   ],
+   "correcta": 0,
+   "verificacion": "horas = 16 - 2; respuesta = Rational(horas, 24)",
+   "pizarra": {
+    "pasos": [
+     {
+      "lineas": [
+       "Horas durmiendo",
+       "$16 - 2 = 14 \\text{ h}$"
+      ],
+      "voz": "De las dos a las dieciséis horas hay catorce horas."
+     },
+     {
+      "lineas": [
+       "Fracción del día",
+       "$\\dfrac{14}{24} = \\dfrac{7}{12}$"
+      ],
+      "voz": "Catorce de veinticuatro horas, simplificado, son siete doceavos."
+     }
+    ],
+    "cierre": {
+     "voz": "La respuesta es la a: siete doceavos. Más de la mitad del día, Benja."
+    }
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-01"
+ },
+ {
+  "formato": "dato",
+  "musica": "rock",
+  "texto_post": "💡 Propiedades de potencias en 30 segundos ⚡ Multiplicar, potencia de potencia y exponente cero. Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Potencias #TipsPAES",
+  "pizarra_dato": {
+   "cartel": "💡 DATO PAES",
+   "subtitulo": "3 reglas de potencias",
+   "intro_voz": "Dato PAES: tres reglas de potencias que tienes que dominar.",
+   "titulo": "Potencias",
+   "pasos": [
+    {
+     "lineas": [
+      "Misma base, se multiplican",
+      "$a^m \\cdot a^n = a^{m+n}$"
+     ],
+     "voz": "Si multiplicas potencias de igual base, los exponentes se suman. Dos al cubo por dos a la cuarta es dos a la siete."
+    },
+    {
+     "lineas": [
+      "Potencia de una potencia",
+      "$(a^m)^n = a^{m \\cdot n}$"
+     ],
+     "voz": "Si elevas una potencia a otra, los exponentes se multiplican."
+    },
+    {
+     "lineas": [
+      "Exponente cero",
+      "$a^0 = 1 \\quad (a \\neq 0)$"
+     ],
+     "voz": "Y cualquier número distinto de cero elevado a cero da uno."
+    }
+   ],
+   "remate": "Sumar · Multiplicar · Uno",
+   "cierre": {
+    "voz": "Multiplicar potencias suma exponentes; potencia de potencia los multiplica. Guárdalo."
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-02"
+ },
+ {
+  "formato": "sketch",
+  "musica": "payaso",
+  "texto_post": "Amigo secreto con tope de $5.000 🎁 Benja encontró el regalo perfecto… a $6.490 😱 ¿Le alcanza con el 30% de descuento? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #AmigoSecreto #Navidad",
+  "escenas": [
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "feliz",
+    "entrada": "caminando",
+    "voz": "Me tocó la Coni en el amigo secreto. Tope: cinco mil pesos.",
+    "efecto": "boing",
+    "t_efecto": 0.75
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "sorpresa",
+    "cartel": "🎁 Regalo perfecto: $6.490<br>🔥 30% de descuento",
+    "efecto": "redoble",
+    "t_cartel": 0.1,
+    "dur_min": 2.4
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "nervioso",
+    "voz": "¿Me alcanza o le regalo un chicle?",
+    "efecto": "tictac"
+   },
+   {
+    "fondo": "aula",
+    "personaje": "profe",
+    "expresion": "feliz",
+    "entrada": "derecha",
+    "cartel": "¿Lo sacas en 15 segundos? 🧠",
+    "t_cartel": 0.9,
+    "y_cartel": 700,
+    "voz": "Calcula el descuento, Benja. ¿Cuánto vuelto te queda?"
+   }
+  ],
+  "problema": {
+   "nivel": "M1",
+   "enunciado": "Un regalo cuesta <b>\\$6.490</b> y tiene <b>30% de descuento</b>. Si Benja paga con <b>\\$5.000</b>, ¿cuánto <b>vuelto</b> recibe?",
+   "alternativas": [
+    "\\$457",
+    "\\$3.053",
+    "Le faltan \\$1.490",
+    "\\$543"
+   ],
+   "valores": [
+    "457",
+    "3053",
+    "-1490",
+    "543"
+   ],
+   "correcta": 0,
+   "verificacion": "precio = Rational(6490)*Rational(70, 100); respuesta = 5000 - precio",
+   "pizarra": {
+    "pasos": [
+     {
+      "lineas": [
+       "Precio con descuento",
+       "$6.490 \\cdot 0{,}7 = 4.543$"
+      ],
+      "voz": "Con treinta por ciento de descuento se paga el setenta por ciento: cuatro mil quinientos cuarenta y tres."
+     },
+     {
+      "lineas": [
+       "Vuelto",
+       "$5.000 - 4.543 = 457$"
+      ],
+      "voz": "Cinco mil menos eso: cuatrocientos cincuenta y siete pesos de vuelto."
+     }
+    ],
+    "cierre": {
+     "voz": "La respuesta es la a: cuatrocientos cincuenta y siete pesos. Y alcanza para un chicle de yapa."
+    }
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-03"
+ },
+ {
+  "formato": "dato",
+  "musica": "rock",
+  "texto_post": "💡 La pendiente de una recta con dos puntos, sin enredarte 📈 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #FuncionLineal #TipsPAES",
+  "pizarra_dato": {
+   "cartel": "💡 DATO PAES",
+   "subtitulo": "Pendiente con dos puntos",
+   "intro_voz": "Dato PAES: cómo sacar la pendiente de una recta con dos puntos.",
+   "titulo": "Pendiente",
+   "pasos": [
+    {
+     "lineas": [
+      "Diferencia de y sobre diferencia de x",
+      "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$"
+     ],
+     "voz": "La pendiente es la diferencia de las ye dividida por la diferencia de las equis."
+    },
+    {
+     "lineas": [
+      "Ejemplo: (1, 3) y (4, 9)",
+      "$m = \\dfrac{9 - 3}{4 - 1} = 2$"
+     ],
+     "voz": "Con los puntos uno tres y cuatro nueve: nueve menos tres es seis, cuatro menos uno es tres. Pendiente dos."
+    },
+    {
+     "lineas": [
+      "Mismo orden arriba y abajo"
+     ],
+     "voz": "Ojo: si arriba restas el segundo menos el primero, abajo también."
+    }
+   ],
+   "remate": "Δy sobre Δx",
+   "cierre": {
+    "voz": "Diferencia de las ye sobre diferencia de las equis, siempre en el mismo orden."
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-04"
+ },
+ {
+  "formato": "sketch",
+  "musica": "payaso",
+  "texto_post": "Benja: «Esta temporada me la veo en una tarde» 📺🍿 10 capítulos de 48 minutos… ¿Cuántas horas son? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Series #Vacaciones",
+  "escenas": [
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "feliz",
+    "entrada": "caminando",
+    "voz": "Salió la nueva temporada. Me la veo enterita esta tarde.",
+    "efecto": "boing",
+    "t_efecto": 0.75
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "sorpresa",
+    "cartel": "📺 10 capítulos<br>⏱️ 48 minutos cada uno",
+    "efecto": "bocina",
+    "t_cartel": 0.1,
+    "sacudir": true,
+    "dur_min": 2.4
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "llora",
+    "voz": "Esa tarde va a durar hasta mañana.",
+    "efecto": "trombon"
+   },
+   {
+    "fondo": "aula",
+    "personaje": "profe",
+    "expresion": "feliz",
+    "entrada": "derecha",
+    "cartel": "¿Lo sacas en 15 segundos? 🧠",
+    "t_cartel": 0.9,
+    "y_cartel": 700,
+    "voz": "Pasa los minutos a horas, Benja. ¿Cuánto es en total?"
+   }
+  ],
+  "problema": {
+   "nivel": "M1",
+   "enunciado": "Una temporada tiene <b>10 capítulos</b> de <b>48 minutos</b> cada uno. ¿Cuántas <b>horas</b> dura en total?",
+   "alternativas": [
+    "8 horas",
+    "4,8 horas",
+    "10 horas",
+    "4 horas"
+   ],
+   "valores": [
+    "8",
+    "24/5",
+    "10",
+    "4"
+   ],
+   "correcta": 0,
+   "verificacion": "minutos = 10*48; respuesta = Rational(minutos, 60)",
+   "pizarra": {
+    "pasos": [
+     {
+      "lineas": [
+       "Minutos totales",
+       "$10 \\cdot 48 = 480 \\text{ min}$"
+      ],
+      "voz": "Diez capítulos de cuarenta y ocho minutos: cuatrocientos ochenta minutos."
+     },
+     {
+      "lineas": [
+       "A horas: dividir por 60",
+       "$480 \\div 60 = 8 \\text{ h}$"
+      ],
+      "voz": "Una hora tiene sesenta minutos, no cien. Cuatrocientos ochenta dividido en sesenta: ocho horas."
+     }
+    ],
+    "cierre": {
+     "voz": "La respuesta es la a: ocho horas. Las horas se dividen por sesenta, no por cien."
+    }
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-05"
+ },
+ {
+  "formato": "dato",
+  "musica": "rock",
+  "texto_post": "💡 Tríos pitagóricos: resuelve triángulos rectángulos sin calcular raíces 📐🤯 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Pitagoras #Geometria #TipsPAES",
+  "pizarra_dato": {
+   "cartel": "💡 TRUCO PAES",
+   "subtitulo": "Tríos pitagóricos",
+   "intro_voz": "Truco PAES: tríos pitagóricos para no calcular raíces.",
+   "titulo": "Tríos pitagóricos",
+   "pasos": [
+    {
+     "lineas": [
+      "Los más usados",
+      "$3,4,5 \\quad 5,12,13 \\quad 8,15,17$"
+     ],
+     "voz": "Tres, cuatro, cinco. Cinco, doce, trece. Y ocho, quince, diecisiete. Cumplen Pitágoras con números enteros."
+    },
+    {
+     "lineas": [
+      "Sus múltiplos también",
+      "$6,8,10 \\quad 9,12,15$"
+     ],
+     "voz": "Sus múltiplos también funcionan: seis, ocho, diez, o nueve, doce, quince."
+    },
+    {
+     "lineas": [
+      "Ejemplo: catetos 9 y 12",
+      "$\\text{hipotenusa} = 15$"
+     ],
+     "voz": "Si los catetos miden nueve y doce, es el tres, cuatro, cinco por tres: la hipotenusa mide quince."
+    }
+   ],
+   "remate": "3-4-5 · 5-12-13 · 8-15-17",
+   "cierre": {
+    "voz": "Si reconoces el trío, la respuesta sale al tiro."
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-06"
+ },
+ {
+  "formato": "sketch",
+  "musica": "payaso",
+  "texto_post": "Promo 4x3 en la heladería 🍦☀️ Benja invitó a sus amigos. ¿Cuánto sale cada helado en realidad? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Verano #Helados",
+  "escenas": [
+   {
+    "fondo": "aula",
+    "personaje": "benja",
+    "expresion": "feliz",
+    "entrada": "caminando",
+    "voz": "¡Promo cuatro por tres en helados! Yo invito.",
+    "efecto": "boing",
+    "t_efecto": 0.75
+   },
+   {
+    "fondo": "aula",
+    "personaje": "benja",
+    "expresion": "sorpresa",
+    "cartel": "🍦 $1.800 cada uno<br>Lleva 4, paga 3",
+    "efecto": "redoble",
+    "t_cartel": 0.1,
+    "dur_min": 2.4
+   },
+   {
+    "fondo": "aula",
+    "personaje": "benja",
+    "expresion": "nervioso",
+    "voz": "¿Y cuánto le cobro a cada uno después?",
+    "efecto": "tictac"
+   },
+   {
+    "fondo": "aula",
+    "personaje": "profe",
+    "expresion": "feliz",
+    "entrada": "derecha",
+    "cartel": "¿Lo sacas en 15 segundos? 🧠",
+    "t_cartel": 0.9,
+    "y_cartel": 700,
+    "voz": "Saca el precio por helado, Benja. ¿Cuánto es?"
+   }
+  ],
+  "problema": {
+   "nivel": "M1",
+   "enunciado": "Cada helado cuesta <b>\\$1.800</b> y hay promoción <b>4x3</b>: llevas 4 y pagas 3. Si Benja compra 4, ¿cuánto pagó <b>en promedio por helado</b>?",
+   "alternativas": [
+    "\\$1.350",
+    "\\$1.200",
+    "\\$1.800",
+    "\\$450"
+   ],
+   "valores": [
+    "1350",
+    "1200",
+    "1800",
+    "450"
+   ],
+   "correcta": 0,
+   "verificacion": "total = 3*1800; respuesta = Rational(total, 4)",
+   "pizarra": {
+    "pasos": [
+     {
+      "lineas": [
+       "Lo que paga",
+       "$3 \\cdot 1.800 = 5.400$"
+      ],
+      "voz": "Paga solo tres helados: cinco mil cuatrocientos pesos."
+     },
+     {
+      "lineas": [
+       "Entre los cuatro",
+       "$5.400 \\div 4 = 1.350$"
+      ],
+      "voz": "Pero se lleva cuatro: cinco mil cuatrocientos dividido en cuatro, mil trescientos cincuenta."
+     }
+    ],
+    "cierre": {
+     "voz": "La respuesta es la a: mil trescientos cincuenta pesos. El total se divide por los que te llevas, no por los que pagas."
+    }
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-07"
+ },
+ {
+  "formato": "dato",
+  "musica": "rock",
+  "texto_post": "💡 Subir 10% y después bajar 10% NO te deja igual 😱 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Porcentajes #TipsPAES",
+  "pizarra_dato": {
+   "cartel": "💡 DATO PAES",
+   "subtitulo": "Porcentajes sucesivos",
+   "intro_voz": "Dato PAES: subir diez por ciento y después bajar diez por ciento no te deja igual.",
+   "titulo": "Sucesivos",
+   "pasos": [
+    {
+     "lineas": [
+      "Subir 10%: por 1,1",
+      "$100 \\cdot 1{,}1 = 110$"
+     ],
+     "voz": "Subir un diez por ciento es multiplicar por uno coma uno. Cien pasa a ciento diez."
+    },
+    {
+     "lineas": [
+      "Bajar 10%: por 0,9",
+      "$110 \\cdot 0{,}9 = 99$"
+     ],
+     "voz": "Bajar un diez por ciento es multiplicar por cero coma nueve. Ciento diez pasa a noventa y nueve."
+    },
+    {
+     "lineas": [
+      "Se multiplican los factores",
+      "$1{,}1 \\cdot 0{,}9 = 0{,}99$"
+     ],
+     "voz": "En total se multiplicó por cero coma nueve nueve: bajó un uno por ciento."
+    }
+   ],
+   "remate": "Los % se multiplican",
+   "cierre": {
+    "voz": "Los porcentajes sucesivos se multiplican, no se suman ni se restan."
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-08"
+ },
+ {
+  "formato": "sketch",
+  "musica": "payaso",
+  "texto_post": "Benja empezó a correr en vacaciones 🏃‍♂️💦 Cada día medio kilómetro más. ¿Cuánto corre el día 7? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Verano #Regularidades",
+  "escenas": [
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "feliz",
+    "entrada": "caminando",
+    "voz": "Este verano me pongo en forma. Hoy corro dos kilómetros.",
+    "efecto": "boing",
+    "t_efecto": 0.75
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "sorpresa",
+    "cartel": "🏃 Día 1: 2 km<br>Cada día: +0,5 km",
+    "efecto": "redoble",
+    "t_cartel": 0.1,
+    "dur_min": 2.4
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "llora",
+    "voz": "Llevo tres días y ya no siento las piernas.",
+    "efecto": "trombon",
+    "sacudir": true
+   },
+   {
+    "fondo": "aula",
+    "personaje": "profe",
+    "expresion": "feliz",
+    "entrada": "derecha",
+    "cartel": "¿Lo sacas en 15 segundos? 🧠",
+    "t_cartel": 0.9,
+    "y_cartel": 700,
+    "voz": "Ánimo, Benja. ¿Cuánto tendrías que correr el día siete?"
+   }
+  ],
+  "problema": {
+   "nivel": "M1",
+   "enunciado": "Benja corre <b>2 km</b> el primer día y cada día corre <b>0,5 km más</b> que el anterior. ¿Cuántos kilómetros corre el <b>día 7</b>?",
+   "alternativas": [
+    "5 km",
+    "5,5 km",
+    "3,5 km",
+    "4,5 km"
+   ],
+   "valores": [
+    "5",
+    "11/2",
+    "7/2",
+    "9/2"
+   ],
+   "correcta": 0,
+   "verificacion": "km = Rational(2)\nfor dia in range(2, 8): km += Rational(1, 2)\nrespuesta = km",
+   "pizarra": {
+    "pasos": [
+     {
+      "lineas": [
+       "Aumentos hasta el día 7",
+       "$7 - 1 = 6 \\text{ aumentos}$"
+      ],
+      "voz": "Del día uno al día siete hay seis aumentos, no siete."
+     },
+     {
+      "lineas": [
+       "Sumamos",
+       "$2 + 6 \\cdot 0{,}5 = 5 \\text{ km}$"
+      ],
+      "voz": "Dos kilómetros más seis veces medio kilómetro: cinco kilómetros."
+     }
+    ],
+    "cierre": {
+     "voz": "La respuesta es la a: cinco kilómetros. El primer día no tiene aumento: cuenta bien los saltos."
+    }
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-09"
+ },
+ {
+  "formato": "dato",
+  "musica": "rock",
+  "texto_post": "💡 Fracciones, decimales y porcentajes que tienes que saber de memoria 🧠 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Fracciones #TipsPAES",
+  "pizarra_dato": {
+   "cartel": "💡 DATO PAES",
+   "subtitulo": "Equivalencias clave",
+   "intro_voz": "Dato PAES: equivalencias que te ahorran tiempo en la prueba.",
+   "titulo": "Equivalencias",
+   "pasos": [
+    {
+     "lineas": [
+      "Un cuarto",
+      "$\\dfrac{1}{4} = 0{,}25 = 25\\%$"
+     ],
+     "voz": "Un cuarto es cero coma veinticinco, o sea, veinticinco por ciento."
+    },
+    {
+     "lineas": [
+      "Un quinto",
+      "$\\dfrac{1}{5} = 0{,}2 = 20\\%$"
+     ],
+     "voz": "Un quinto es cero coma dos: veinte por ciento."
+    },
+    {
+     "lineas": [
+      "Un octavo",
+      "$\\dfrac{1}{8} = 0{,}125 = 12{,}5\\%$"
+     ],
+     "voz": "Y un octavo es cero coma uno dos cinco: doce coma cinco por ciento."
+    }
+   ],
+   "remate": "¡Apréndelas! 📌",
+   "cierre": {
+    "voz": "Con estas equivalencias, muchos porcentajes salen de cabeza."
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-10"
+ },
+ {
+  "formato": "sketch",
+  "musica": "payaso",
+  "texto_post": "Benja trabaja de empaque en el súper para comprarse un celular 📱🛒 ¿Cuántos turnos le faltan? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #TrabajoDeVerano #Porcentajes",
+  "escenas": [
+   {
+    "fondo": "aula",
+    "personaje": "benja",
+    "expresion": "feliz",
+    "entrada": "caminando",
+    "voz": "Conseguí pega de empaque en el súper. ¡Celular nuevo, allá voy!",
+    "efecto": "boing",
+    "t_efecto": 0.75
+   },
+   {
+    "fondo": "aula",
+    "personaje": "benja",
+    "expresion": "sorpresa",
+    "cartel": "📱 Celular: $90.000<br>💰 Ya tiene el 30%",
+    "efecto": "redoble",
+    "t_cartel": 0.1,
+    "dur_min": 2.4
+   },
+   {
+    "fondo": "aula",
+    "personaje": "benja",
+    "expresion": "nervioso",
+    "voz": "Saco tres mil quinientos en propinas por turno. ¿Cuántos turnos me faltan?",
+    "efecto": "tictac"
+   },
+   {
+    "fondo": "aula",
+    "personaje": "profe",
+    "expresion": "feliz",
+    "entrada": "derecha",
+    "cartel": "¿Lo sacas en 15 segundos? 🧠",
+    "t_cartel": 0.9,
+    "y_cartel": 700,
+    "voz": "Primero calcula lo que te falta, Benja. Después divides."
+   }
+  ],
+  "problema": {
+   "nivel": "M1",
+   "enunciado": "Un celular cuesta <b>\\$90.000</b> y Benja ya tiene el <b>30%</b>. Si gana <b>\\$3.500</b> por turno, ¿cuál es la <b>menor</b> cantidad de turnos que necesita para juntar lo que le falta?",
+   "alternativas": [
+    "18",
+    "26",
+    "8",
+    "17"
+   ],
+   "valores": [
+    "18",
+    "26",
+    "8",
+    "17"
+   ],
+   "correcta": 0,
+   "verificacion": "falta = 90000 - Rational(30, 100)*90000; t = 0\nwhile t*3500 < falta: t += 1\nrespuesta = Integer(t)",
+   "pizarra": {
+    "pasos": [
+     {
+      "lineas": [
+       "Lo que le falta",
+       "$90.000 \\cdot 0{,}7 = 63.000$"
+      ],
+      "voz": "Si ya tiene el treinta por ciento, le falta el setenta: sesenta y tres mil pesos."
+     },
+     {
+      "lineas": [
+       "Turnos",
+       "$63.000 \\div 3.500 = 18$"
+      ],
+      "voz": "Sesenta y tres mil dividido en tres mil quinientos: dieciocho turnos justos."
+     }
+    ],
+    "cierre": {
+     "voz": "La respuesta es la a: dieciocho turnos. Si divides el precio completo, te sobran como ocho turnos de trabajo."
+    }
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-11"
+ },
+ {
+  "formato": "dato",
+  "musica": "rock",
+  "texto_post": "💡 La mediana: el error que todos cometen es no ordenar los datos 📊 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Estadistica #TipsPAES",
+  "pizarra_dato": {
+   "cartel": "💡 DATO PAES",
+   "subtitulo": "Cómo sacar la mediana",
+   "intro_voz": "Dato PAES: cómo sacar la mediana sin caer en la trampa.",
+   "titulo": "Mediana",
+   "pasos": [
+    {
+     "lineas": [
+      "Primero, ordena",
+      "$7, 2, 9, 4 \\to 2, 4, 7, 9$"
+     ],
+     "voz": "Lo primero es ordenar los datos de menor a mayor. Si no, la mediana sale mal."
+    },
+    {
+     "lineas": [
+      "Si son impares: el del medio",
+      "$2, 4, 7 \\to 4$"
+     ],
+     "voz": "Si la cantidad de datos es impar, la mediana es el dato del centro."
+    },
+    {
+     "lineas": [
+      "Si son pares: promedio de los dos centrales",
+      "$\\dfrac{4 + 7}{2} = 5{,}5$"
+     ],
+     "voz": "Si es par, promedias los dos del centro. Cuatro más siete, dividido en dos: cinco coma cinco."
+    }
+   ],
+   "remate": "Ordena primero",
+   "cierre": {
+    "voz": "Ordena primero, y después busca el centro."
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-12"
+ },
+ {
+  "formato": "sketch",
+  "musica": "payaso",
+  "texto_post": "Benja quedó a cargo de comprar la carne para Año Nuevo 🥩🎆 ¿Cuánto le sale? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #AñoNuevo #Proporcionalidad",
+  "escenas": [
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "feliz",
+    "entrada": "caminando",
+    "voz": "Mi tío me encargó la carne para el asado de Año Nuevo.",
+    "efecto": "boing",
+    "t_efecto": 0.75
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "sorpresa",
+    "cartel": "🥩 300 g por persona · 14 personas<br>$9.990 el kilo",
+    "tam": 60,
+    "efecto": "redoble",
+    "t_cartel": 0.1,
+    "dur_min": 2.6
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "llora",
+    "voz": "¡Pensé que eran cuatro millones!",
+    "efecto": "trombon",
+    "sacudir": true
+   },
+   {
+    "fondo": "aula",
+    "personaje": "profe",
+    "expresion": "feliz",
+    "entrada": "derecha",
+    "cartel": "¿Lo sacas en 15 segundos? 🧠",
+    "t_cartel": 0.9,
+    "y_cartel": 700,
+    "voz": "Ojo con los gramos y los kilos, Benja. ¿Cuánto cuesta de verdad?"
+   }
+  ],
+  "problema": {
+   "nivel": "M1",
+   "enunciado": "Para un asado se calculan <b>300 g</b> de carne por persona y van <b>14 personas</b>. Si el kilo cuesta <b>\\$9.990</b>, ¿cuánto cuesta la carne?",
+   "alternativas": [
+    "\\$41.958",
+    "\\$419.580",
+    "\\$39.960",
+    "\\$29.970"
+   ],
+   "valores": [
+    "41958",
+    "419580",
+    "39960",
+    "29970"
+   ],
+   "correcta": 0,
+   "verificacion": "kg = Rational(300*14, 1000); respuesta = kg*9990",
+   "pizarra": {
+    "pasos": [
+     {
+      "lineas": [
+       "Carne total",
+       "$300 \\cdot 14 = 4.200 \\text{ g} = 4{,}2 \\text{ kg}$"
+      ],
+      "voz": "Trescientos gramos por catorce: cuatro mil doscientos gramos, que son cuatro coma dos kilos."
+     },
+     {
+      "lineas": [
+       "Precio",
+       "$4{,}2 \\cdot 9.990 = 41.958$"
+      ],
+      "voz": "Cuatro coma dos por nueve mil novecientos noventa: cuarenta y un mil novecientos cincuenta y ocho pesos."
+     }
+    ],
+    "cierre": {
+     "voz": "La respuesta es la a: cuarenta y un mil novecientos cincuenta y ocho pesos. Mil gramos son un kilo: no te comas un cero."
+    }
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-13"
+ },
+ {
+  "formato": "dato",
+  "musica": "rock",
+  "texto_post": "💡 ¿Cuánto suman los ángulos interiores de un polígono? Una fórmula para todos 🔷 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Geometria #TipsPAES",
+  "pizarra_dato": {
+   "cartel": "💡 DATO PAES",
+   "subtitulo": "Ángulos de un polígono",
+   "intro_voz": "Dato PAES: la suma de los ángulos interiores de cualquier polígono.",
+   "titulo": "Ángulos interiores",
+   "pasos": [
+    {
+     "lineas": [
+      "Fórmula",
+      "$S = (n - 2) \\cdot 180^\\circ$"
+     ],
+     "voz": "Si el polígono tiene ene lados, la suma de sus ángulos interiores es ene menos dos, por ciento ochenta grados."
+    },
+    {
+     "lineas": [
+      "Hexágono: n = 6",
+      "$(6 - 2) \\cdot 180^\\circ = 720^\\circ$"
+     ],
+     "voz": "En un hexágono: seis menos dos es cuatro, por ciento ochenta, setecientos veinte grados."
+    },
+    {
+     "lineas": [
+      "Si es regular, divide por n",
+      "$720^\\circ \\div 6 = 120^\\circ$"
+     ],
+     "voz": "Si es regular, cada ángulo mide setecientos veinte dividido en seis: ciento veinte grados."
+    }
+   ],
+   "remate": "(n − 2) · 180°",
+   "cierre": {
+    "voz": "Se puede dividir en ene menos dos triángulos: de ahí sale la fórmula."
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-14"
+ },
+ {
+  "formato": "sketch",
+  "musica": "payaso",
+  "texto_post": "La abuela le dio $30.000 de Navidad a Benja y su hermana, en razón 2 : 3 🎄💸 ¿Cuánto le tocó a Benja? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Navidad #Razones",
+  "escenas": [
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "feliz",
+    "entrada": "caminando",
+    "voz": "¡La abuela nos regaló treinta mil pesos! Mitad y mitad, ¿cierto?",
+    "efecto": "boing",
+    "t_efecto": 0.75
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "sorpresa",
+    "cartel": "🎄 «Repártanlo en razón 2&nbsp;:&nbsp;3»<br>Benja 2 · Hermana 3",
+    "efecto": "bocina",
+    "t_cartel": 0.1,
+    "sacudir": true,
+    "dur_min": 2.4
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "llora",
+    "voz": "¿Por qué ella recibe más?",
+    "efecto": "trombon"
+   },
+   {
+    "fondo": "aula",
+    "personaje": "profe",
+    "expresion": "feliz",
+    "entrada": "derecha",
+    "cartel": "¿Lo sacas en 15 segundos? 🧠",
+    "t_cartel": 0.9,
+    "y_cartel": 700,
+    "voz": "Porque tú rompiste el florero, Benja. ¿Cuánto te tocó?"
+   }
+  ],
+  "problema": {
+   "nivel": "M1",
+   "enunciado": "Una abuela reparte <b>\\$30.000</b> entre Benja y su hermana en la razón <b>2 : 3</b>, respectivamente. ¿Cuánto recibe <b>Benja</b>?",
+   "alternativas": [
+    "\\$12.000",
+    "\\$18.000",
+    "\\$15.000",
+    "\\$10.000"
+   ],
+   "valores": [
+    "12000",
+    "18000",
+    "15000",
+    "10000"
+   ],
+   "correcta": 0,
+   "verificacion": "x = symbols('x'); k = solve(Eq(2*x + 3*x, 30000), x)[0]; respuesta = 2*k",
+   "pizarra": {
+    "pasos": [
+     {
+      "lineas": [
+       "Partes totales",
+       "$2 + 3 = 5$"
+      ],
+      "voz": "La razón dos es a tres da cinco partes en total."
+     },
+     {
+      "lineas": [
+       "Valor de una parte",
+       "$30.000 \\div 5 = 6.000$"
+      ],
+      "voz": "Cada parte vale treinta mil dividido en cinco: seis mil."
+     },
+     {
+      "lineas": [
+       "Benja: 2 partes",
+       "$2 \\cdot 6.000 = 12.000$"
+      ],
+      "voz": "Benja recibe dos partes: doce mil pesos."
+     }
+    ],
+    "cierre": {
+     "voz": "La respuesta es la a: doce mil pesos. En un reparto proporcional, suma primero las partes."
+    }
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-15"
+ },
+ {
+  "formato": "dato",
+  "musica": "rock",
+  "texto_post": "💡 Racionalizar en 20 segundos: sacar la raíz del denominador ✨ Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Raices #TipsPAES",
+  "pizarra_dato": {
+   "cartel": "💡 DATO PAES",
+   "subtitulo": "Racionalizar",
+   "intro_voz": "Dato PAES: cómo racionalizar, o sea, sacar la raíz del denominador.",
+   "titulo": "Racionalizar",
+   "pasos": [
+    {
+     "lineas": [
+      "Amplifica por la misma raíz",
+      "$\\dfrac{1}{\\sqrt{2}} \\cdot \\dfrac{\\sqrt{2}}{\\sqrt{2}}$"
+     ],
+     "voz": "Multiplica arriba y abajo por la misma raíz que está en el denominador."
+    },
+    {
+     "lineas": [
+      "Abajo queda un entero",
+      "$= \\dfrac{\\sqrt{2}}{2}$"
+     ],
+     "voz": "Raíz de dos por raíz de dos es dos. Queda raíz de dos sobre dos."
+    },
+    {
+     "lineas": [
+      "Otro ejemplo",
+      "$\\dfrac{6}{\\sqrt{3}} = \\dfrac{6\\sqrt{3}}{3} = 2\\sqrt{3}$"
+     ],
+     "voz": "Seis sobre raíz de tres es seis raíz de tres sobre tres: dos raíz de tres."
+    }
+   ],
+   "remate": "Amplifica por la raíz",
+   "cierre": {
+    "voz": "Si una alternativa tiene la raíz abajo y otra arriba, pueden ser la misma. Racionaliza y compara."
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-16"
+ },
+ {
+  "formato": "sketch",
+  "musica": "payaso",
+  "texto_post": "Benja llegó al paradero a las 8:05… y la micro pasa cada 12 minutos 🚌⏰ ¿Cuánto espera? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Micro #Tiempo",
+  "escenas": [
+   {
+    "fondo": "aula",
+    "personaje": "benja",
+    "expresion": "feliz",
+    "entrada": "caminando",
+    "voz": "Llegué al paradero. La micro pasa altiro, seguro.",
+    "efecto": "boing",
+    "t_efecto": 0.75
+   },
+   {
+    "fondo": "aula",
+    "personaje": "benja",
+    "expresion": "sorpresa",
+    "cartel": "🚌 Pasó a las 7:50<br>Pasa cada 12 minutos",
+    "efecto": "redoble",
+    "t_cartel": 0.1,
+    "dur_min": 2.4
+   },
+   {
+    "fondo": "aula",
+    "personaje": "benja",
+    "expresion": "nervioso",
+    "voz": "¿Cuánto me queda esperando acá al sol?",
+    "efecto": "tictac"
+   },
+   {
+    "fondo": "aula",
+    "personaje": "profe",
+    "expresion": "feliz",
+    "entrada": "derecha",
+    "cartel": "¿Lo sacas en 15 segundos? 🧠",
+    "t_cartel": 0.9,
+    "y_cartel": 700,
+    "voz": "Cuenta de doce en doce desde las siete cincuenta, Benja."
+   }
+  ],
+  "problema": {
+   "nivel": "M1",
+   "enunciado": "Una micro pasó a las <b>7:50</b> y pasa cada <b>12 minutos</b>. Si Benja llega al paradero a las <b>8:05</b>, ¿cuántos minutos <b>espera</b> la siguiente?",
+   "alternativas": [
+    "9",
+    "3",
+    "12",
+    "15"
+   ],
+   "valores": [
+    "9",
+    "3",
+    "12",
+    "15"
+   ],
+   "correcta": 0,
+   "verificacion": "t = 7*60 + 50; llega = 8*60 + 5\nwhile t < llega: t += 12\nrespuesta = Integer(t - llega)",
+   "pizarra": {
+    "pasos": [
+     {
+      "lineas": [
+       "Horarios de la micro",
+       "$7{:}50 \\to 8{:}02 \\to 8{:}14$"
+      ],
+      "voz": "Desde las siete cincuenta, de doce en doce: ocho cero dos y ocho catorce."
+     },
+     {
+      "lineas": [
+       "Espera",
+       "$8{:}14 - 8{:}05 = 9 \\text{ min}$"
+      ],
+      "voz": "La de las ocho cero dos ya se fue. Espera hasta las ocho catorce: nueve minutos."
+     }
+    ],
+    "cierre": {
+     "voz": "La respuesta es la a: nueve minutos. Por tres minutos, Benja. Por tres minutos."
+    }
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-17"
+ },
+ {
+  "formato": "dato",
+  "musica": "rock",
+  "texto_post": "💡 Probabilidad del complemento: a veces es más fácil calcular lo contrario 🎲 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Probabilidad #TipsPAES",
+  "pizarra_dato": {
+   "cartel": "💡 TRUCO PAES",
+   "subtitulo": "El complemento",
+   "intro_voz": "Truco PAES: cuando es más fácil calcular lo contrario.",
+   "titulo": "Complemento",
+   "pasos": [
+    {
+     "lineas": [
+      "Lo que no ocurre",
+      "$P(\\text{no } A) = 1 - P(A)$"
+     ],
+     "voz": "La probabilidad de que algo no ocurra es uno menos la probabilidad de que ocurra."
+    },
+    {
+     "lineas": [
+      "Ejemplo: 2 monedas",
+      "$P(\\text{ninguna cara}) = \\dfrac{1}{4}$"
+     ],
+     "voz": "Al lanzar dos monedas, la probabilidad de no sacar ninguna cara es un cuarto."
+    },
+    {
+     "lineas": [
+      "Al menos una cara",
+      "$1 - \\dfrac{1}{4} = \\dfrac{3}{4}$"
+     ],
+     "voz": "Entonces, sacar al menos una cara es uno menos un cuarto: tres cuartos."
+    }
+   ],
+   "remate": "«Al menos uno» → 1 − P",
+   "cierre": {
+    "voz": "Cuando leas «al menos uno», piensa en el complemento."
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-18"
+ },
+ {
+  "formato": "sketch",
+  "musica": "payaso",
+  "texto_post": "Benja tiene 3 poleras, 2 bermudas y 2 pares de zapatillas 👕🩳👟 ¿Cuántas tenidas distintas puede armar? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Combinatoria #Verano",
+  "escenas": [
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "nervioso",
+    "entrada": "caminando",
+    "voz": "No tengo nada que ponerme para el paseo.",
+    "efecto": "tictac"
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "sorpresa",
+    "cartel": "👕 3 poleras · 🩳 2 bermudas<br>👟 2 pares de zapatillas",
+    "tam": 60,
+    "efecto": "redoble",
+    "t_cartel": 0.1,
+    "dur_min": 2.4
+   },
+   {
+    "fondo": "pieza",
+    "personaje": "benja",
+    "expresion": "feliz",
+    "voz": "Bueno… quizás sí tengo algo.",
+    "efecto": "boing",
+    "t_efecto": 0.3
+   },
+   {
+    "fondo": "aula",
+    "personaje": "profe",
+    "expresion": "feliz",
+    "entrada": "derecha",
+    "cartel": "¿Lo sacas en 15 segundos? 🧠",
+    "t_cartel": 0.9,
+    "y_cartel": 700,
+    "voz": "A ver, Benja: ¿cuántas tenidas distintas puedes armar?"
+   }
+  ],
+  "problema": {
+   "nivel": "M1",
+   "enunciado": "Benja tiene <b>3 poleras</b>, <b>2 bermudas</b> y <b>2 pares de zapatillas</b>. Si una tenida lleva una prenda de cada tipo, ¿cuántas tenidas <b>distintas</b> puede armar?",
+   "alternativas": [
+    "12",
+    "7",
+    "6",
+    "24"
+   ],
+   "valores": [
+    "12",
+    "7",
+    "6",
+    "24"
+   ],
+   "correcta": 0,
+   "verificacion": "import itertools\nrespuesta = Integer(len(list(itertools.product(range(3), range(2), range(2)))))",
+   "pizarra": {
+    "pasos": [
+     {
+      "lineas": [
+       "Una elección por tipo",
+       "$3 \\cdot 2 \\cdot 2$"
+      ],
+      "voz": "Elige una polera, una bermuda y unas zapatillas: cada elección se combina con todas las demás."
+     },
+     {
+      "lineas": [
+       "Principio multiplicativo",
+       "$3 \\cdot 2 \\cdot 2 = 12$"
+      ],
+      "voz": "Tres por dos por dos: doce tenidas distintas."
+     }
+    ],
+    "cierre": {
+     "voz": "La respuesta es la a: doce tenidas. Las opciones se multiplican, no se suman."
+    }
+   }
+  },
+  "tipo": "especial",
+  "uid": "s1130-19"
+ }
+]

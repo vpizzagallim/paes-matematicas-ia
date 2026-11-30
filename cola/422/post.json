@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Geometría",
+ "tema": "Razón de semejanza: foto ampliada",
+ "gancho": "Amplía la foto 📸",
+ "enunciado": "Una foto rectangular de <b>10 cm × 15 cm</b> se amplía sin deformarse, de modo que su lado menor queda en <b>25 cm</b>. ¿Cuál es el <b>perímetro</b> de la foto ampliada?",
+ "alternativas": [
+  "110 cm",
+  "62,5 cm",
+  "125 cm",
+  "100 cm"
+ ],
+ "valores": [
+  "110",
+  "125/2",
+  "125",
+  "100"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Razón de ampliación: $$k = \\frac{25}{10} = 2{,}5$$",
+  "El perímetro se multiplica por $k$: $$2{,}5 \\cdot 2(10 + 15) = 125$$"
+ ],
+ "trampa": "Sumar 15 cm a cada lado, lo que deforma la foto (A), o calcular solo el semiperímetro (B).",
+ "clave": "En figuras semejantes, los perímetros están en la <b>misma razón</b> que los lados.",
+ "verificacion": "k = Rational(25, 10); respuesta = k*2*(10 + 15)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Razón de ampliación",
+     "$k = \\dfrac{25}{10} = 2{,}5$"
+    ],
+    "voz": "El lado de diez pasa a veinticinco: la foto se amplió dos coma cinco veces."
+   },
+   {
+    "lineas": [
+     "Perímetro",
+     "$2{,}5 \\cdot 50 = 125$"
+    ],
+    "voz": "El perímetro original es cincuenta. Por dos coma cinco: ciento veinticinco centímetros."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: ciento veinticinco centímetros. En figuras semejantes, el perímetro crece con la misma razón que los lados. Sumar quince a cada lado deforma la foto. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "422"
+}

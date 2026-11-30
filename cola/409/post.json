@@ -1,0 +1,50 @@
+{
+ "nivel": "M1",
+ "eje": "Probabilidad y estadística",
+ "tema": "Probabilidad clásica: cuántos agregar",
+ "gancho": "Dulces del cumpleaños 🍬",
+ "enunciado": "En una bolsa de cumpleaños hay <b>3 dulces de frutilla</b> y <b>7 de menta</b>. ¿Cuántos dulces de frutilla hay que <b>agregar</b> para que la probabilidad de sacar uno de frutilla al azar sea $\\dfrac{1}{2}$?",
+ "alternativas": [
+  "4",
+  "2",
+  "7",
+  "5"
+ ],
+ "valores": [
+  "4",
+  "2",
+  "7",
+  "5"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Si se agregan $x$: $$\\frac{3 + x}{10 + x} = \\frac{1}{2}$$",
+  "$$6 + 2x = 10 + x \\Rightarrow x = 4$$"
+ ],
+ "trampa": "Tomar la mitad del total original, $5 - 3$ (B), o poner tantos como de menta (C).",
+ "clave": "Al agregar elementos, cambian <b>los casos favorables y también el total</b>.",
+ "verificacion": "x = symbols('x'); respuesta = solve(Eq((3 + x)/(10 + x), Rational(1, 2)), x)[0]",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Planteamos",
+     "$\\dfrac{3 + x}{10 + x} = \\dfrac{1}{2}$"
+    ],
+    "voz": "Si agregas x de frutilla, crecen los favorables y también el total."
+   },
+   {
+    "lineas": [
+     "Resolvemos",
+     "$6 + 2x = 10 + x$",
+     "$x = 4$"
+    ],
+    "voz": "Multiplicando cruzado: seis más dos x igual a diez más x, así que x es cuatro."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: cuatro dulces. Al agregar dulces, el total también crece. Con cuatro más quedan siete de frutilla y siete de menta: mitad y mitad. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "409"
+}

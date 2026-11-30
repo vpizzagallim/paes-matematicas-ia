@@ -1,0 +1,50 @@
+{
+ "nivel": "M1",
+ "eje": "Números",
+ "tema": "Comparación de potencias",
+ "gancho": "¿Cuál es más grande? 🤔",
+ "enunciado": "Sin usar calculadora, ¿cuál de las siguientes afirmaciones es <b>verdadera</b>?",
+ "alternativas": [
+  "$2^{30} < 3^{20}$",
+  "$2^{30} > 3^{20}$",
+  "$2^{30} = 3^{20}$",
+  "No se pueden comparar sin calcularlas"
+ ],
+ "valores": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Se escriben con el mismo exponente: $$2^{30} = (2^3)^{10} = 8^{10}$$ $$3^{20} = (3^2)^{10} = 9^{10}$$",
+  "Como $8 < 9$: $$8^{10} < 9^{10}$$"
+ ],
+ "trampa": "Creer que gana el exponente mayor (B), o pensar que hay que calcularlas (D).",
+ "clave": "Para comparar potencias, iguala las <b>bases</b> o los <b>exponentes</b> usando $(a^m)^n = a^{m \\cdot n}$.",
+ "verificacion": "respuesta = Integer(1) if 2**30 < 3**20 else (Integer(2) if 2**30 > 3**20 else Integer(3))",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Mismo exponente",
+     "$2^{30} = 8^{10}$",
+     "$3^{20} = 9^{10}$"
+    ],
+    "voz": "Dos elevado a treinta es ocho elevado a diez, y tres elevado a veinte es nueve elevado a diez."
+   },
+   {
+    "lineas": [
+     "Comparamos bases",
+     "$8^{10} < 9^{10}$"
+    ],
+    "voz": "Con el mismo exponente, gana la base mayor. Nueve es mayor que ocho."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: dos elevado a treinta es menor que tres elevado a veinte. El exponente más grande no siempre gana. Iguala los exponentes y compara las bases. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "425"
+}

@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Probabilidad y estadística",
+ "tema": "Frecuencia esperada: el dado del juego",
+ "gancho": "600 lanzamientos 🎲",
+ "enunciado": "En un juego de mesa se lanza un dado común <b>600 veces</b>. ¿Cuántas veces se espera obtener un número <b>mayor que 4</b>?",
+ "alternativas": [
+  "200",
+  "100",
+  "400",
+  "300"
+ ],
+ "valores": [
+  "200",
+  "100",
+  "400",
+  "300"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Mayor que 4: solo 5 y 6. $$P = \\frac{2}{6} = \\frac{1}{3}$$",
+  "Frecuencia esperada: $$600 \\cdot \\frac{1}{3} = 200$$"
+ ],
+ "trampa": "Contar un solo caso favorable (B), o incluir el 4 (D).",
+ "clave": "Frecuencia esperada = <b>número de repeticiones × probabilidad</b> del evento.",
+ "verificacion": "fav = [k for k in range(1, 7) if k > 4]; respuesta = 600*Rational(len(fav), 6)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Casos favorables",
+     "$\\{5, 6\\} \\Rightarrow P = \\dfrac{2}{6}$"
+    ],
+    "voz": "Mayor que cuatro son solo el cinco y el seis: dos de seis casos, un tercio."
+   },
+   {
+    "lineas": [
+     "Por los lanzamientos",
+     "$600 \\cdot \\dfrac{1}{3} = 200$"
+    ],
+    "voz": "En seiscientos lanzamientos se esperan seiscientos por un tercio: doscientas veces."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: doscientas veces. Mayor que cuatro no incluye al cuatro. La frecuencia esperada es el número de repeticiones por la probabilidad. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "401"
+}

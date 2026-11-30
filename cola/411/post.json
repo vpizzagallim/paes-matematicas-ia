@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Álgebra y funciones",
+ "tema": "Evaluación de una función cuadrática",
+ "gancho": "Evalúa con cuidado ✏️",
+ "enunciado": "Si $f(x) = 2x^2 - 3x + 1$, ¿cuál es el valor de $f(-2)$?",
+ "alternativas": [
+  "3",
+  "−1",
+  "23",
+  "15"
+ ],
+ "valores": [
+  "3",
+  "-1",
+  "23",
+  "15"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Se reemplaza con paréntesis: $$f(-2) = 2(-2)^2 - 3(-2) + 1$$",
+  "$$= 2 \\cdot 4 + 6 + 1 = 15$$"
+ ],
+ "trampa": "Elevar $2 \\cdot (-2)$ al cuadrado (C), calcular $(-2)^2$ como $-4$ (B) o perder el signo de $-3x$ (A).",
+ "clave": "En $2x^2$ solo la $x$ va al cuadrado: primero la potencia, después la multiplicación.",
+ "verificacion": "x = symbols('x'); f = 2*x**2 - 3*x + 1; respuesta = f.subs(x, -2)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Reemplazamos",
+     "$2(-2)^2 - 3(-2) + 1$"
+    ],
+    "voz": "Reemplazamos x por menos dos, entre paréntesis."
+   },
+   {
+    "lineas": [
+     "Calculamos",
+     "$8 + 6 + 1 = 15$"
+    ],
+    "voz": "Menos dos al cuadrado es cuatro, por dos, ocho. Menos tres por menos dos es más seis. Más uno: quince."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: quince. Primero la potencia y después la multiplicación. En dos x al cuadrado, solo la x va al cuadrado. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "411"
+}

@@ -1,0 +1,56 @@
+{
+ "nivel": "M2",
+ "eje": "Álgebra y funciones",
+ "tema": "Función logarítmica: punto del gráfico",
+ "gancho": "¿Por dónde pasa? 📈",
+ "enunciado": "El gráfico de $f(x) = \\log_2(x - 1)$ pasa por el punto $(a, 3)$. ¿Cuál es el valor de $a$?",
+ "alternativas": [
+  "9",
+  "10",
+  "7",
+  "4"
+ ],
+ "valores": [
+  "9",
+  "10",
+  "7",
+  "4"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Se reemplaza: $$\\log_2(a - 1) = 3$$",
+  "Por definición de logaritmo: $$a - 1 = 2^3 = 8 \\Rightarrow a = 9$$"
+ ],
+ "trampa": "Restar en vez de sumar, $2^3 - 1 = 7$ (C), o elevar al revés, $3^2 + 1 = 10$ (B).",
+ "clave": "$\\log_b y = c$ equivale a $y = b^c$: el logaritmo se «deshace» con la potencia de la misma base.",
+ "verificacion": "x = symbols('x'); respuesta = solve(Eq(x - 1, 2**3), x)[0]",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Reemplazamos",
+     "$\\log_2(a - 1) = 3$"
+    ],
+    "voz": "El punto dice que cuando equis es a, la función vale tres."
+   },
+   {
+    "lineas": [
+     "Pasamos a potencia",
+     "$a - 1 = 2^3 = 8$"
+    ],
+    "voz": "Logaritmo en base dos igual a tres significa que a menos uno es dos al cubo, ocho."
+   },
+   {
+    "lineas": [
+     "Despejamos",
+     "$a = 9$"
+    ],
+    "voz": "Entonces a es nueve."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: nueve. Para despejar un logaritmo, escríbelo como potencia: la base elevada al resultado da el argumento. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "399"
+}

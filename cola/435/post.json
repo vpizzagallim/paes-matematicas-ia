@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Álgebra y funciones",
+ "tema": "Punto que pertenece a una recta",
+ "gancho": "¿Dónde está el punto? 📍",
+ "enunciado": "El punto $(k,\\ 7)$ pertenece a la recta de ecuación $$y = 3x - 5$$ ¿Cuál es el valor de $k$?",
+ "alternativas": [
+  "12",
+  "16",
+  "4",
+  "$\\dfrac{2}{3}$"
+ ],
+ "valores": [
+  "12",
+  "16",
+  "4",
+  "2/3"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "La primera coordenada es $x$ y la segunda es $y$: $$7 = 3k - 5$$",
+  "$$3k = 12 \\ \\Rightarrow\\ k = 4$$"
+ ],
+ "trampa": "Reemplazar el 7 en la $x$, $3 \\cdot 7 - 5$ (B), o restar 5 en vez de sumarlo (D).",
+ "clave": "Un punto pertenece a una recta si sus coordenadas <b>cumplen la ecuación</b>: $(x, y)$, siempre en ese orden.",
+ "verificacion": "k = symbols('k'); respuesta = solve(Eq(7, 3*k - 5), k)[0]",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Reemplazamos",
+     "$7 = 3k - 5$"
+    ],
+    "voz": "En el punto, k es la x y siete es la y. Reemplazamos: siete igual tres k menos cinco."
+   },
+   {
+    "lineas": [
+     "Despejamos",
+     "$3k = 12 \\Rightarrow k = 4$"
+    ],
+    "voz": "Sumamos cinco: tres k igual doce. Entonces k es cuatro."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: cuatro. En un par ordenado, primero va la x y después la y. Si reemplazas el siete en la x, te sale dieciséis, que es una trampa. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "435"
+}

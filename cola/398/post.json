@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Geometría",
+ "tema": "Ángulo exterior de un triángulo",
+ "gancho": "El ángulo de afuera 📐",
+ "enunciado": "Las vigas de un tijeral forman un triángulo con dos ángulos interiores de <b>48°</b> y <b>65°</b>. ¿Cuánto mide el <b>ángulo exterior</b> adyacente al tercer ángulo interior?",
+ "alternativas": [
+  "67°",
+  "132°",
+  "113°",
+  "247°"
+ ],
+ "valores": [
+  "67",
+  "132",
+  "113",
+  "247"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Tercer ángulo interior: $$180^\\circ - 48^\\circ - 65^\\circ = 67^\\circ$$",
+  "El exterior es su suplemento: $$180^\\circ - 67^\\circ = 113^\\circ$$"
+ ],
+ "trampa": "Marcar el ángulo interior (A), o restar a 360° (D).",
+ "clave": "Un ángulo exterior de un triángulo mide la <b>suma de los dos interiores no adyacentes</b>.",
+ "verificacion": "a, b = 48, 65; tercero = 180 - a - b; respuesta = 180 - tercero",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Tercer ángulo",
+     "$180^\\circ - 48^\\circ - 65^\\circ = 67^\\circ$"
+    ],
+    "voz": "El tercer ángulo interior mide ciento ochenta menos cuarenta y ocho menos sesenta y cinco: sesenta y siete grados."
+   },
+   {
+    "lineas": [
+     "Su exterior",
+     "$180^\\circ - 67^\\circ = 113^\\circ$"
+    ],
+    "voz": "El exterior es su suplemento: ciento trece grados. Justo la suma de los otros dos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: ciento trece grados. Un ángulo exterior de un triángulo es igual a la suma de los dos interiores no adyacentes. Ojo, no marques el ángulo interior. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "398"
+}

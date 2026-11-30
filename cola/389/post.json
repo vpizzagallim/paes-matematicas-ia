@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Álgebra y funciones",
+ "tema": "Soluciones enteras de una inecuación doble",
+ "gancho": "¿Cuántos enteros caben? 🔢",
+ "enunciado": "¿Cuántos números <b>enteros</b> cumplen la inecuación $$-3 < 2x + 1 \\le 7$$?",
+ "alternativas": [
+  "10",
+  "4",
+  "6",
+  "5"
+ ],
+ "valores": [
+  "10",
+  "4",
+  "6",
+  "5"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Se resta 1 y se divide por 2 en las tres partes: $$-4 < 2x \\le 6 \\ \\Rightarrow\\ -2 < x \\le 3$$",
+  "Enteros: $$-1,\\ 0,\\ 1,\\ 2,\\ 3$$ son 5."
+ ],
+ "trampa": "Incluir el $-2$, aunque la desigualdad es estricta (C), o dejar fuera el 3 (B).",
+ "clave": "Fíjate si cada extremo lleva $<$ (no se incluye) o $\\le$ (sí se incluye).",
+ "verificacion": "respuesta = Integer(len([x for x in range(-100, 100) if -3 < 2*x + 1 <= 7]))",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Despejamos x",
+     "$-2 < x \\le 3$"
+    ],
+    "voz": "Restamos uno y dividimos por dos en las tres partes: x es mayor que menos dos y menor o igual que tres."
+   },
+   {
+    "lineas": [
+     "Contamos",
+     "$-1,\\ 0,\\ 1,\\ 2,\\ 3$"
+    ],
+    "voz": "El menos dos no entra, pero el tres sí. Son menos uno, cero, uno, dos y tres."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: cinco. Mira bien los extremos: el menor estricto deja fuera el número, el menor o igual lo incluye. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "389"
+}

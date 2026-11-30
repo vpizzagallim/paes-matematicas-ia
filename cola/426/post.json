@@ -1,0 +1,56 @@
+{
+ "nivel": "M2",
+ "eje": "Probabilidad y estadística",
+ "tema": "Desviación estándar: tiempos de viaje",
+ "gancho": "¿Qué tan parejo es el viaje? 🚌",
+ "enunciado": "Los tiempos de viaje de Tomás al colegio, en minutos, durante 5 días fueron: <b>6, 8, 10, 12 y 14</b>. ¿Cuál es la <b>desviación estándar</b>?",
+ "alternativas": [
+  "$\\sqrt{10}$ min",
+  "2,4 min",
+  "$2\\sqrt{2}$ min",
+  "8 min"
+ ],
+ "valores": [
+  "sqrt(10)",
+  "12/5",
+  "2*sqrt(2)",
+  "8"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Media: $$\\frac{6 + 8 + 10 + 12 + 14}{5} = 10$$",
+  "Varianza: $$\\frac{16 + 4 + 0 + 4 + 16}{5} = 8 \\Rightarrow \\sigma = \\sqrt{8} = 2\\sqrt{2}$$"
+ ],
+ "trampa": "Quedarse con la varianza (D), promediar las distancias sin elevar al cuadrado (B), o dividir por 4 (A).",
+ "clave": "$\\sigma = \\sqrt{\\dfrac{\\sum (x_i - \\bar{x})^2}{n}}$: primero la varianza y después su <b>raíz</b>.",
+ "verificacion": "datos = [6, 8, 10, 12, 14]; m = Rational(sum(datos), 5); respuesta = sqrt(Rational(sum((d - m)**2 for d in datos), 5))",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "La media",
+     "$\\bar{x} = 10$"
+    ],
+    "voz": "La media de los cinco tiempos es diez minutos."
+   },
+   {
+    "lineas": [
+     "La varianza",
+     "$\\dfrac{16 + 4 + 0 + 4 + 16}{5} = 8$"
+    ],
+    "voz": "Las distancias al cuadrado suman cuarenta. Divididas por cinco: ocho."
+   },
+   {
+    "lineas": [
+     "La raíz",
+     "$\\sigma = \\sqrt{8} = 2\\sqrt{2}$"
+    ],
+    "voz": "La desviación estándar es raíz de ocho: dos raíz de dos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: dos raíz de dos minutos. No te quedes en la varianza. La desviación estándar es su raíz, y vuelve a estar en minutos. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "426"
+}

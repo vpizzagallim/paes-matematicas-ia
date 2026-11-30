@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Geometría",
+ "tema": "Perímetro y área con lados relacionados: el huerto",
+ "gancho": "El huerto del liceo 🥬",
+ "enunciado": "El huerto del liceo es un rectángulo de <b>perímetro 36 m</b>, cuyo largo es el <b>doble</b> de su ancho. ¿Cuál es el <b>área</b> del huerto?",
+ "alternativas": [
+  "72 m²",
+  "81 m²",
+  "18 m²",
+  "144 m²"
+ ],
+ "valores": [
+  "72",
+  "81",
+  "18",
+  "144"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Si el ancho es $a$, el largo es $2a$: $$2(2a + a) = 36 \\Rightarrow a = 6$$",
+  "Lados de 6 m y 12 m: $$A = 12 \\cdot 6 = 72$$"
+ ],
+ "trampa": "Suponer que es un cuadrado de lado 9 (B), o sumar los lados en vez de multiplicarlos (C).",
+ "clave": "Con un dato de perímetro y una relación entre lados, plantea una <b>ecuación</b> para hallar los lados antes del área.",
+ "verificacion": "a = symbols('a'); an = solve(Eq(2*(2*a + a), 36), a)[0]; respuesta = an*2*an",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Planteamos",
+     "$2(2a + a) = 36$"
+    ],
+    "voz": "Si el ancho es a, el largo es dos a. El perímetro es dos por tres a igual a treinta y seis, así que a es seis."
+   },
+   {
+    "lineas": [
+     "Área",
+     "$12 \\cdot 6 = 72$"
+    ],
+    "voz": "El largo mide doce y el ancho seis: área setenta y dos metros cuadrados."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: setenta y dos metros cuadrados. Primero usa el perímetro para encontrar los lados y después calcula el área. Suponer que es un cuadrado da ochenta y uno, y no lo es. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "445"
+}

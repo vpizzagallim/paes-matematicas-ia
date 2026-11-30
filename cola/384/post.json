@@ -1,0 +1,83 @@
+{
+ "formato": "sketch",
+ "musica": "payaso",
+ "texto_post": "Amigo secreto con tope de $5.000 🎁 Benja encontró el regalo perfecto… a $6.490 😱 ¿Le alcanza con el 30% de descuento? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #AmigoSecreto #Navidad",
+ "escenas": [
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "feliz",
+   "entrada": "caminando",
+   "voz": "Me tocó la Coni en el amigo secreto. Tope: cinco mil pesos.",
+   "efecto": "boing",
+   "t_efecto": 0.75
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "sorpresa",
+   "cartel": "🎁 Regalo perfecto: $6.490<br>🔥 30% de descuento",
+   "efecto": "redoble",
+   "t_cartel": 0.1,
+   "dur_min": 2.4
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "nervioso",
+   "voz": "¿Me alcanza o le regalo un chicle?",
+   "efecto": "tictac"
+  },
+  {
+   "fondo": "aula",
+   "personaje": "profe",
+   "expresion": "feliz",
+   "entrada": "derecha",
+   "cartel": "¿Lo sacas en 15 segundos? 🧠",
+   "t_cartel": 0.9,
+   "y_cartel": 700,
+   "voz": "Calcula el descuento, Benja. ¿Cuánto vuelto te queda?"
+  }
+ ],
+ "problema": {
+  "nivel": "M1",
+  "enunciado": "Un regalo cuesta <b>\\$6.490</b> y tiene <b>30% de descuento</b>. Si Benja paga con <b>\\$5.000</b>, ¿cuánto <b>vuelto</b> recibe?",
+  "alternativas": [
+   "\\$457",
+   "\\$3.053",
+   "Le faltan \\$1.490",
+   "\\$543"
+  ],
+  "valores": [
+   "457",
+   "3053",
+   "-1490",
+   "543"
+  ],
+  "correcta": 0,
+  "verificacion": "precio = Rational(6490)*Rational(70, 100); respuesta = 5000 - precio",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Precio con descuento",
+      "$6.490 \\cdot 0{,}7 = 4.543$"
+     ],
+     "voz": "Con treinta por ciento de descuento se paga el setenta por ciento: cuatro mil quinientos cuarenta y tres."
+    },
+    {
+     "lineas": [
+      "Vuelto",
+      "$5.000 - 4.543 = 457$"
+     ],
+     "voz": "Cinco mil menos eso: cuatrocientos cincuenta y siete pesos de vuelto."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta es la a: cuatrocientos cincuenta y siete pesos. Y alcanza para un chicle de yapa."
+   }
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-03"
+}

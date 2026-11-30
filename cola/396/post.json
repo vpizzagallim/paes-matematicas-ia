@@ -1,0 +1,40 @@
+{
+ "formato": "dato",
+ "musica": "rock",
+ "texto_post": "💡 Tríos pitagóricos: resuelve triángulos rectángulos sin calcular raíces 📐🤯 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Pitagoras #Geometria #TipsPAES",
+ "pizarra_dato": {
+  "cartel": "💡 TRUCO PAES",
+  "subtitulo": "Tríos pitagóricos",
+  "intro_voz": "Truco PAES: tríos pitagóricos para no calcular raíces.",
+  "titulo": "Tríos pitagóricos",
+  "pasos": [
+   {
+    "lineas": [
+     "Los más usados",
+     "$3,4,5 \\quad 5,12,13 \\quad 8,15,17$"
+    ],
+    "voz": "Tres, cuatro, cinco. Cinco, doce, trece. Y ocho, quince, diecisiete. Cumplen Pitágoras con números enteros."
+   },
+   {
+    "lineas": [
+     "Sus múltiplos también",
+     "$6,8,10 \\quad 9,12,15$"
+    ],
+    "voz": "Sus múltiplos también funcionan: seis, ocho, diez, o nueve, doce, quince."
+   },
+   {
+    "lineas": [
+     "Ejemplo: catetos 9 y 12",
+     "$\\text{hipotenusa} = 15$"
+    ],
+    "voz": "Si los catetos miden nueve y doce, es el tres, cuatro, cinco por tres: la hipotenusa mide quince."
+   }
+  ],
+  "remate": "3-4-5 · 5-12-13 · 8-15-17",
+  "cierre": {
+   "voz": "Si reconoces el trío, la respuesta sale al tiro."
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-06"
+}

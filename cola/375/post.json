@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Geometría",
+ "tema": "Diagonal de un paralelepípedo: el estuche",
+ "gancho": "¿Cabe el lápiz? ✏️",
+ "enunciado": "Un estuche con forma de paralelepípedo mide <b>12 cm</b> de largo, <b>4 cm</b> de ancho y <b>3 cm</b> de alto. ¿Cuál es el largo del lápiz más largo que cabe estirado de una esquina a la esquina <b>opuesta</b>?",
+ "alternativas": [
+  "13 cm",
+  "5 cm",
+  "$\\sqrt{160}$ cm",
+  "19 cm"
+ ],
+ "valores": [
+  "13",
+  "5",
+  "sqrt(160)",
+  "19"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Diagonal de la base: $$\\sqrt{12^2 + 4^2} = \\sqrt{160}$$",
+  "Con la altura: $$\\sqrt{160 + 3^2} = \\sqrt{169} = 13$$"
+ ],
+ "trampa": "Sumar las tres medidas (D), o quedarse con la diagonal de la base (C).",
+ "clave": "Diagonal de un paralelepípedo: $d = \\sqrt{a^2 + b^2 + c^2}$.",
+ "verificacion": "a, b, c = 12, 4, 3; respuesta = sqrt(a**2 + b**2 + c**2)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Diagonal de la base",
+     "$12^2 + 4^2 = 160$"
+    ],
+    "voz": "Primero la diagonal del fondo: doce al cuadrado más cuatro al cuadrado, ciento sesenta."
+   },
+   {
+    "lineas": [
+     "Sumamos la altura",
+     "$\\sqrt{160 + 9} = 13$"
+    ],
+    "voz": "Ahora Pitágoras otra vez con la altura: ciento sesenta más nueve es ciento sesenta y nueve, y su raíz es trece."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: trece centímetros. La diagonal de una caja es la raíz de largo al cuadrado más ancho al cuadrado más alto al cuadrado. Sumar las medidas no sirve. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "375"
+}

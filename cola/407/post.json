@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Geometría",
+ "tema": "Valores exactos de razones trigonométricas",
+ "gancho": "Ángulos notables 📐",
+ "enunciado": "¿Cuál es el valor de $$\\sin 30^\\circ \\cdot \\cos 60^\\circ + \\tan 45^\\circ$$?",
+ "alternativas": [
+  "$1 + \\dfrac{\\sqrt{3}}{4}$",
+  "2",
+  "$\\dfrac{5}{4}$",
+  "$\\dfrac{1}{4}$"
+ ],
+ "valores": [
+  "1 + sqrt(3)/4",
+  "2",
+  "5/4",
+  "1/4"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Valores notables: $$\\sin 30^\\circ = \\frac{1}{2},\\ \\cos 60^\\circ = \\frac{1}{2},\\ \\tan 45^\\circ = 1$$",
+  "$$\\frac{1}{2} \\cdot \\frac{1}{2} + 1 = \\frac{5}{4}$$"
+ ],
+ "trampa": "Creer que $\\tan 45^\\circ = 0$ (D), o sumar en vez de multiplicar (B).",
+ "clave": "Ángulos notables: $\\sin 30^\\circ = \\cos 60^\\circ = \\dfrac{1}{2}$ y $\\tan 45^\\circ = 1$.",
+ "verificacion": "respuesta = sin(pi/6)*cos(pi/3) + tan(pi/4)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Valores notables",
+     "$\\dfrac{1}{2} \\cdot \\dfrac{1}{2} + 1$"
+    ],
+    "voz": "Seno de treinta y coseno de sesenta valen un medio, y tangente de cuarenta y cinco vale uno."
+   },
+   {
+    "lineas": [
+     "Calculamos",
+     "$\\dfrac{1}{4} + 1 = \\dfrac{5}{4}$"
+    ],
+    "voz": "Un medio por un medio es un cuarto, más uno: cinco cuartos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: cinco cuartos. Aprende de memoria los valores de treinta, cuarenta y cinco y sesenta grados. Y respeta la prioridad: primero el producto. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "407"
+}

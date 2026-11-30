@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Álgebra y funciones",
+ "tema": "Sistema 2x2: concurso de trivia",
+ "gancho": "Trivia del curso 🎤",
+ "enunciado": "En un concurso de trivia, cada respuesta correcta suma <b>5 puntos</b> y cada incorrecta resta <b>2 puntos</b>. Sofía respondió <b>20 preguntas</b> y obtuvo <b>58 puntos</b>. ¿Cuántas respondió correctamente?",
+ "alternativas": [
+  "11,6",
+  "14",
+  "10",
+  "6"
+ ],
+ "valores": [
+  "58/5",
+  "14",
+  "10",
+  "6"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "Si $c$ son las correctas, las incorrectas son $20 - c$: $$5c - 2(20 - c) = 58$$",
+  "$$7c - 40 = 58 \\ \\Rightarrow\\ c = 14$$"
+ ],
+ "trampa": "Dar el número de incorrectas (D), o dividir 58 por 5 ignorando el descuento (A).",
+ "clave": "Con dos incógnitas que suman un total, escribe una en función de la otra: $x$ y $\\text{total} - x$.",
+ "verificacion": "c, i = symbols('c i'); respuesta = solve([Eq(c + i, 20), Eq(5*c - 2*i, 58)], [c, i])[c]",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Planteamos",
+     "$5c - 2(20 - c) = 58$"
+    ],
+    "voz": "Si c son las correctas, las incorrectas son veinte menos c."
+   },
+   {
+    "lineas": [
+     "Resolvemos",
+     "$7c = 98 \\Rightarrow c = 14$"
+    ],
+    "voz": "Queda siete c menos cuarenta igual a cincuenta y ocho. Siete c es noventa y ocho, y c es catorce."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: catorce. Cuando el total de preguntas es fijo, una incógnita basta. Y ojo: menos dos por menos c da más dos c. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "397"
+}

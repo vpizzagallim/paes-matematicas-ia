@@ -1,0 +1,84 @@
+{
+ "formato": "sketch",
+ "musica": "payaso",
+ "texto_post": "Benja empezó a correr en vacaciones 🏃‍♂️💦 Cada día medio kilómetro más. ¿Cuánto corre el día 7? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Verano #Regularidades",
+ "escenas": [
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "feliz",
+   "entrada": "caminando",
+   "voz": "Este verano me pongo en forma. Hoy corro dos kilómetros.",
+   "efecto": "boing",
+   "t_efecto": 0.75
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "sorpresa",
+   "cartel": "🏃 Día 1: 2 km<br>Cada día: +0,5 km",
+   "efecto": "redoble",
+   "t_cartel": 0.1,
+   "dur_min": 2.4
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "llora",
+   "voz": "Llevo tres días y ya no siento las piernas.",
+   "efecto": "trombon",
+   "sacudir": true
+  },
+  {
+   "fondo": "aula",
+   "personaje": "profe",
+   "expresion": "feliz",
+   "entrada": "derecha",
+   "cartel": "¿Lo sacas en 15 segundos? 🧠",
+   "t_cartel": 0.9,
+   "y_cartel": 700,
+   "voz": "Ánimo, Benja. ¿Cuánto tendrías que correr el día siete?"
+  }
+ ],
+ "problema": {
+  "nivel": "M1",
+  "enunciado": "Benja corre <b>2 km</b> el primer día y cada día corre <b>0,5 km más</b> que el anterior. ¿Cuántos kilómetros corre el <b>día 7</b>?",
+  "alternativas": [
+   "5 km",
+   "5,5 km",
+   "3,5 km",
+   "4,5 km"
+  ],
+  "valores": [
+   "5",
+   "11/2",
+   "7/2",
+   "9/2"
+  ],
+  "correcta": 0,
+  "verificacion": "km = Rational(2)\nfor dia in range(2, 8): km += Rational(1, 2)\nrespuesta = km",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Aumentos hasta el día 7",
+      "$7 - 1 = 6 \\text{ aumentos}$"
+     ],
+     "voz": "Del día uno al día siete hay seis aumentos, no siete."
+    },
+    {
+     "lineas": [
+      "Sumamos",
+      "$2 + 6 \\cdot 0{,}5 = 5 \\text{ km}$"
+     ],
+     "voz": "Dos kilómetros más seis veces medio kilómetro: cinco kilómetros."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta es la a: cinco kilómetros. El primer día no tiene aumento: cuenta bien los saltos."
+   }
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-09"
+}

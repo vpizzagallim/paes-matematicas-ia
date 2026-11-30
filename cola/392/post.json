@@ -1,0 +1,84 @@
+{
+ "formato": "sketch",
+ "musica": "payaso",
+ "texto_post": "Benja: «Esta temporada me la veo en una tarde» 📺🍿 10 capítulos de 48 minutos… ¿Cuántas horas son? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Series #Vacaciones",
+ "escenas": [
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "feliz",
+   "entrada": "caminando",
+   "voz": "Salió la nueva temporada. Me la veo enterita esta tarde.",
+   "efecto": "boing",
+   "t_efecto": 0.75
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "sorpresa",
+   "cartel": "📺 10 capítulos<br>⏱️ 48 minutos cada uno",
+   "efecto": "bocina",
+   "t_cartel": 0.1,
+   "sacudir": true,
+   "dur_min": 2.4
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "llora",
+   "voz": "Esa tarde va a durar hasta mañana.",
+   "efecto": "trombon"
+  },
+  {
+   "fondo": "aula",
+   "personaje": "profe",
+   "expresion": "feliz",
+   "entrada": "derecha",
+   "cartel": "¿Lo sacas en 15 segundos? 🧠",
+   "t_cartel": 0.9,
+   "y_cartel": 700,
+   "voz": "Pasa los minutos a horas, Benja. ¿Cuánto es en total?"
+  }
+ ],
+ "problema": {
+  "nivel": "M1",
+  "enunciado": "Una temporada tiene <b>10 capítulos</b> de <b>48 minutos</b> cada uno. ¿Cuántas <b>horas</b> dura en total?",
+  "alternativas": [
+   "8 horas",
+   "4,8 horas",
+   "10 horas",
+   "4 horas"
+  ],
+  "valores": [
+   "8",
+   "24/5",
+   "10",
+   "4"
+  ],
+  "correcta": 0,
+  "verificacion": "minutos = 10*48; respuesta = Rational(minutos, 60)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Minutos totales",
+      "$10 \\cdot 48 = 480 \\text{ min}$"
+     ],
+     "voz": "Diez capítulos de cuarenta y ocho minutos: cuatrocientos ochenta minutos."
+    },
+    {
+     "lineas": [
+      "A horas: dividir por 60",
+      "$480 \\div 60 = 8 \\text{ h}$"
+     ],
+     "voz": "Una hora tiene sesenta minutos, no cien. Cuatrocientos ochenta dividido en sesenta: ocho horas."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta es la a: ocho horas. Las horas se dividen por sesenta, no por cien."
+   }
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-05"
+}

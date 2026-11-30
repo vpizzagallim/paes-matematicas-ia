@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Probabilidad y estadística",
+ "tema": "Regla multiplicativa con reposición: los calcetines",
+ "gancho": "Calcetines a oscuras 🧦",
+ "enunciado": "En un cajón hay <b>4 calcetines negros</b> y <b>6 blancos</b>. Se saca uno al azar, se <b>devuelve</b>, y se saca otro. ¿Cuál es la probabilidad de que <b>ambos</b> sean negros?",
+ "alternativas": [
+  "$\\dfrac{2}{15}$",
+  "$\\dfrac{2}{5}$",
+  "$\\dfrac{4}{5}$",
+  "$\\dfrac{4}{25}$"
+ ],
+ "valores": [
+  "2/15",
+  "2/5",
+  "4/5",
+  "4/25"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Primera extracción: $$P(N) = \\frac{4}{10} = \\frac{2}{5}$$",
+  "Como se devuelve, la segunda es igual: $$\\frac{2}{5} \\cdot \\frac{2}{5} = \\frac{4}{25}$$"
+ ],
+ "trampa": "Calcular como si no se devolviera, $\\dfrac{4}{10} \\cdot \\dfrac{3}{9}$ (A), o sumar las probabilidades (C).",
+ "clave": "Para «esto <b>y</b> esto» en extracciones independientes, se <b>multiplican</b> las probabilidades.",
+ "verificacion": "p = Rational(4, 10); respuesta = p*p",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Primera extracción",
+     "$P = \\dfrac{4}{10} = \\dfrac{2}{5}$"
+    ],
+    "voz": "Hay cuatro negros de diez: dos quintos."
+   },
+   {
+    "lineas": [
+     "Se devuelve: igual",
+     "$\\dfrac{2}{5} \\cdot \\dfrac{2}{5} = \\dfrac{4}{25}$"
+    ],
+    "voz": "Como el calcetín se devuelve, la segunda vez es igual. Multiplicamos: cuatro veinticincoavos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: cuatro veinticincoavos. Con reposición, las probabilidades no cambian entre extracciones. Si no se devolviera, la segunda sería tres novenos. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "438"
+}

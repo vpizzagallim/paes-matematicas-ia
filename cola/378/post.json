@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Probabilidad y estadística",
+ "tema": "Percentil: tu lugar en el ensayo",
+ "gancho": "¿Qué es el percentil? 📊",
+ "enunciado": "En un ensayo PAES rindieron <b>250 estudiantes</b>. El puntaje de Camila quedó en el <b>percentil 84</b>. Aproximadamente, ¿cuántos estudiantes obtuvieron un puntaje <b>menor o igual</b> que el de ella?",
+ "alternativas": [
+  "84",
+  "166",
+  "40",
+  "210"
+ ],
+ "valores": [
+  "84",
+  "166",
+  "40",
+  "210"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Percentil 84: el 84% de los datos es menor o igual a ese valor.",
+  "$$0{,}84 \\cdot 250 = 210$$"
+ ],
+ "trampa": "Creer que el percentil es la cantidad de estudiantes (A), o contar los que la superaron (C).",
+ "clave": "El percentil $k$ deja <b>el $k\\%$ de los datos</b> bajo o igual a ese valor.",
+ "verificacion": "respuesta = Rational(84, 100)*250",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Percentil 84: el 84%",
+     "$0{,}84 \\cdot 250 = 210$"
+    ],
+    "voz": "Percentil ochenta y cuatro significa que el ochenta y cuatro por ciento obtuvo un puntaje menor o igual."
+   },
+   {
+    "lineas": [
+     "Sobre ella",
+     "$250 - 210 = 40$"
+    ],
+    "voz": "Eso es doscientos diez de doscientos cincuenta. Solo cuarenta estudiantes la superaron."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: doscientos diez. El percentil no es el puesto ni el puntaje: es el porcentaje de datos que quedan bajo ese valor. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "378"
+}

@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Números",
+ "tema": "Total a partir de un porcentaje: encuesta del liceo",
+ "gancho": "¿Cuántos respondieron? 📋",
+ "enunciado": "En una encuesta del liceo, <b>84 estudiantes</b> dijeron que llegan en bicicleta, y ellos corresponden al <b>35%</b> de los encuestados. ¿Cuántos estudiantes respondieron la encuesta?",
+ "alternativas": [
+  "119",
+  "29,4",
+  "240",
+  "294"
+ ],
+ "valores": [
+  "119",
+  "147/5",
+  "240",
+  "294"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Si $x$ es el total: $$0{,}35 \\cdot x = 84$$",
+  "Despejando: $$x = \\frac{84}{0{,}35} = 240$$"
+ ],
+ "trampa": "Calcular el 35% de 84 (B), o sumar 84 y 35 (A).",
+ "clave": "Si conoces la <b>parte</b> y el porcentaje, el total es $\\text{parte} : \\dfrac{p}{100}$.",
+ "verificacion": "x = symbols('x'); respuesta = solve(Eq(Rational(35, 100)*x, 84), x)[0]",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "La parte es el 35%",
+     "$0{,}35 \\cdot x = 84$"
+    ],
+    "voz": "Ochenta y cuatro estudiantes son el treinta y cinco por ciento del total."
+   },
+   {
+    "lineas": [
+     "Despejamos",
+     "$x = 84 : 0{,}35 = 240$"
+    ],
+    "voz": "Ochenta y cuatro dividido en cero coma treinta y cinco da doscientos cuarenta."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: doscientos cuarenta. Aquí ochenta y cuatro ya es el porcentaje. Para volver al total se divide, no se multiplica. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "387"
+}

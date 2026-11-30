@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Álgebra y funciones",
+ "tema": "Función afín: Celsius a Fahrenheit",
+ "gancho": "Frío en Calama 🥶",
+ "enunciado": "La temperatura en grados Fahrenheit se obtiene con $F = 1{,}8\\,C + 32$. Si en Calama la mínima fue de $-5\\ ^\\circ\\text{C}$, ¿a cuántos grados Fahrenheit corresponde?",
+ "alternativas": [
+  "48,6 °F",
+  "41 °F",
+  "23 °F",
+  "−41 °F"
+ ],
+ "valores": [
+  "243/5",
+  "41",
+  "23",
+  "-41"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Se reemplaza $C = -5$: $$1{,}8 \\cdot (-5) = -9$$",
+  "Se suma 32: $$-9 + 32 = 23$$"
+ ],
+ "trampa": "Olvidar el signo negativo (B), o sumar antes de multiplicar, $1{,}8 \\cdot (-5 + 32)$ (A).",
+ "clave": "En una función afín $f(x) = mx + n$, primero se multiplica por $m$ y después se suma $n$.",
+ "verificacion": "C = -5; respuesta = Rational(18, 10)*C + 32",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Multiplicamos",
+     "$1{,}8 \\cdot (-5) = -9$"
+    ],
+    "voz": "Uno coma ocho por menos cinco es menos nueve."
+   },
+   {
+    "lineas": [
+     "Sumamos treinta y dos",
+     "$-9 + 32 = 23$"
+    ],
+    "voz": "Menos nueve más treinta y dos: veintitrés grados Fahrenheit."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: veintitrés grados Fahrenheit. Respeta el orden: primero multiplica, después suma. Y no pierdas el signo menos en el camino. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "382"
+}

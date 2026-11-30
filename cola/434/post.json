@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Probabilidad y estadística",
+ "tema": "Combinaciones con un integrante fijo",
+ "gancho": "Sofía va sí o sí 🎤",
+ "enunciado": "De <b>10 estudiantes</b> se elegirá un equipo de debate de <b>4 integrantes</b>. Si <b>Sofía</b> debe estar sí o sí en el equipo, ¿cuántos equipos distintos se pueden formar?",
+ "alternativas": [
+  "210",
+  "504",
+  "126",
+  "84"
+ ],
+ "valores": [
+  "210",
+  "504",
+  "126",
+  "84"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Sofía ya tiene su cupo: quedan <b>3 cupos</b> para <b>9 estudiantes</b>.",
+  "$$\\binom{9}{3} = \\frac{9 \\cdot 8 \\cdot 7}{3 \\cdot 2 \\cdot 1} = 84$$"
+ ],
+ "trampa": "Ignorar la condición, $\\dbinom{10}{4}$ (A), elegir 4 de los 9 restantes (C), o considerar el orden, $9 \\cdot 8 \\cdot 7$ (B).",
+ "clave": "Si alguien <b>debe</b> estar, se le asigna su lugar y se combinan los cupos que quedan con las personas que quedan.",
+ "verificacion": "respuesta = binomial(10 - 1, 4 - 1)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Fijamos a Sofía",
+     "$3 \\text{ cupos},\\ 9 \\text{ personas}$"
+    ],
+    "voz": "Sofía ya está. Quedan tres cupos para los otros nueve estudiantes."
+   },
+   {
+    "lineas": [
+     "Combinamos",
+     "$\\dbinom{9}{3} = 84$"
+    ],
+    "voz": "Nueve por ocho por siete, dividido por seis: ochenta y cuatro equipos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: ochenta y cuatro. Una condición obligatoria se resuelve primero: ubica a quien debe estar y combina el resto. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "434"
+}

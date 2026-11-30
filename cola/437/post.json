@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Geometría",
+ "tema": "Área del manto de un cilindro: etiqueta de lata",
+ "gancho": "La etiqueta de la lata 🥫",
+ "enunciado": "Una lata de bebida tiene forma de cilindro de <b>radio 3 cm</b> y <b>altura 12 cm</b>. ¿Cuánto papel se necesita para una etiqueta que cubra <b>solo el manto</b>, sin las tapas?",
+ "alternativas": [
+  "$108\\pi$ cm²",
+  "$72\\pi$ cm²",
+  "$36\\pi$ cm²",
+  "$90\\pi$ cm²"
+ ],
+ "valores": [
+  "108*pi",
+  "72*pi",
+  "36*pi",
+  "90*pi"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "El manto desenrollado es un rectángulo de largo $$2\\pi \\cdot 3 = 6\\pi$$",
+  "Por la altura: $$6\\pi \\cdot 12 = 72\\pi$$"
+ ],
+ "trampa": "Calcular el volumen, $\\pi r^2 h$ (A), u olvidar el 2 del perímetro (C).",
+ "clave": "Área del manto de un cilindro: $2\\pi r h$, el perímetro de la base por la altura.",
+ "verificacion": "r, h = 3, 12; respuesta = 2*pi*r*h",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "El manto es un rectángulo",
+     "$2\\pi \\cdot 3 = 6\\pi$"
+    ],
+    "voz": "Si desenrollas la etiqueta, es un rectángulo. Su largo es el perímetro de la base: seis pi."
+   },
+   {
+    "lineas": [
+     "Por la altura",
+     "$6\\pi \\cdot 12 = 72\\pi$"
+    ],
+    "voz": "Por la altura de doce centímetros: setenta y dos pi centímetros cuadrados."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: setenta y dos pi centímetros cuadrados. La etiqueta es solo el manto: dos pi por radio por altura. Si sumas las tapas, es el área total; si usas el área de la base por la altura, es el volumen. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "437"
+}

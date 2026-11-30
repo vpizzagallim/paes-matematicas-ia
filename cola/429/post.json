@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Geometría",
+ "tema": "Ponderación y resta de vectores",
+ "gancho": "Combina vectores ➡️",
+ "enunciado": "Sean los vectores $\\vec{u} = (2, -1)$ y $\\vec{v} = (-3, 4)$. ¿Cuál es el vector $$3\\vec{u} - \\vec{v}$$?",
+ "alternativas": [
+  "$(9, -7)$",
+  "$(3, 1)$",
+  "$(5, -5)$",
+  "$(9, 1)$"
+ ],
+ "valores": [
+  "9-7*I",
+  "3+I",
+  "5-5*I",
+  "9+I"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Se pondera: $$3\\vec{u} = (6, -3)$$",
+  "Se resta coordenada a coordenada: $$(6 - (-3),\\ -3 - 4) = (9, -7)$$"
+ ],
+ "trampa": "Sumar $\\vec{v}$ en vez de restarlo (B), u olvidar multiplicar por 3 (C).",
+ "clave": "Restar un vector es sumar su <b>opuesto</b>: se cambia el signo de cada coordenada.",
+ "verificacion": "u = Matrix([2, -1]); v = Matrix([-3, 4]); w = 3*u - v; respuesta = w[0] + I*w[1]",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Ponderamos",
+     "$3\\vec{u} = (6, -3)$"
+    ],
+    "voz": "Tres veces u es seis, menos tres."
+   },
+   {
+    "lineas": [
+     "Restamos v",
+     "$(6 + 3,\\ -3 - 4) = (9, -7)$"
+    ],
+    "voz": "Restar v es cambiarle el signo: seis más tres da nueve, y menos tres menos cuatro da menos siete."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: nueve, menos siete. Al restar un vector, cambia el signo de cada coordenada. El error más común es en la segunda: menos tres menos cuatro es menos siete, no uno. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "429"
+}

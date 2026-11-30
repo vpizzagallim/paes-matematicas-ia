@@ -1,0 +1,40 @@
+{
+ "formato": "dato",
+ "musica": "rock",
+ "texto_post": "💡 Probabilidad del complemento: a veces es más fácil calcular lo contrario 🎲 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Probabilidad #TipsPAES",
+ "pizarra_dato": {
+  "cartel": "💡 TRUCO PAES",
+  "subtitulo": "El complemento",
+  "intro_voz": "Truco PAES: cuando es más fácil calcular lo contrario.",
+  "titulo": "Complemento",
+  "pasos": [
+   {
+    "lineas": [
+     "Lo que no ocurre",
+     "$P(\\text{no } A) = 1 - P(A)$"
+    ],
+    "voz": "La probabilidad de que algo no ocurra es uno menos la probabilidad de que ocurra."
+   },
+   {
+    "lineas": [
+     "Ejemplo: 2 monedas",
+     "$P(\\text{ninguna cara}) = \\dfrac{1}{4}$"
+    ],
+    "voz": "Al lanzar dos monedas, la probabilidad de no sacar ninguna cara es un cuarto."
+   },
+   {
+    "lineas": [
+     "Al menos una cara",
+     "$1 - \\dfrac{1}{4} = \\dfrac{3}{4}$"
+    ],
+    "voz": "Entonces, sacar al menos una cara es uno menos un cuarto: tres cuartos."
+   }
+  ],
+  "remate": "«Al menos uno» → 1 − P",
+  "cierre": {
+   "voz": "Cuando leas «al menos uno», piensa en el complemento."
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-18"
+}

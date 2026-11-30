@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Álgebra y funciones",
+ "tema": "Factorización por factor común",
+ "gancho": "Saca el factor común 🧲",
+ "enunciado": "¿Cuál de las siguientes expresiones es la factorización de $$6x^2 - 9x$$?",
+ "alternativas": [
+  "$3x(2x + 3)$",
+  "$3x(2x - 3)$",
+  "$6x(x - 9)$",
+  "$3x(2x - 9)$"
+ ],
+ "valores": [
+  "3*x*(2*x + 3)",
+  "3*x*(2*x - 3)",
+  "6*x*(x - 9)",
+  "3*x*(2*x - 9)"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "El mayor factor común de $6x^2$ y $9x$ es $$3x$$",
+  "Se divide cada término por $3x$: $$6x^2 : 3x = 2x \\qquad 9x : 3x = 3$$ $$3x(2x - 3)$$"
+ ],
+ "trampa": "Sacar el factor común solo del primer término (D), o cambiar el signo (A).",
+ "clave": "Para comprobar una factorización, <b>multiplica</b> de vuelta y debe darte la expresión original.",
+ "verificacion": "x = symbols('x'); respuesta = factor(6*x**2 - 9*x)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Factor común",
+     "$3x$"
+    ],
+    "voz": "El factor común de seis x al cuadrado y nueve x es tres x."
+   },
+   {
+    "lineas": [
+     "Dividimos cada término",
+     "$3x(2x - 3)$"
+    ],
+    "voz": "Seis x al cuadrado dividido en tres x es dos x. Nueve x dividido en tres x es tres. Queda tres x por dos x menos tres."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: tres x por dos x menos tres. El factor común se divide en todos los términos, no solo en el primero. Multiplica de vuelta para comprobar. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "405"
+}

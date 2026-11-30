@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Probabilidad y estadística",
+ "tema": "Media y mediana con un dato extremo",
+ "gancho": "El que vive lejos 🚌",
+ "enunciado": "Los minutos que tardan 7 amigos en llegar al colegio son: <b>15, 20, 20, 25, 30, 35 y 86</b>. ¿Cuál es la <b>diferencia</b> entre la media y la mediana?",
+ "alternativas": [
+  "8",
+  "13,5",
+  "13",
+  "5"
+ ],
+ "valores": [
+  "8",
+  "27/2",
+  "13",
+  "5"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Media: $$\\frac{231}{7} = 33$$",
+  "Mediana (dato central): 25. Diferencia: $$33 - 25 = 8$$"
+ ],
+ "trampa": "Restar la moda en vez de la mediana (C), o dividir la suma por 6 (B).",
+ "clave": "Un <b>dato extremo</b> arrastra la media, pero casi no mueve la mediana.",
+ "verificacion": "d = [15, 20, 20, 25, 30, 35, 86]; respuesta = Rational(sum(d), len(d)) - sorted(d)[len(d)//2]",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Media",
+     "$\\dfrac{231}{7} = 33$"
+    ],
+    "voz": "La suma de los tiempos es doscientos treinta y uno; dividida en siete, la media es treinta y tres minutos."
+   },
+   {
+    "lineas": [
+     "Mediana y diferencia",
+     "$33 - 25 = 8$"
+    ],
+    "voz": "La mediana es el dato del centro, veinticinco. La diferencia es ocho minutos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: ocho minutos. Un dato extremo, como el de ochenta y seis minutos, tira la media hacia arriba, pero casi no mueve la mediana. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "423"
+}

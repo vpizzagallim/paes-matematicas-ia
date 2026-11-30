@@ -1,0 +1,40 @@
+{
+ "formato": "dato",
+ "musica": "rock",
+ "texto_post": "💡 Propiedades de potencias en 30 segundos ⚡ Multiplicar, potencia de potencia y exponente cero. Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Potencias #TipsPAES",
+ "pizarra_dato": {
+  "cartel": "💡 DATO PAES",
+  "subtitulo": "3 reglas de potencias",
+  "intro_voz": "Dato PAES: tres reglas de potencias que tienes que dominar.",
+  "titulo": "Potencias",
+  "pasos": [
+   {
+    "lineas": [
+     "Misma base, se multiplican",
+     "$a^m \\cdot a^n = a^{m+n}$"
+    ],
+    "voz": "Si multiplicas potencias de igual base, los exponentes se suman. Dos al cubo por dos a la cuarta es dos a la siete."
+   },
+   {
+    "lineas": [
+     "Potencia de una potencia",
+     "$(a^m)^n = a^{m \\cdot n}$"
+    ],
+    "voz": "Si elevas una potencia a otra, los exponentes se multiplican."
+   },
+   {
+    "lineas": [
+     "Exponente cero",
+     "$a^0 = 1 \\quad (a \\neq 0)$"
+    ],
+    "voz": "Y cualquier número distinto de cero elevado a cero da uno."
+   }
+  ],
+  "remate": "Sumar · Multiplicar · Uno",
+  "cierre": {
+   "voz": "Multiplicar potencias suma exponentes; potencia de potencia los multiplica. Guárdalo."
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-02"
+}

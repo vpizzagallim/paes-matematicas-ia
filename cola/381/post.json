@@ -1,0 +1,56 @@
+{
+ "nivel": "M2",
+ "eje": "Números",
+ "tema": "Logaritmos de distinta base",
+ "gancho": "Ojo con el signo ➖",
+ "enunciado": "¿Cuál es el valor de $$\\log_2\\left(\\dfrac{1}{8}\\right) + \\log_3 81$$?",
+ "alternativas": [
+  "1",
+  "7",
+  "−7",
+  "−1"
+ ],
+ "valores": [
+  "1",
+  "7",
+  "-7",
+  "-1"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Como $2^{-3} = \\dfrac{1}{8}$: $$\\log_2\\left(\\frac{1}{8}\\right) = -3$$",
+  "Como $3^4 = 81$: $$\\log_3 81 = 4$$ Entonces $$-3 + 4 = 1$$"
+ ],
+ "trampa": "Olvidar que el logaritmo de una fracción menor que 1 es negativo y sumar $3 + 4$ (B), o confundir los exponentes y obtener $-4 + 3$ (D).",
+ "clave": "$\\log_b x = y$ significa $b^y = x$. Si $0 < x < 1$ y $b > 1$, el logaritmo es <b>negativo</b>.",
+ "verificacion": "respuesta = simplify(log(Rational(1, 8), 2) + log(81, 3))",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Primer logaritmo",
+     "$2^{-3} = \\dfrac{1}{8}$"
+    ],
+    "voz": "Dos elevado a menos tres es un octavo, así que el primer logaritmo vale menos tres."
+   },
+   {
+    "lineas": [
+     "Segundo logaritmo",
+     "$3^4 = 81$"
+    ],
+    "voz": "Tres a la cuarta es ochenta y uno: el segundo vale cuatro."
+   },
+   {
+    "lineas": [
+     "Sumamos",
+     "$-3 + 4 = 1$"
+    ],
+    "voz": "Menos tres más cuatro: uno."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: uno. Pregúntate siempre a qué exponente hay que elevar la base. Si el número es una fracción menor que uno, el exponente es negativo. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "381"
+}

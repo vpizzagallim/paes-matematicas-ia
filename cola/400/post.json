@@ -1,0 +1,83 @@
+{
+ "formato": "sketch",
+ "musica": "payaso",
+ "texto_post": "Promo 4x3 en la heladería 🍦☀️ Benja invitó a sus amigos. ¿Cuánto sale cada helado en realidad? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Verano #Helados",
+ "escenas": [
+  {
+   "fondo": "aula",
+   "personaje": "benja",
+   "expresion": "feliz",
+   "entrada": "caminando",
+   "voz": "¡Promo cuatro por tres en helados! Yo invito.",
+   "efecto": "boing",
+   "t_efecto": 0.75
+  },
+  {
+   "fondo": "aula",
+   "personaje": "benja",
+   "expresion": "sorpresa",
+   "cartel": "🍦 $1.800 cada uno<br>Lleva 4, paga 3",
+   "efecto": "redoble",
+   "t_cartel": 0.1,
+   "dur_min": 2.4
+  },
+  {
+   "fondo": "aula",
+   "personaje": "benja",
+   "expresion": "nervioso",
+   "voz": "¿Y cuánto le cobro a cada uno después?",
+   "efecto": "tictac"
+  },
+  {
+   "fondo": "aula",
+   "personaje": "profe",
+   "expresion": "feliz",
+   "entrada": "derecha",
+   "cartel": "¿Lo sacas en 15 segundos? 🧠",
+   "t_cartel": 0.9,
+   "y_cartel": 700,
+   "voz": "Saca el precio por helado, Benja. ¿Cuánto es?"
+  }
+ ],
+ "problema": {
+  "nivel": "M1",
+  "enunciado": "Cada helado cuesta <b>\\$1.800</b> y hay promoción <b>4x3</b>: llevas 4 y pagas 3. Si Benja compra 4, ¿cuánto pagó <b>en promedio por helado</b>?",
+  "alternativas": [
+   "\\$1.350",
+   "\\$1.200",
+   "\\$1.800",
+   "\\$450"
+  ],
+  "valores": [
+   "1350",
+   "1200",
+   "1800",
+   "450"
+  ],
+  "correcta": 0,
+  "verificacion": "total = 3*1800; respuesta = Rational(total, 4)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Lo que paga",
+      "$3 \\cdot 1.800 = 5.400$"
+     ],
+     "voz": "Paga solo tres helados: cinco mil cuatrocientos pesos."
+    },
+    {
+     "lineas": [
+      "Entre los cuatro",
+      "$5.400 \\div 4 = 1.350$"
+     ],
+     "voz": "Pero se lleva cuatro: cinco mil cuatrocientos dividido en cuatro, mil trescientos cincuenta."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta es la a: mil trescientos cincuenta pesos. El total se divide por los que te llevas, no por los que pagas."
+   }
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-07"
+}

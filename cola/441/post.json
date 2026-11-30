@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Números",
+ "tema": "Diferencia de alturas con números enteros",
+ "gancho": "Del fondo del mar al cielo 🐋",
+ "enunciado": "Una ballena se sumerge a <b>1.250 m bajo</b> el nivel del mar y, en ese momento, un cóndor vuela a <b>3.400 m sobre</b> el nivel del mar. ¿Cuál es la <b>diferencia de altura</b> entre ambos?",
+ "alternativas": [
+  "3.400 m",
+  "2.150 m",
+  "−4.650 m",
+  "4.650 m"
+ ],
+ "valores": [
+  "3400",
+  "2150",
+  "-4650",
+  "4650"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Alturas con signo: $$+3.400 \\text{ y } -1.250$$",
+  "Diferencia: $$3.400 - (-1.250) = 3.400 + 1.250 = 4.650$$"
+ ],
+ "trampa": "Restar los valores sin considerar el signo (B), o restar en el orden inverso y dar una distancia negativa (C).",
+ "clave": "Restar un negativo es <b>sumar</b>: $a - (-b) = a + b$.",
+ "verificacion": "condor, ballena = 3400, -1250; respuesta = abs(condor - ballena)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Con signo",
+     "$3.400 \\ \\text{y}\\ -1.250$"
+    ],
+    "voz": "El cóndor está en más tres mil cuatrocientos, y la ballena en menos mil doscientos cincuenta."
+   },
+   {
+    "lineas": [
+     "Restamos",
+     "$3.400 - (-1.250) = 4.650$"
+    ],
+    "voz": "Restar un negativo es sumar: tres mil cuatrocientos más mil doscientos cincuenta, cuatro mil seiscientos cincuenta."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: cuatro mil seiscientos cincuenta metros. Cuando uno está bajo cero y el otro sobre cero, las distancias se suman. Restar un negativo es sumar. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "441"
+}

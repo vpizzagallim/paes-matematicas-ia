@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Números",
+ "tema": "Jerarquía de operaciones",
+ "gancho": "¿Qué se hace primero? 🧮",
+ "enunciado": "¿Cuál es el valor de $$18 - 6 : 3 \\cdot 2 + 4$$?",
+ "alternativas": [
+  "21",
+  "18",
+  "12",
+  "6"
+ ],
+ "valores": [
+  "21",
+  "18",
+  "12",
+  "6"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "Primero división y multiplicación, de izquierda a derecha: $$6 : 3 \\cdot 2 = 2 \\cdot 2 = 4$$",
+  "Luego sumas y restas: $$18 - 4 + 4 = 18$$"
+ ],
+ "trampa": "Operar todo de izquierda a derecha sin jerarquía (C), o multiplicar $3 \\cdot 2$ antes de dividir (A).",
+ "clave": "Orden: paréntesis, potencias, <b>multiplicación y división</b> (de izquierda a derecha) y al final sumas y restas.",
+ "verificacion": "respuesta = 18 - Rational(6, 3)*2 + 4",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Primero dividir y multiplicar",
+     "$6 : 3 \\cdot 2 = 4$"
+    ],
+    "voz": "Primero la división y la multiplicación, de izquierda a derecha: seis dividido en tres es dos, por dos, cuatro."
+   },
+   {
+    "lineas": [
+     "Después sumar y restar",
+     "$18 - 4 + 4 = 18$"
+    ],
+    "voz": "Ahora dieciocho menos cuatro más cuatro: dieciocho."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: dieciocho. Multiplicación y división van antes que sumas y restas, y entre ellas se avanza de izquierda a derecha. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "395"
+}

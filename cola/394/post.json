@@ -1,0 +1,56 @@
+{
+ "nivel": "M2",
+ "eje": "Álgebra y funciones",
+ "tema": "Función exponencial a partir de dos datos",
+ "gancho": "Levaduras en el laboratorio 🧪",
+ "enunciado": "Un cultivo de levaduras se modela con $f(t) = a \\cdot b^t$, con $t$ en horas. Si $f(0) = 3$ y $f(2) = 48$ (en miles), ¿cuántos miles habrá a las <b>3 horas</b>?",
+ "alternativas": [
+  "70,5",
+  "96",
+  "768",
+  "192"
+ ],
+ "valores": [
+  "141/2",
+  "96",
+  "768",
+  "192"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Con $t = 0$: $$a \\cdot b^0 = a = 3$$",
+  "Con $t = 2$: $$3b^2 = 48 \\Rightarrow b = 4$$ Entonces $$f(3) = 3 \\cdot 4^3 = 192$$"
+ ],
+ "trampa": "Olvidar sacar la raíz y usar $b = 16$ (C), o suponer un crecimiento lineal (A).",
+ "clave": "En $f(t) = a \\cdot b^t$, $a$ es el <b>valor inicial</b> y $b$ el <b>factor</b> por cada unidad de tiempo.",
+ "verificacion": "a, b = symbols('a b', positive=True); s = solve([Eq(a*b**0, 3), Eq(a*b**2, 48)], [a, b], dict=True)[0]; respuesta = s[a]*s[b]**3",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Valor inicial",
+     "$f(0) = a = 3$"
+    ],
+    "voz": "Al reemplazar cero, la potencia vale uno: a es tres."
+   },
+   {
+    "lineas": [
+     "El factor",
+     "$3b^2 = 48 \\Rightarrow b = 4$"
+    ],
+    "voz": "Tres por be al cuadrado es cuarenta y ocho: be al cuadrado es dieciséis, y be es cuatro."
+   },
+   {
+    "lineas": [
+     "A las tres horas",
+     "$3 \\cdot 4^3 = 192$"
+    ],
+    "voz": "Tres por cuatro al cubo: ciento noventa y dos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: ciento noventa y dos mil levaduras. Primero saca el valor inicial con t igual a cero, y después el factor con el otro dato. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "394"
+}

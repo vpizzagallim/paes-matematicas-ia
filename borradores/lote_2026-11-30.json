@@ -1,0 +1,2782 @@
+[
+ {
+  "nivel": "M1",
+  "eje": "Números",
+  "tema": "Estimación de raíces: lado de un patio",
+  "gancho": "¿Entre qué números está? 📏",
+  "enunciado": "Un patio cuadrado tiene <b>70 m²</b> de área. ¿Entre qué números enteros consecutivos está la medida de su <b>lado</b>, en metros?",
+  "alternativas": [
+   "Entre 7 y 8",
+   "Entre 8 y 9",
+   "Entre 35 y 36",
+   "Entre 9 y 10"
+  ],
+  "valores": [
+   "7",
+   "8",
+   "35",
+   "9"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "El lado es $$\\sqrt{70}$$",
+   "Se buscan los cuadrados perfectos vecinos: $$8^2 = 64 < 70 < 81 = 9^2$$ Por lo tanto, $$8 < \\sqrt{70} < 9$$"
+  ],
+  "trampa": "Dividir el área por 2, como si la raíz fuera la mitad (C), o guiarse por el primer dígito de 70 (A).",
+  "clave": "Para ubicar $\\sqrt{n}$, busca los <b>cuadrados perfectos</b> que encierran a $n$.",
+  "verificacion": "respuesta = floor(sqrt(70))",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "El lado es la raíz",
+      "$\\ell = \\sqrt{70}$"
+     ],
+     "voz": "Si el área es setenta, el lado es raíz de setenta."
+    },
+    {
+     "lineas": [
+      "Cuadrados vecinos",
+      "$64 < 70 < 81$"
+     ],
+     "voz": "Ocho al cuadrado es sesenta y cuatro, y nueve al cuadrado es ochenta y uno. Setenta queda entremedio."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: entre ocho y nueve. Para estimar una raíz, busca los cuadrados perfectos más cercanos. Sacar la mitad no tiene nada que ver con la raíz. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Números",
+  "tema": "Rapidez constante: trote en el parque",
+  "gancho": "Ritmo de trote 🏃",
+  "enunciado": "Catalina trota a ritmo constante y recorre <b>3 km en 18 minutos</b>. A ese mismo ritmo, ¿cuánto demora en recorrer <b>5 km</b>?",
+  "alternativas": [
+   "23 minutos",
+   "20 minutos",
+   "30 minutos",
+   "10,8 minutos"
+  ],
+  "valores": [
+   "23",
+   "20",
+   "30",
+   "54/5"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Minutos por kilómetro: $$18 : 3 = 6$$",
+   "Para 5 km: $$6 \\cdot 5 = 30 \\text{ minutos}$$"
+  ],
+  "trampa": "Sumar los 2 km de diferencia a los minutos (B), o invertir la proporción, $\\dfrac{18 \\cdot 3}{5}$ (D).",
+  "clave": "A ritmo constante, tiempo y distancia son <b>directamente proporcionales</b>: calcula el tiempo por unidad.",
+  "verificacion": "x = symbols('x'); respuesta = solve(Eq(Rational(18, 3), x/5), x)[0]",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Por kilómetro",
+      "$18 : 3 = 6 \\text{ min}$"
+     ],
+     "voz": "Dieciocho minutos en tres kilómetros son seis minutos por kilómetro."
+    },
+    {
+     "lineas": [
+      "Para cinco kilómetros",
+      "$6 \\cdot 5 = 30 \\text{ min}$"
+     ],
+     "voz": "Seis por cinco: treinta minutos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: treinta minutos. Más distancia al mismo ritmo significa más tiempo en la misma proporción. Si te sale menos de dieciocho minutos, armaste la proporción al revés. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Números",
+  "tema": "Total a partir de un porcentaje: encuesta del liceo",
+  "gancho": "¿Cuántos respondieron? 📋",
+  "enunciado": "En una encuesta del liceo, <b>84 estudiantes</b> dijeron que llegan en bicicleta, y ellos corresponden al <b>35%</b> de los encuestados. ¿Cuántos estudiantes respondieron la encuesta?",
+  "alternativas": [
+   "119",
+   "29,4",
+   "240",
+   "294"
+  ],
+  "valores": [
+   "119",
+   "147/5",
+   "240",
+   "294"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Si $x$ es el total: $$0{,}35 \\cdot x = 84$$",
+   "Despejando: $$x = \\frac{84}{0{,}35} = 240$$"
+  ],
+  "trampa": "Calcular el 35% de 84 (B), o sumar 84 y 35 (A).",
+  "clave": "Si conoces la <b>parte</b> y el porcentaje, el total es $\\text{parte} : \\dfrac{p}{100}$.",
+  "verificacion": "x = symbols('x'); respuesta = solve(Eq(Rational(35, 100)*x, 84), x)[0]",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "La parte es el 35%",
+      "$0{,}35 \\cdot x = 84$"
+     ],
+     "voz": "Ochenta y cuatro estudiantes son el treinta y cinco por ciento del total."
+    },
+    {
+     "lineas": [
+      "Despejamos",
+      "$x = 84 : 0{,}35 = 240$"
+     ],
+     "voz": "Ochenta y cuatro dividido en cero coma treinta y cinco da doscientos cuarenta."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: doscientos cuarenta. Aquí ochenta y cuatro ya es el porcentaje. Para volver al total se divide, no se multiplica. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Números",
+  "tema": "Jerarquía de operaciones",
+  "gancho": "¿Qué se hace primero? 🧮",
+  "enunciado": "¿Cuál es el valor de $$18 - 6 : 3 \\cdot 2 + 4$$?",
+  "alternativas": [
+   "21",
+   "18",
+   "12",
+   "6"
+  ],
+  "valores": [
+   "21",
+   "18",
+   "12",
+   "6"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Primero división y multiplicación, de izquierda a derecha: $$6 : 3 \\cdot 2 = 2 \\cdot 2 = 4$$",
+   "Luego sumas y restas: $$18 - 4 + 4 = 18$$"
+  ],
+  "trampa": "Operar todo de izquierda a derecha sin jerarquía (C), o multiplicar $3 \\cdot 2$ antes de dividir (A).",
+  "clave": "Orden: paréntesis, potencias, <b>multiplicación y división</b> (de izquierda a derecha) y al final sumas y restas.",
+  "verificacion": "respuesta = 18 - Rational(6, 3)*2 + 4",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Primero dividir y multiplicar",
+      "$6 : 3 \\cdot 2 = 4$"
+     ],
+     "voz": "Primero la división y la multiplicación, de izquierda a derecha: seis dividido en tres es dos, por dos, cuatro."
+    },
+    {
+     "lineas": [
+      "Después sumar y restar",
+      "$18 - 4 + 4 = 18$"
+     ],
+     "voz": "Ahora dieciocho menos cuatro más cuatro: dieciocho."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: dieciocho. Multiplicación y división van antes que sumas y restas, y entre ellas se avanza de izquierda a derecha. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Números",
+  "tema": "Producto de raíces: área de un rectángulo",
+  "gancho": "Raíces que se multiplican ✖️",
+  "enunciado": "Un rectángulo mide $\\sqrt{12}$ cm de largo y $\\sqrt{3}$ cm de ancho. ¿Cuál es su <b>área</b>?",
+  "alternativas": [
+   "$2\\sqrt{3}$ cm²",
+   "$\\sqrt{15}$ cm²",
+   "36 cm²",
+   "6 cm²"
+  ],
+  "valores": [
+   "2*sqrt(3)",
+   "sqrt(15)",
+   "36",
+   "6"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Raíces del mismo índice se multiplican por dentro: $$\\sqrt{12} \\cdot \\sqrt{3} = \\sqrt{36}$$",
+   "Y $$\\sqrt{36} = 6$$"
+  ],
+  "trampa": "Sumar los números de adentro, $\\sqrt{12 + 3}$ (B), u olvidar sacar la raíz al final (C).",
+  "clave": "$\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}$, pero $\\sqrt{a} + \\sqrt{b} \\ne \\sqrt{a + b}$.",
+  "verificacion": "respuesta = sqrt(12)*sqrt(3)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Multiplicamos por dentro",
+      "$\\sqrt{12} \\cdot \\sqrt{3} = \\sqrt{36}$"
+     ],
+     "voz": "El área es largo por ancho. Raíz de doce por raíz de tres es raíz de treinta y seis."
+    },
+    {
+     "lineas": [
+      "Sacamos la raíz",
+      "$\\sqrt{36} = 6$"
+     ],
+     "voz": "Y raíz de treinta y seis es seis."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: seis centímetros cuadrados. Las raíces del mismo índice se multiplican por dentro. Con la suma no pasa lo mismo. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Números",
+  "tema": "Oferta 3x2 como porcentaje de descuento",
+  "gancho": "¿3x2 o descuento? 🛒",
+  "enunciado": "En una farmacia, un protector solar cuesta <b>\\$12.000</b> y está en oferta <b>«lleve 3 y pague 2»</b>. ¿A qué porcentaje de descuento sobre el total de los 3 equivale la oferta?",
+  "alternativas": [
+   "≈ 66,7%",
+   "≈ 33,3%",
+   "25%",
+   "50%"
+  ],
+  "valores": [
+   "200/3",
+   "100/3",
+   "25",
+   "50"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Sin oferta, 3 cuestan $$3 \\cdot 12.000 = 36.000$$ y se pagan $$24.000$$",
+   "Se ahorran 12.000: $$\\frac{12.000}{36.000} = \\frac{1}{3} \\approx 33{,}3\\%$$"
+  ],
+  "trampa": "Pensar que «uno gratis de dos» es 50% (D), o dar el porcentaje que <b>sí</b> se paga (A).",
+  "clave": "Descuento porcentual: $\\dfrac{\\text{ahorro}}{\\text{precio original}} \\cdot 100$.",
+  "verificacion": "precio = 12000; respuesta = Rational(3*precio - 2*precio, 3*precio)*100",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Lo que ahorras",
+      "$36.000 - 24.000 = 12.000$"
+     ],
+     "voz": "Tres protectores cuestan treinta y seis mil, y pagas veinticuatro mil. Ahorras doce mil."
+    },
+    {
+     "lineas": [
+      "Sobre el total",
+      "$\\dfrac{12.000}{36.000} \\approx 33{,}3\\%$"
+     ],
+     "voz": "Doce mil sobre treinta y seis mil es un tercio: más o menos treinta y tres por ciento."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: treinta y tres coma tres por ciento. Un tres por dos regala uno de cada tres productos, no la mitad. Por eso equivale a un tercio de descuento. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Números",
+  "tema": "División de decimales: botellas de agua",
+  "gancho": "Llenando botellas 💧",
+  "enunciado": "Una familia reparte <b>12 litros</b> de agua de un bidón en botellas de <b>1,5 litros</b>. ¿Cuántas botellas llena completamente?",
+  "alternativas": [
+   "80",
+   "8",
+   "18",
+   "10,5"
+  ],
+  "valores": [
+   "80",
+   "8",
+   "18",
+   "21/2"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Se divide el total por la capacidad: $$12 : 1{,}5$$",
+   "Amplificando por 10: $$120 : 15 = 8$$"
+  ],
+  "trampa": "Multiplicar en vez de dividir (C), correr mal la coma (A) o restar $12 - 1{,}5$ (D).",
+  "clave": "Para dividir por un decimal, amplifica ambos números por 10, 100… hasta que el divisor sea entero.",
+  "verificacion": "respuesta = Integer(12) / Rational(3, 2)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Dividimos",
+      "$12 : 1{,}5$"
+     ],
+     "voz": "Hay que ver cuántas veces cabe uno coma cinco en doce."
+    },
+    {
+     "lineas": [
+      "Sin la coma",
+      "$120 : 15 = 8$"
+     ],
+     "voz": "Multiplicamos ambos por diez: ciento veinte dividido en quince da ocho."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: ocho botellas. Para dividir por un decimal, amplifica los dos números por diez y la coma desaparece. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Números",
+  "tema": "Comparación de potencias",
+  "gancho": "¿Cuál es más grande? 🤔",
+  "enunciado": "Sin usar calculadora, ¿cuál de las siguientes afirmaciones es <b>verdadera</b>?",
+  "alternativas": [
+   "$2^{30} < 3^{20}$",
+   "$2^{30} > 3^{20}$",
+   "$2^{30} = 3^{20}$",
+   "No se pueden comparar sin calcularlas"
+  ],
+  "valores": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Se escriben con el mismo exponente: $$2^{30} = (2^3)^{10} = 8^{10}$$ $$3^{20} = (3^2)^{10} = 9^{10}$$",
+   "Como $8 < 9$: $$8^{10} < 9^{10}$$"
+  ],
+  "trampa": "Creer que gana el exponente mayor (B), o pensar que hay que calcularlas (D).",
+  "clave": "Para comparar potencias, iguala las <b>bases</b> o los <b>exponentes</b> usando $(a^m)^n = a^{m \\cdot n}$.",
+  "verificacion": "respuesta = Integer(1) if 2**30 < 3**20 else (Integer(2) if 2**30 > 3**20 else Integer(3))",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Mismo exponente",
+      "$2^{30} = 8^{10}$",
+      "$3^{20} = 9^{10}$"
+     ],
+     "voz": "Dos elevado a treinta es ocho elevado a diez, y tres elevado a veinte es nueve elevado a diez."
+    },
+    {
+     "lineas": [
+      "Comparamos bases",
+      "$8^{10} < 9^{10}$"
+     ],
+     "voz": "Con el mismo exponente, gana la base mayor. Nueve es mayor que ocho."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: dos elevado a treinta es menor que tres elevado a veinte. El exponente más grande no siempre gana. Iguala los exponentes y compara las bases. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Números",
+  "tema": "Horas decimales a horas y minutos",
+  "gancho": "¿Cuánto dura el viaje? 🚌",
+  "enunciado": "Un viaje en bus de Santiago a La Serena dura <b>6,4 horas</b>. ¿Cuánto es eso en horas y minutos?",
+  "alternativas": [
+   "6 h 24 min",
+   "6 h 30 min",
+   "6 h 40 min",
+   "6 h 4 min"
+  ],
+  "valores": [
+   "384",
+   "390",
+   "400",
+   "364"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "La parte decimal son horas, no minutos: $$0{,}4 \\text{ h} = 0{,}4 \\cdot 60 = 24 \\text{ min}$$",
+   "Total: $$6 \\text{ h } 24 \\text{ min}$$"
+  ],
+  "trampa": "Leer el 0,4 como 40 minutos (C) o como 4 minutos (D).",
+  "clave": "Una hora tiene <b>60 minutos</b>, no 100: multiplica la parte decimal por 60.",
+  "verificacion": "respuesta = Rational(64, 10)*60",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "La parte decimal",
+      "$0{,}4 \\cdot 60 = 24$"
+     ],
+     "voz": "Seis horas y cero coma cuatro de hora. Cero coma cuatro por sesenta minutos son veinticuatro minutos."
+    },
+    {
+     "lineas": [
+      "Juntamos",
+      "$6 \\text{ h } 24 \\text{ min}$"
+     ],
+     "voz": "El viaje dura seis horas y veinticuatro minutos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: seis horas y veinticuatro minutos. Las horas no son decimales normales: una hora tiene sesenta minutos. Cero coma cuatro horas no son cuarenta minutos. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Números",
+  "tema": "Diferencia de alturas con números enteros",
+  "gancho": "Del fondo del mar al cielo 🐋",
+  "enunciado": "Una ballena se sumerge a <b>1.250 m bajo</b> el nivel del mar y, en ese momento, un cóndor vuela a <b>3.400 m sobre</b> el nivel del mar. ¿Cuál es la <b>diferencia de altura</b> entre ambos?",
+  "alternativas": [
+   "3.400 m",
+   "2.150 m",
+   "−4.650 m",
+   "4.650 m"
+  ],
+  "valores": [
+   "3400",
+   "2150",
+   "-4650",
+   "4650"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Alturas con signo: $$+3.400 \\text{ y } -1.250$$",
+   "Diferencia: $$3.400 - (-1.250) = 3.400 + 1.250 = 4.650$$"
+  ],
+  "trampa": "Restar los valores sin considerar el signo (B), o restar en el orden inverso y dar una distancia negativa (C).",
+  "clave": "Restar un negativo es <b>sumar</b>: $a - (-b) = a + b$.",
+  "verificacion": "condor, ballena = 3400, -1250; respuesta = abs(condor - ballena)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Con signo",
+      "$3.400 \\ \\text{y}\\ -1.250$"
+     ],
+     "voz": "El cóndor está en más tres mil cuatrocientos, y la ballena en menos mil doscientos cincuenta."
+    },
+    {
+     "lineas": [
+      "Restamos",
+      "$3.400 - (-1.250) = 4.650$"
+     ],
+     "voz": "Restar un negativo es sumar: tres mil cuatrocientos más mil doscientos cincuenta, cuatro mil seiscientos cincuenta."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: cuatro mil seiscientos cincuenta metros. Cuando uno está bajo cero y el otro sobre cero, las distancias se suman. Restar un negativo es sumar. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Álgebra y funciones",
+  "tema": "Valorización de expresiones con negativos",
+  "gancho": "Ojo con los signos ➖",
+  "enunciado": "Si $a = -2$ y $b = 3$, ¿cuál es el valor de $$a^2 - 2ab + b$$?",
+  "alternativas": [
+   "11",
+   "−5",
+   "−13",
+   "19"
+  ],
+  "valores": [
+   "11",
+   "-5",
+   "-13",
+   "19"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Se reemplaza con paréntesis: $$(-2)^2 - 2(-2)(3) + 3$$",
+   "Se calcula: $$4 + 12 + 3 = 19$$"
+  ],
+  "trampa": "Calcular $(-2)^2$ como $-4$ (A), o equivocarse con el signo de $-2ab$ (B).",
+  "clave": "Al reemplazar un número negativo, ponlo <b>siempre entre paréntesis</b>.",
+  "verificacion": "a, b = -2, 3; respuesta = Integer(a**2 - 2*a*b + b)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Con paréntesis",
+      "$(-2)^2 - 2(-2)(3) + 3$"
+     ],
+     "voz": "Reemplazamos a por menos dos, siempre entre paréntesis."
+    },
+    {
+     "lineas": [
+      "Calculamos",
+      "$4 + 12 + 3 = 19$"
+     ],
+     "voz": "Menos dos al cuadrado es cuatro. Menos dos por menos dos por tres es más doce. Más tres: diecinueve."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: diecinueve. Con negativos, el paréntesis te salva: menos dos al cuadrado es cuatro, no menos cuatro. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Álgebra y funciones",
+  "tema": "Función afín: Celsius a Fahrenheit",
+  "gancho": "Frío en Calama 🥶",
+  "enunciado": "La temperatura en grados Fahrenheit se obtiene con $F = 1{,}8\\,C + 32$. Si en Calama la mínima fue de $-5\\ ^\\circ\\text{C}$, ¿a cuántos grados Fahrenheit corresponde?",
+  "alternativas": [
+   "48,6 °F",
+   "41 °F",
+   "23 °F",
+   "−41 °F"
+  ],
+  "valores": [
+   "243/5",
+   "41",
+   "23",
+   "-41"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Se reemplaza $C = -5$: $$1{,}8 \\cdot (-5) = -9$$",
+   "Se suma 32: $$-9 + 32 = 23$$"
+  ],
+  "trampa": "Olvidar el signo negativo (B), o sumar antes de multiplicar, $1{,}8 \\cdot (-5 + 32)$ (A).",
+  "clave": "En una función afín $f(x) = mx + n$, primero se multiplica por $m$ y después se suma $n$.",
+  "verificacion": "C = -5; respuesta = Rational(18, 10)*C + 32",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Multiplicamos",
+      "$1{,}8 \\cdot (-5) = -9$"
+     ],
+     "voz": "Uno coma ocho por menos cinco es menos nueve."
+    },
+    {
+     "lineas": [
+      "Sumamos treinta y dos",
+      "$-9 + 32 = 23$"
+     ],
+     "voz": "Menos nueve más treinta y dos: veintitrés grados Fahrenheit."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: veintitrés grados Fahrenheit. Respeta el orden: primero multiplica, después suma. Y no pierdas el signo menos en el camino. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Álgebra y funciones",
+  "tema": "Soluciones enteras de una inecuación doble",
+  "gancho": "¿Cuántos enteros caben? 🔢",
+  "enunciado": "¿Cuántos números <b>enteros</b> cumplen la inecuación $$-3 < 2x + 1 \\le 7$$?",
+  "alternativas": [
+   "10",
+   "4",
+   "6",
+   "5"
+  ],
+  "valores": [
+   "10",
+   "4",
+   "6",
+   "5"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Se resta 1 y se divide por 2 en las tres partes: $$-4 < 2x \\le 6 \\ \\Rightarrow\\ -2 < x \\le 3$$",
+   "Enteros: $$-1,\\ 0,\\ 1,\\ 2,\\ 3$$ son 5."
+  ],
+  "trampa": "Incluir el $-2$, aunque la desigualdad es estricta (C), o dejar fuera el 3 (B).",
+  "clave": "Fíjate si cada extremo lleva $<$ (no se incluye) o $\\le$ (sí se incluye).",
+  "verificacion": "respuesta = Integer(len([x for x in range(-100, 100) if -3 < 2*x + 1 <= 7]))",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Despejamos x",
+      "$-2 < x \\le 3$"
+     ],
+     "voz": "Restamos uno y dividimos por dos en las tres partes: x es mayor que menos dos y menor o igual que tres."
+    },
+    {
+     "lineas": [
+      "Contamos",
+      "$-1,\\ 0,\\ 1,\\ 2,\\ 3$"
+     ],
+     "voz": "El menos dos no entra, pero el tres sí. Son menos uno, cero, uno, dos y tres."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: cinco. Mira bien los extremos: el menor estricto deja fuera el número, el menor o igual lo incluye. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Álgebra y funciones",
+  "tema": "Sistema 2x2: concurso de trivia",
+  "gancho": "Trivia del curso 🎤",
+  "enunciado": "En un concurso de trivia, cada respuesta correcta suma <b>5 puntos</b> y cada incorrecta resta <b>2 puntos</b>. Sofía respondió <b>20 preguntas</b> y obtuvo <b>58 puntos</b>. ¿Cuántas respondió correctamente?",
+  "alternativas": [
+   "11,6",
+   "14",
+   "10",
+   "6"
+  ],
+  "valores": [
+   "58/5",
+   "14",
+   "10",
+   "6"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Si $c$ son las correctas, las incorrectas son $20 - c$: $$5c - 2(20 - c) = 58$$",
+   "$$7c - 40 = 58 \\ \\Rightarrow\\ c = 14$$"
+  ],
+  "trampa": "Dar el número de incorrectas (D), o dividir 58 por 5 ignorando el descuento (A).",
+  "clave": "Con dos incógnitas que suman un total, escribe una en función de la otra: $x$ y $\\text{total} - x$.",
+  "verificacion": "c, i = symbols('c i'); respuesta = solve([Eq(c + i, 20), Eq(5*c - 2*i, 58)], [c, i])[c]",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Planteamos",
+      "$5c - 2(20 - c) = 58$"
+     ],
+     "voz": "Si c son las correctas, las incorrectas son veinte menos c."
+    },
+    {
+     "lineas": [
+      "Resolvemos",
+      "$7c = 98 \\Rightarrow c = 14$"
+     ],
+     "voz": "Queda siete c menos cuarenta igual a cincuenta y ocho. Siete c es noventa y ocho, y c es catorce."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: catorce. Cuando el total de preguntas es fijo, una incógnita basta. Y ojo: menos dos por menos c da más dos c. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Álgebra y funciones",
+  "tema": "Factorización por factor común",
+  "gancho": "Saca el factor común 🧲",
+  "enunciado": "¿Cuál de las siguientes expresiones es la factorización de $$6x^2 - 9x$$?",
+  "alternativas": [
+   "$3x(2x + 3)$",
+   "$3x(2x - 3)$",
+   "$6x(x - 9)$",
+   "$3x(2x - 9)$"
+  ],
+  "valores": [
+   "3*x*(2*x + 3)",
+   "3*x*(2*x - 3)",
+   "6*x*(x - 9)",
+   "3*x*(2*x - 9)"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "El mayor factor común de $6x^2$ y $9x$ es $$3x$$",
+   "Se divide cada término por $3x$: $$6x^2 : 3x = 2x \\qquad 9x : 3x = 3$$ $$3x(2x - 3)$$"
+  ],
+  "trampa": "Sacar el factor común solo del primer término (D), o cambiar el signo (A).",
+  "clave": "Para comprobar una factorización, <b>multiplica</b> de vuelta y debe darte la expresión original.",
+  "verificacion": "x = symbols('x'); respuesta = factor(6*x**2 - 9*x)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Factor común",
+      "$3x$"
+     ],
+     "voz": "El factor común de seis x al cuadrado y nueve x es tres x."
+    },
+    {
+     "lineas": [
+      "Dividimos cada término",
+      "$3x(2x - 3)$"
+     ],
+     "voz": "Seis x al cuadrado dividido en tres x es dos x. Nueve x dividido en tres x es tres. Queda tres x por dos x menos tres."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: tres x por dos x menos tres. El factor común se divide en todos los términos, no solo en el primero. Multiplica de vuelta para comprobar. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Álgebra y funciones",
+  "tema": "Evaluación de una función cuadrática",
+  "gancho": "Evalúa con cuidado ✏️",
+  "enunciado": "Si $f(x) = 2x^2 - 3x + 1$, ¿cuál es el valor de $f(-2)$?",
+  "alternativas": [
+   "3",
+   "−1",
+   "23",
+   "15"
+  ],
+  "valores": [
+   "3",
+   "-1",
+   "23",
+   "15"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Se reemplaza con paréntesis: $$f(-2) = 2(-2)^2 - 3(-2) + 1$$",
+   "$$= 2 \\cdot 4 + 6 + 1 = 15$$"
+  ],
+  "trampa": "Elevar $2 \\cdot (-2)$ al cuadrado (C), calcular $(-2)^2$ como $-4$ (B) o perder el signo de $-3x$ (A).",
+  "clave": "En $2x^2$ solo la $x$ va al cuadrado: primero la potencia, después la multiplicación.",
+  "verificacion": "x = symbols('x'); f = 2*x**2 - 3*x + 1; respuesta = f.subs(x, -2)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Reemplazamos",
+      "$2(-2)^2 - 3(-2) + 1$"
+     ],
+     "voz": "Reemplazamos x por menos dos, entre paréntesis."
+    },
+    {
+     "lineas": [
+      "Calculamos",
+      "$8 + 6 + 1 = 15$"
+     ],
+     "voz": "Menos dos al cuadrado es cuatro, por dos, ocho. Menos tres por menos dos es más seis. Más uno: quince."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: quince. Primero la potencia y después la multiplicación. En dos x al cuadrado, solo la x va al cuadrado. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Álgebra y funciones",
+  "tema": "Ecuación cuadrática: no dividir por x",
+  "gancho": "No pierdas una solución ⚠️",
+  "enunciado": "¿Cuáles son <b>todas</b> las soluciones de la ecuación $$x^2 = 5x$$?",
+  "alternativas": [
+   "$x = 0$ y $x = 5$",
+   "Solo $x = 0$",
+   "$x = -5$ y $x = 5$",
+   "Solo $x = 5$"
+  ],
+  "valores": [
+   "FiniteSet(0, 5)",
+   "FiniteSet(0)",
+   "FiniteSet(-5, 5)",
+   "FiniteSet(5)"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Se iguala a cero: $$x^2 - 5x = 0$$",
+   "Se factoriza: $$x(x - 5) = 0 \\ \\Rightarrow\\ x = 0 \\text{ o } x = 5$$"
+  ],
+  "trampa": "Dividir ambos lados por $x$ y perder la solución $x = 0$ (D), o creer que hay un $\\pm$ como en $x^2 = 25$ (C).",
+  "clave": "Nunca dividas por la incógnita: <b>iguala a cero y factoriza</b>.",
+  "verificacion": "x = symbols('x'); respuesta = FiniteSet(*solve(Eq(x**2, 5*x), x))",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Igualamos a cero",
+      "$x^2 - 5x = 0$"
+     ],
+     "voz": "Pasamos todo a un lado: x al cuadrado menos cinco x igual cero."
+    },
+    {
+     "lineas": [
+      "Factorizamos",
+      "$x(x - 5) = 0$"
+     ],
+     "voz": "Factor común x. Un producto es cero si uno de los factores es cero: x igual cero o x igual cinco."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: x igual cero y x igual cinco. Si divides por x, se te escapa la solución cero. Iguala a cero y factoriza. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Álgebra y funciones",
+  "tema": "Comparación de funciones afines: planes de gimnasio",
+  "gancho": "¿Qué gimnasio conviene? 🏋️",
+  "enunciado": "El gimnasio A cobra <b>\\$30.000</b> de matrícula y <b>\\$18.000</b> mensuales. El gimnasio B no cobra matrícula y cuesta <b>\\$23.000</b> mensuales. ¿Desde cuántos meses completos el gimnasio A resulta <b>más barato</b>?",
+  "alternativas": [
+   "5",
+   "7",
+   "2",
+   "6"
+  ],
+  "valores": [
+   "5",
+   "7",
+   "2",
+   "6"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Costos en $m$ meses: $$A = 30.000 + 18.000m \\qquad B = 23.000m$$",
+   "A es más barato si $$30.000 + 18.000m < 23.000m \\ \\Rightarrow\\ m > 6$$ El primer entero es 7."
+  ],
+  "trampa": "Quedarse con el empate en 6 meses (D), o dividir la matrícula por la mensualidad, $30.000 : 18.000$ (C).",
+  "clave": "Para comparar dos planes, plantea la <b>inecuación</b> y revisa si el empate cuenta o no.",
+  "verificacion": "m = 1\nwhile not (30000 + 18000*m < 23000*m): m += 1\nrespuesta = Integer(m)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Planteamos",
+      "$30.000 + 18.000m < 23.000m$"
+     ],
+     "voz": "El gimnasio A cuesta treinta mil más dieciocho mil por mes. El B, veintitrés mil por mes."
+    },
+    {
+     "lineas": [
+      "Resolvemos",
+      "$30.000 < 5.000m \\Rightarrow m > 6$"
+     ],
+     "voz": "Treinta mil es menor que cinco mil m, o sea, m mayor que seis. En el mes seis empatan."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: siete meses. En el mes seis los dos cuestan lo mismo. Para que A sea más barato, tienes que pasar el empate. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Álgebra y funciones",
+  "tema": "Punto que pertenece a una recta",
+  "gancho": "¿Dónde está el punto? 📍",
+  "enunciado": "El punto $(k,\\ 7)$ pertenece a la recta de ecuación $$y = 3x - 5$$ ¿Cuál es el valor de $k$?",
+  "alternativas": [
+   "12",
+   "16",
+   "4",
+   "$\\dfrac{2}{3}$"
+  ],
+  "valores": [
+   "12",
+   "16",
+   "4",
+   "2/3"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "La primera coordenada es $x$ y la segunda es $y$: $$7 = 3k - 5$$",
+   "$$3k = 12 \\ \\Rightarrow\\ k = 4$$"
+  ],
+  "trampa": "Reemplazar el 7 en la $x$, $3 \\cdot 7 - 5$ (B), o restar 5 en vez de sumarlo (D).",
+  "clave": "Un punto pertenece a una recta si sus coordenadas <b>cumplen la ecuación</b>: $(x, y)$, siempre en ese orden.",
+  "verificacion": "k = symbols('k'); respuesta = solve(Eq(7, 3*k - 5), k)[0]",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Reemplazamos",
+      "$7 = 3k - 5$"
+     ],
+     "voz": "En el punto, k es la x y siete es la y. Reemplazamos: siete igual tres k menos cinco."
+    },
+    {
+     "lineas": [
+      "Despejamos",
+      "$3k = 12 \\Rightarrow k = 4$"
+     ],
+     "voz": "Sumamos cinco: tres k igual doce. Entonces k es cuatro."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: cuatro. En un par ordenado, primero va la x y después la y. Si reemplazas el siete en la x, te sale dieciséis, que es una trampa. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Álgebra y funciones",
+  "tema": "Ecuación lineal: arriendo de bicicleta",
+  "gancho": "Pedaleando por la ciudad 🚲",
+  "enunciado": "Arrendar una bicicleta pública cuesta <b>\\$500</b> por desbloquearla más <b>\\$120</b> por minuto. Si Tomás pagó <b>\\$3.620</b>, ¿cuántos minutos la usó?",
+  "alternativas": [
+   "≈ 30,2",
+   "31",
+   "≈ 34,3",
+   "26"
+  ],
+  "valores": [
+   "181/6",
+   "31",
+   "103/3",
+   "26"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Si $m$ son los minutos: $$500 + 120m = 3.620$$",
+   "$$120m = 3.120 \\ \\Rightarrow\\ m = 26$$"
+  ],
+  "trampa": "Dividir el total por 120 sin restar el desbloqueo (A), o sumar los \\$500 en vez de restarlos (C).",
+  "clave": "En un cobro <b>fijo + variable</b>, primero se descuenta el cargo fijo y luego se divide por la tarifa.",
+  "verificacion": "m = symbols('m'); respuesta = solve(Eq(500 + 120*m, 3620), m)[0]",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Planteamos",
+      "$500 + 120m = 3.620$"
+     ],
+     "voz": "Quinientos fijos más ciento veinte por minuto da tres mil seiscientos veinte."
+    },
+    {
+     "lineas": [
+      "Despejamos",
+      "$120m = 3.120 \\Rightarrow m = 26$"
+     ],
+     "voz": "Restamos quinientos: tres mil ciento veinte. Dividido en ciento veinte: veintiséis minutos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: veintiséis minutos. Primero saca el cobro fijo y después divide por la tarifa. Si te da un decimal raro, revisa el planteamiento. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Geometría",
+  "tema": "Diagonal de un paralelepípedo: el estuche",
+  "gancho": "¿Cabe el lápiz? ✏️",
+  "enunciado": "Un estuche con forma de paralelepípedo mide <b>12 cm</b> de largo, <b>4 cm</b> de ancho y <b>3 cm</b> de alto. ¿Cuál es el largo del lápiz más largo que cabe estirado de una esquina a la esquina <b>opuesta</b>?",
+  "alternativas": [
+   "13 cm",
+   "5 cm",
+   "$\\sqrt{160}$ cm",
+   "19 cm"
+  ],
+  "valores": [
+   "13",
+   "5",
+   "sqrt(160)",
+   "19"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Diagonal de la base: $$\\sqrt{12^2 + 4^2} = \\sqrt{160}$$",
+   "Con la altura: $$\\sqrt{160 + 3^2} = \\sqrt{169} = 13$$"
+  ],
+  "trampa": "Sumar las tres medidas (D), o quedarse con la diagonal de la base (C).",
+  "clave": "Diagonal de un paralelepípedo: $d = \\sqrt{a^2 + b^2 + c^2}$.",
+  "verificacion": "a, b, c = 12, 4, 3; respuesta = sqrt(a**2 + b**2 + c**2)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Diagonal de la base",
+      "$12^2 + 4^2 = 160$"
+     ],
+     "voz": "Primero la diagonal del fondo: doce al cuadrado más cuatro al cuadrado, ciento sesenta."
+    },
+    {
+     "lineas": [
+      "Sumamos la altura",
+      "$\\sqrt{160 + 9} = 13$"
+     ],
+     "voz": "Ahora Pitágoras otra vez con la altura: ciento sesenta más nueve es ciento sesenta y nueve, y su raíz es trece."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: trece centímetros. La diagonal de una caja es la raíz de largo al cuadrado más ancho al cuadrado más alto al cuadrado. Sumar las medidas no sirve. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Geometría",
+  "tema": "Corona circular: la plaza con pileta",
+  "gancho": "Pasto alrededor de la pileta ⛲",
+  "enunciado": "Una plaza circular tiene <b>radio 10 m</b>. En su centro hay una pileta circular de <b>radio 6 m</b> y el resto se cubre con pasto. ¿Cuál es el <b>área con pasto</b>?",
+  "alternativas": [
+   "$16\\pi$ m²",
+   "$8\\pi$ m²",
+   "$136\\pi$ m²",
+   "$64\\pi$ m²"
+  ],
+  "valores": [
+   "16*pi",
+   "8*pi",
+   "136*pi",
+   "64*pi"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Área de toda la plaza: $$\\pi \\cdot 10^2 = 100\\pi$$",
+   "Se resta la pileta: $$100\\pi - \\pi \\cdot 6^2 = 64\\pi$$"
+  ],
+  "trampa": "Restar los radios antes de elevar, $(10 - 6)^2\\pi$ (A), o sumar las áreas (C).",
+  "clave": "Área de un anillo: $\\pi R^2 - \\pi r^2$. Se restan <b>áreas</b>, no radios.",
+  "verificacion": "R, r = 10, 6; respuesta = pi*R**2 - pi*r**2",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Círculo grande",
+      "$\\pi \\cdot 10^2 = 100\\pi$"
+     ],
+     "voz": "El área de toda la plaza es pi por diez al cuadrado: cien pi."
+    },
+    {
+     "lineas": [
+      "Le quitamos la pileta",
+      "$100\\pi - 36\\pi = 64\\pi$"
+     ],
+     "voz": "La pileta ocupa pi por seis al cuadrado, treinta y seis pi. Restamos: sesenta y cuatro pi metros cuadrados."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: sesenta y cuatro pi metros cuadrados. Para un anillo, resta las áreas completas, no los radios. Diez menos seis, al cuadrado, da dieciséis pi, y eso es mucho menos pasto del real. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Geometría",
+  "tema": "Punto medio de un segmento: punto de encuentro",
+  "gancho": "¿Dónde nos juntamos? 📍",
+  "enunciado": "En un plano cartesiano, la casa de Sofía está en $(-2, 5)$ y su colegio en $(6, 1)$. Quiere juntarse con una amiga justo en el <b>punto medio</b> entre ambos lugares. ¿Cuáles son sus coordenadas?",
+  "alternativas": [
+   "$(4, 6)$",
+   "$(4, 2)$",
+   "$(8, -4)$",
+   "$(2, 3)$"
+  ],
+  "valores": [
+   "4+6*I",
+   "4+2*I",
+   "8-4*I",
+   "2+3*I"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Se promedian las abscisas: $$\\frac{-2 + 6}{2} = 2$$",
+   "Se promedian las ordenadas: $$\\frac{5 + 1}{2} = 3$$"
+  ],
+  "trampa": "Sumar sin dividir por 2 (A), o restar las coordenadas, que da el vector entre los puntos (C).",
+  "clave": "Punto medio: $\\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)$, el <b>promedio</b> de los extremos.",
+  "verificacion": "x1, y1, x2, y2 = -2, 5, 6, 1; respuesta = Rational(x1 + x2, 2) + I*Rational(y1 + y2, 2)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Promedio de las x",
+      "$\\dfrac{-2 + 6}{2} = 2$"
+     ],
+     "voz": "Para el punto medio se promedian las coordenadas. En x: menos dos más seis, dividido en dos, da dos."
+    },
+    {
+     "lineas": [
+      "Promedio de las y",
+      "$\\dfrac{5 + 1}{2} = 3$"
+     ],
+     "voz": "En y: cinco más uno, dividido en dos, da tres."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: el punto dos, tres. El punto medio es el promedio de los extremos. Si restas las coordenadas, obtienes el vector entre ellos, no el lugar de encuentro. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Geometría",
+  "tema": "Ángulo exterior de un triángulo",
+  "gancho": "El ángulo de afuera 📐",
+  "enunciado": "Las vigas de un tijeral forman un triángulo con dos ángulos interiores de <b>48°</b> y <b>65°</b>. ¿Cuánto mide el <b>ángulo exterior</b> adyacente al tercer ángulo interior?",
+  "alternativas": [
+   "67°",
+   "132°",
+   "113°",
+   "247°"
+  ],
+  "valores": [
+   "67",
+   "132",
+   "113",
+   "247"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Tercer ángulo interior: $$180^\\circ - 48^\\circ - 65^\\circ = 67^\\circ$$",
+   "El exterior es su suplemento: $$180^\\circ - 67^\\circ = 113^\\circ$$"
+  ],
+  "trampa": "Marcar el ángulo interior (A), o restar a 360° (D).",
+  "clave": "Un ángulo exterior de un triángulo mide la <b>suma de los dos interiores no adyacentes</b>.",
+  "verificacion": "a, b = 48, 65; tercero = 180 - a - b; respuesta = 180 - tercero",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Tercer ángulo",
+      "$180^\\circ - 48^\\circ - 65^\\circ = 67^\\circ$"
+     ],
+     "voz": "El tercer ángulo interior mide ciento ochenta menos cuarenta y ocho menos sesenta y cinco: sesenta y siete grados."
+    },
+    {
+     "lineas": [
+      "Su exterior",
+      "$180^\\circ - 67^\\circ = 113^\\circ$"
+     ],
+     "voz": "El exterior es su suplemento: ciento trece grados. Justo la suma de los otros dos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: ciento trece grados. Un ángulo exterior de un triángulo es igual a la suma de los dos interiores no adyacentes. Ojo, no marques el ángulo interior. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Geometría",
+  "tema": "Simetría central: el videojuego",
+  "gancho": "Gira el personaje 🎮",
+  "enunciado": "En un videojuego, un personaje está en el punto $P(3, -4)$. Al activar un poder, se traslada a su punto <b>simétrico respecto del origen</b>. ¿Cuáles son las nuevas coordenadas?",
+  "alternativas": [
+   "$(-3, -4)$",
+   "$(-4, 3)$",
+   "$(-3, 4)$",
+   "$(3, 4)$"
+  ],
+  "valores": [
+   "-3-4*I",
+   "-4+3*I",
+   "-3+4*I",
+   "3+4*I"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "La simetría respecto del origen cambia el signo de <b>ambas</b> coordenadas: $$(x, y) \\to (-x, -y)$$",
+   "Se aplica: $$(3, -4) \\to (-3, 4)$$"
+  ],
+  "trampa": "Reflejar solo respecto del eje Y (A) o del eje X (D).",
+  "clave": "Simetría central en el origen = rotación de $180^\\circ$: $(x, y) \\to (-x, -y)$.",
+  "verificacion": "x, y = 3, -4; respuesta = -x + I*(-y)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Simetría con el origen",
+      "$(x, y) \\to (-x, -y)$"
+     ],
+     "voz": "La simetría respecto del origen cambia el signo de las dos coordenadas."
+    },
+    {
+     "lineas": [
+      "Aplicamos",
+      "$(3, -4) \\to (-3, 4)$"
+     ],
+     "voz": "Tres pasa a menos tres, y menos cuatro pasa a cuatro."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: el punto menos tres, cuatro. Simetría central es lo mismo que girar en ciento ochenta grados. Si cambias un solo signo, solo reflejaste en un eje. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Geometría",
+  "tema": "Volumen al duplicar la arista: cubos de hielo",
+  "gancho": "Hielo XL 🧊",
+  "enunciado": "Una cubetera hace cubos de hielo de <b>3 cm</b> de arista. Una nueva hace cubos de <b>6 cm</b> de arista. ¿Cuántas veces mayor es el <b>volumen</b> de un cubo nuevo?",
+  "alternativas": [
+   "6",
+   "8",
+   "4",
+   "2"
+  ],
+  "valores": [
+   "6",
+   "8",
+   "4",
+   "2"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Volúmenes: $$3^3 = 27 \\text{ cm}^3 \\qquad 6^3 = 216 \\text{ cm}^3$$",
+   "Se comparan: $$216 : 27 = 8$$"
+  ],
+  "trampa": "Pensar que si la arista se duplica, el volumen también (D), o confundirlo con el área (C).",
+  "clave": "Si las longitudes se multiplican por $k$, las áreas se multiplican por $k^2$ y los volúmenes por $k^3$.",
+  "verificacion": "a = 3; respuesta = Rational((2*a)**3, a**3)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Volúmenes",
+      "$3^3 = 27 \\quad 6^3 = 216$"
+     ],
+     "voz": "El cubo de tres centímetros tiene veintisiete centímetros cúbicos. El de seis, doscientos dieciséis."
+    },
+    {
+     "lineas": [
+      "Comparamos",
+      "$216 \\div 27 = 8$"
+     ],
+     "voz": "Doscientos dieciséis dividido en veintisiete: ocho veces."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: ocho veces. Si las longitudes se multiplican por dos, el área se multiplica por cuatro y el volumen por ocho: dos al cubo. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Geometría",
+  "tema": "Razón de semejanza: foto ampliada",
+  "gancho": "Amplía la foto 📸",
+  "enunciado": "Una foto rectangular de <b>10 cm × 15 cm</b> se amplía sin deformarse, de modo que su lado menor queda en <b>25 cm</b>. ¿Cuál es el <b>perímetro</b> de la foto ampliada?",
+  "alternativas": [
+   "110 cm",
+   "62,5 cm",
+   "125 cm",
+   "100 cm"
+  ],
+  "valores": [
+   "110",
+   "125/2",
+   "125",
+   "100"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Razón de ampliación: $$k = \\frac{25}{10} = 2{,}5$$",
+   "El perímetro se multiplica por $k$: $$2{,}5 \\cdot 2(10 + 15) = 125$$"
+  ],
+  "trampa": "Sumar 15 cm a cada lado, lo que deforma la foto (A), o calcular solo el semiperímetro (B).",
+  "clave": "En figuras semejantes, los perímetros están en la <b>misma razón</b> que los lados.",
+  "verificacion": "k = Rational(25, 10); respuesta = k*2*(10 + 15)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Razón de ampliación",
+      "$k = \\dfrac{25}{10} = 2{,}5$"
+     ],
+     "voz": "El lado de diez pasa a veinticinco: la foto se amplió dos coma cinco veces."
+    },
+    {
+     "lineas": [
+      "Perímetro",
+      "$2{,}5 \\cdot 50 = 125$"
+     ],
+     "voz": "El perímetro original es cincuenta. Por dos coma cinco: ciento veinticinco centímetros."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: ciento veinticinco centímetros. En figuras semejantes, el perímetro crece con la misma razón que los lados. Sumar quince a cada lado deforma la foto. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Geometría",
+  "tema": "Ponderación y resta de vectores",
+  "gancho": "Combina vectores ➡️",
+  "enunciado": "Sean los vectores $\\vec{u} = (2, -1)$ y $\\vec{v} = (-3, 4)$. ¿Cuál es el vector $$3\\vec{u} - \\vec{v}$$?",
+  "alternativas": [
+   "$(9, -7)$",
+   "$(3, 1)$",
+   "$(5, -5)$",
+   "$(9, 1)$"
+  ],
+  "valores": [
+   "9-7*I",
+   "3+I",
+   "5-5*I",
+   "9+I"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Se pondera: $$3\\vec{u} = (6, -3)$$",
+   "Se resta coordenada a coordenada: $$(6 - (-3),\\ -3 - 4) = (9, -7)$$"
+  ],
+  "trampa": "Sumar $\\vec{v}$ en vez de restarlo (B), u olvidar multiplicar por 3 (C).",
+  "clave": "Restar un vector es sumar su <b>opuesto</b>: se cambia el signo de cada coordenada.",
+  "verificacion": "u = Matrix([2, -1]); v = Matrix([-3, 4]); w = 3*u - v; respuesta = w[0] + I*w[1]",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Ponderamos",
+      "$3\\vec{u} = (6, -3)$"
+     ],
+     "voz": "Tres veces u es seis, menos tres."
+    },
+    {
+     "lineas": [
+      "Restamos v",
+      "$(6 + 3,\\ -3 - 4) = (9, -7)$"
+     ],
+     "voz": "Restar v es cambiarle el signo: seis más tres da nueve, y menos tres menos cuatro da menos siete."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: nueve, menos siete. Al restar un vector, cambia el signo de cada coordenada. El error más común es en la segunda: menos tres menos cuatro es menos siete, no uno. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Geometría",
+  "tema": "Área del manto de un cilindro: etiqueta de lata",
+  "gancho": "La etiqueta de la lata 🥫",
+  "enunciado": "Una lata de bebida tiene forma de cilindro de <b>radio 3 cm</b> y <b>altura 12 cm</b>. ¿Cuánto papel se necesita para una etiqueta que cubra <b>solo el manto</b>, sin las tapas?",
+  "alternativas": [
+   "$108\\pi$ cm²",
+   "$72\\pi$ cm²",
+   "$36\\pi$ cm²",
+   "$90\\pi$ cm²"
+  ],
+  "valores": [
+   "108*pi",
+   "72*pi",
+   "36*pi",
+   "90*pi"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "El manto desenrollado es un rectángulo de largo $$2\\pi \\cdot 3 = 6\\pi$$",
+   "Por la altura: $$6\\pi \\cdot 12 = 72\\pi$$"
+  ],
+  "trampa": "Calcular el volumen, $\\pi r^2 h$ (A), u olvidar el 2 del perímetro (C).",
+  "clave": "Área del manto de un cilindro: $2\\pi r h$, el perímetro de la base por la altura.",
+  "verificacion": "r, h = 3, 12; respuesta = 2*pi*r*h",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "El manto es un rectángulo",
+      "$2\\pi \\cdot 3 = 6\\pi$"
+     ],
+     "voz": "Si desenrollas la etiqueta, es un rectángulo. Su largo es el perímetro de la base: seis pi."
+    },
+    {
+     "lineas": [
+      "Por la altura",
+      "$6\\pi \\cdot 12 = 72\\pi$"
+     ],
+     "voz": "Por la altura de doce centímetros: setenta y dos pi centímetros cuadrados."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: setenta y dos pi centímetros cuadrados. La etiqueta es solo el manto: dos pi por radio por altura. Si sumas las tapas, es el área total; si usas el área de la base por la altura, es el volumen. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Geometría",
+  "tema": "Perímetro y área con lados relacionados: el huerto",
+  "gancho": "El huerto del liceo 🥬",
+  "enunciado": "El huerto del liceo es un rectángulo de <b>perímetro 36 m</b>, cuyo largo es el <b>doble</b> de su ancho. ¿Cuál es el <b>área</b> del huerto?",
+  "alternativas": [
+   "72 m²",
+   "81 m²",
+   "18 m²",
+   "144 m²"
+  ],
+  "valores": [
+   "72",
+   "81",
+   "18",
+   "144"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Si el ancho es $a$, el largo es $2a$: $$2(2a + a) = 36 \\Rightarrow a = 6$$",
+   "Lados de 6 m y 12 m: $$A = 12 \\cdot 6 = 72$$"
+  ],
+  "trampa": "Suponer que es un cuadrado de lado 9 (B), o sumar los lados en vez de multiplicarlos (C).",
+  "clave": "Con un dato de perímetro y una relación entre lados, plantea una <b>ecuación</b> para hallar los lados antes del área.",
+  "verificacion": "a = symbols('a'); an = solve(Eq(2*(2*a + a), 36), a)[0]; respuesta = an*2*an",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Planteamos",
+      "$2(2a + a) = 36$"
+     ],
+     "voz": "Si el ancho es a, el largo es dos a. El perímetro es dos por tres a igual a treinta y seis, así que a es seis."
+    },
+    {
+     "lineas": [
+      "Área",
+      "$12 \\cdot 6 = 72$"
+     ],
+     "voz": "El largo mide doce y el ancho seis: área setenta y dos metros cuadrados."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: setenta y dos metros cuadrados. Primero usa el perímetro para encontrar los lados y después calcula el área. Suponer que es un cuadrado da ochenta y uno, y no lo es. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Probabilidad y estadística",
+  "tema": "Percentil: tu lugar en el ensayo",
+  "gancho": "¿Qué es el percentil? 📊",
+  "enunciado": "En un ensayo PAES rindieron <b>250 estudiantes</b>. El puntaje de Camila quedó en el <b>percentil 84</b>. Aproximadamente, ¿cuántos estudiantes obtuvieron un puntaje <b>menor o igual</b> que el de ella?",
+  "alternativas": [
+   "84",
+   "166",
+   "40",
+   "210"
+  ],
+  "valores": [
+   "84",
+   "166",
+   "40",
+   "210"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Percentil 84: el 84% de los datos es menor o igual a ese valor.",
+   "$$0{,}84 \\cdot 250 = 210$$"
+  ],
+  "trampa": "Creer que el percentil es la cantidad de estudiantes (A), o contar los que la superaron (C).",
+  "clave": "El percentil $k$ deja <b>el $k\\%$ de los datos</b> bajo o igual a ese valor.",
+  "verificacion": "respuesta = Rational(84, 100)*250",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Percentil 84: el 84%",
+      "$0{,}84 \\cdot 250 = 210$"
+     ],
+     "voz": "Percentil ochenta y cuatro significa que el ochenta y cuatro por ciento obtuvo un puntaje menor o igual."
+    },
+    {
+     "lineas": [
+      "Sobre ella",
+      "$250 - 210 = 40$"
+     ],
+     "voz": "Eso es doscientos diez de doscientos cincuenta. Solo cuarenta estudiantes la superaron."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: doscientos diez. El percentil no es el puesto ni el puntaje: es el porcentaje de datos que quedan bajo ese valor. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Probabilidad y estadística",
+  "tema": "Promedio con transformación lineal: puntaje a nota",
+  "gancho": "De puntaje a nota 📝",
+  "enunciado": "En una prueba, el promedio del curso fue <b>42 puntos</b>. Cada puntaje $p$ se transforma en nota con la fórmula $$N = \\dfrac{p}{10} + 1$$ ¿Cuál es el <b>promedio de las notas</b> del curso?",
+  "alternativas": [
+   "4,3",
+   "4,2",
+   "5,2",
+   "7"
+  ],
+  "valores": [
+   "43/10",
+   "21/5",
+   "26/5",
+   "7"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Cada nota se obtiene dividiendo por 10 y sumando 1.",
+   "El promedio sufre la misma transformación: $$\\frac{42}{10} + 1 = 5{,}2$$"
+  ],
+  "trampa": "Olvidar sumar 1 (B), o sumar antes de dividir, $\\dfrac{42 + 1}{10}$ (A).",
+  "clave": "Si a cada dato se le aplica $a \\cdot x + b$, el promedio también queda $a \\cdot \\bar{x} + b$.",
+  "verificacion": "p = symbols('p'); N = p/10 + 1; respuesta = N.subs(p, 42)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Fórmula de cada nota",
+      "$N = \\dfrac{p}{10} + 1$"
+     ],
+     "voz": "Cada nota se obtiene dividiendo el puntaje por diez y sumando uno."
+    },
+    {
+     "lineas": [
+      "Se aplica al promedio",
+      "$\\dfrac{42}{10} + 1 = 5{,}2$"
+     ],
+     "voz": "El promedio cambia igual: cuarenta y dos dividido en diez es cuatro coma dos, más uno, cinco coma dos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: cinco coma dos. Si a todos los datos los multiplicas y les sumas algo, el promedio sufre exactamente la misma operación. No hace falta calcular nota por nota. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Probabilidad y estadística",
+  "tema": "Probabilidad de al menos uno: tres monedas",
+  "gancho": "¿Quién lava la loza? 🪙",
+  "enunciado": "Para decidir quién lava la loza, Tomás lanza <b>3 monedas</b>. Si sale <b>al menos una cara</b>, le toca a su hermana. ¿Cuál es la probabilidad de que le toque a su hermana?",
+  "alternativas": [
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{7}{8}$",
+   "$\\dfrac{1}{8}$",
+   "$\\dfrac{3}{8}$"
+  ],
+  "valores": [
+   "1/2",
+   "7/8",
+   "1/8",
+   "3/8"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Lo contrario de «al menos una cara» es «ninguna cara»: $$\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$$",
+   "Por complemento: $$1 - \\frac{1}{8} = \\frac{7}{8}$$"
+  ],
+  "trampa": "Pensar que cada moneda da un $\\dfrac{1}{2}$ y quedarse con eso (A), o calcular «exactamente una cara» (D).",
+  "clave": "Para «al menos uno», calcula el <b>complemento</b>: $P = 1 - P(\\text{ninguno})$.",
+  "verificacion": "from itertools import product\ncasos = list(product('CS', repeat=3))\nrespuesta = Rational(sum(1 for c in casos if 'C' in c), len(casos))",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Lo contrario: ninguna cara",
+      "$\\left(\\dfrac{1}{2}\\right)^3 = \\dfrac{1}{8}$"
+     ],
+     "voz": "Lo contrario de al menos una cara es que salgan puros sellos: un medio al cubo, un octavo."
+    },
+    {
+     "lineas": [
+      "Restamos a uno",
+      "$1 - \\dfrac{1}{8} = \\dfrac{7}{8}$"
+     ],
+     "voz": "Entonces la probabilidad pedida es uno menos un octavo: siete octavos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: siete octavos. Cuando leas al menos uno, piensa en el contrario: ninguno. Es mucho más corto de calcular. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Probabilidad y estadística",
+  "tema": "Frecuencia esperada: el dado del juego",
+  "gancho": "600 lanzamientos 🎲",
+  "enunciado": "En un juego de mesa se lanza un dado común <b>600 veces</b>. ¿Cuántas veces se espera obtener un número <b>mayor que 4</b>?",
+  "alternativas": [
+   "200",
+   "100",
+   "400",
+   "300"
+  ],
+  "valores": [
+   "200",
+   "100",
+   "400",
+   "300"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Mayor que 4: solo 5 y 6. $$P = \\frac{2}{6} = \\frac{1}{3}$$",
+   "Frecuencia esperada: $$600 \\cdot \\frac{1}{3} = 200$$"
+  ],
+  "trampa": "Contar un solo caso favorable (B), o incluir el 4 (D).",
+  "clave": "Frecuencia esperada = <b>número de repeticiones × probabilidad</b> del evento.",
+  "verificacion": "fav = [k for k in range(1, 7) if k > 4]; respuesta = 600*Rational(len(fav), 6)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Casos favorables",
+      "$\\{5, 6\\} \\Rightarrow P = \\dfrac{2}{6}$"
+     ],
+     "voz": "Mayor que cuatro son solo el cinco y el seis: dos de seis casos, un tercio."
+    },
+    {
+     "lineas": [
+      "Por los lanzamientos",
+      "$600 \\cdot \\dfrac{1}{3} = 200$"
+     ],
+     "voz": "En seiscientos lanzamientos se esperan seiscientos por un tercio: doscientas veces."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: doscientas veces. Mayor que cuatro no incluye al cuatro. La frecuencia esperada es el número de repeticiones por la probabilidad. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Probabilidad y estadística",
+  "tema": "Probabilidad clásica: cuántos agregar",
+  "gancho": "Dulces del cumpleaños 🍬",
+  "enunciado": "En una bolsa de cumpleaños hay <b>3 dulces de frutilla</b> y <b>7 de menta</b>. ¿Cuántos dulces de frutilla hay que <b>agregar</b> para que la probabilidad de sacar uno de frutilla al azar sea $\\dfrac{1}{2}$?",
+  "alternativas": [
+   "4",
+   "2",
+   "7",
+   "5"
+  ],
+  "valores": [
+   "4",
+   "2",
+   "7",
+   "5"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Si se agregan $x$: $$\\frac{3 + x}{10 + x} = \\frac{1}{2}$$",
+   "$$6 + 2x = 10 + x \\Rightarrow x = 4$$"
+  ],
+  "trampa": "Tomar la mitad del total original, $5 - 3$ (B), o poner tantos como de menta (C).",
+  "clave": "Al agregar elementos, cambian <b>los casos favorables y también el total</b>.",
+  "verificacion": "x = symbols('x'); respuesta = solve(Eq((3 + x)/(10 + x), Rational(1, 2)), x)[0]",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Planteamos",
+      "$\\dfrac{3 + x}{10 + x} = \\dfrac{1}{2}$"
+     ],
+     "voz": "Si agregas x de frutilla, crecen los favorables y también el total."
+    },
+    {
+     "lineas": [
+      "Resolvemos",
+      "$6 + 2x = 10 + x$",
+      "$x = 4$"
+     ],
+     "voz": "Multiplicando cruzado: seis más dos x igual a diez más x, así que x es cuatro."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: cuatro dulces. Al agregar dulces, el total también crece. Con cuatro más quedan siete de frutilla y siete de menta: mitad y mitad. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Probabilidad y estadística",
+  "tema": "Probabilidad clásica: divisores en la rifa",
+  "gancho": "La rifa del curso 🎟️",
+  "enunciado": "En la rifa del curso hay números del <b>1 al 30</b> y se saca uno al azar. ¿Cuál es la probabilidad de que el número sea un <b>divisor de 30</b>?",
+  "alternativas": [
+   "$\\dfrac{4}{15}$",
+   "$\\dfrac{1}{30}$",
+   "$\\dfrac{7}{30}$",
+   "$\\dfrac{1}{5}$"
+  ],
+  "valores": [
+   "4/15",
+   "1/30",
+   "7/30",
+   "1/5"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Divisores de 30: $$1, 2, 3, 5, 6, 10, 15, 30$$ Son 8.",
+   "$$P = \\frac{8}{30} = \\frac{4}{15}$$"
+  ],
+  "trampa": "Olvidar el 1 y el 30 (D), o olvidar solo uno de ellos (C).",
+  "clave": "Al listar divisores, incluye siempre el <b>1</b> y el <b>propio número</b>.",
+  "verificacion": "respuesta = Rational(len(divisors(30)), 30)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Divisores de 30",
+      "$1, 2, 3, 5, 6, 10, 15, 30$"
+     ],
+     "voz": "Los divisores de treinta son ocho: uno, dos, tres, cinco, seis, diez, quince y treinta."
+    },
+    {
+     "lineas": [
+      "Probabilidad",
+      "$\\dfrac{8}{30} = \\dfrac{4}{15}$"
+     ],
+     "voz": "Ocho casos favorables de treinta: cuatro quinceavos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: cuatro quinceavos. Al listar divisores, no olvides el uno ni el mismo número. Son los que más se escapan. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Probabilidad y estadística",
+  "tema": "Media y mediana con un dato extremo",
+  "gancho": "El que vive lejos 🚌",
+  "enunciado": "Los minutos que tardan 7 amigos en llegar al colegio son: <b>15, 20, 20, 25, 30, 35 y 86</b>. ¿Cuál es la <b>diferencia</b> entre la media y la mediana?",
+  "alternativas": [
+   "8",
+   "13,5",
+   "13",
+   "5"
+  ],
+  "valores": [
+   "8",
+   "27/2",
+   "13",
+   "5"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Media: $$\\frac{231}{7} = 33$$",
+   "Mediana (dato central): 25. Diferencia: $$33 - 25 = 8$$"
+  ],
+  "trampa": "Restar la moda en vez de la mediana (C), o dividir la suma por 6 (B).",
+  "clave": "Un <b>dato extremo</b> arrastra la media, pero casi no mueve la mediana.",
+  "verificacion": "d = [15, 20, 20, 25, 30, 35, 86]; respuesta = Rational(sum(d), len(d)) - sorted(d)[len(d)//2]",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Media",
+      "$\\dfrac{231}{7} = 33$"
+     ],
+     "voz": "La suma de los tiempos es doscientos treinta y uno; dividida en siete, la media es treinta y tres minutos."
+    },
+    {
+     "lineas": [
+      "Mediana y diferencia",
+      "$33 - 25 = 8$"
+     ],
+     "voz": "La mediana es el dato del centro, veinticinco. La diferencia es ocho minutos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: ocho minutos. Un dato extremo, como el de ochenta y seis minutos, tira la media hacia arriba, pero casi no mueve la mediana. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Probabilidad y estadística",
+  "tema": "Mediana en diagrama de tallo y hojas",
+  "gancho": "Tallo y hojas 🌱",
+  "enunciado": "Los puntajes de 9 estudiantes en un control se muestran en un diagrama de tallo y hojas (4 | 2 significa 42):<br><b>4 | 2 5 5 8</b><br><b>5 | 0 3 7</b><br><b>6 | 1 4</b><br>¿Cuál es la <b>mediana</b>?",
+  "alternativas": [
+   "50",
+   "22",
+   "45",
+   "53"
+  ],
+  "valores": [
+   "50",
+   "22",
+   "45",
+   "53"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Los datos ordenados son: $$42, 45, 45, 48, 50, 53, 57, 61, 64$$",
+   "Con 9 datos, la mediana es el 5.º: $$50$$"
+  ],
+  "trampa": "Confundir la mediana con la moda (C), o calcular el rango (B).",
+  "clave": "En un tallo y hojas los datos ya están <b>ordenados</b>: la mediana es el dato central.",
+  "verificacion": "d = [42, 45, 45, 48, 50, 53, 57, 61, 64]; respuesta = Integer(sorted(d)[len(d)//2])",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Leemos los datos",
+      "$42, 45, 45, 48, 50, \\ldots$"
+     ],
+     "voz": "Cada hoja junto a su tallo forma un dato: cuarenta y dos, cuarenta y cinco, y así. Son nueve datos, ya ordenados."
+    },
+    {
+     "lineas": [
+      "El del centro",
+      "$\\text{quinto dato} = 50$"
+     ],
+     "voz": "Con nueve datos, la mediana es el quinto: cincuenta."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: cincuenta puntos. En el tallo y hojas los datos ya vienen ordenados. Solo cuenta hasta el centro, y no confundas la mediana con la moda, que es cuarenta y cinco. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Probabilidad y estadística",
+  "tema": "Regla multiplicativa con reposición: los calcetines",
+  "gancho": "Calcetines a oscuras 🧦",
+  "enunciado": "En un cajón hay <b>4 calcetines negros</b> y <b>6 blancos</b>. Se saca uno al azar, se <b>devuelve</b>, y se saca otro. ¿Cuál es la probabilidad de que <b>ambos</b> sean negros?",
+  "alternativas": [
+   "$\\dfrac{2}{15}$",
+   "$\\dfrac{2}{5}$",
+   "$\\dfrac{4}{5}$",
+   "$\\dfrac{4}{25}$"
+  ],
+  "valores": [
+   "2/15",
+   "2/5",
+   "4/5",
+   "4/25"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Primera extracción: $$P(N) = \\frac{4}{10} = \\frac{2}{5}$$",
+   "Como se devuelve, la segunda es igual: $$\\frac{2}{5} \\cdot \\frac{2}{5} = \\frac{4}{25}$$"
+  ],
+  "trampa": "Calcular como si no se devolviera, $\\dfrac{4}{10} \\cdot \\dfrac{3}{9}$ (A), o sumar las probabilidades (C).",
+  "clave": "Para «esto <b>y</b> esto» en extracciones independientes, se <b>multiplican</b> las probabilidades.",
+  "verificacion": "p = Rational(4, 10); respuesta = p*p",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Primera extracción",
+      "$P = \\dfrac{4}{10} = \\dfrac{2}{5}$"
+     ],
+     "voz": "Hay cuatro negros de diez: dos quintos."
+    },
+    {
+     "lineas": [
+      "Se devuelve: igual",
+      "$\\dfrac{2}{5} \\cdot \\dfrac{2}{5} = \\dfrac{4}{25}$"
+     ],
+     "voz": "Como el calcetín se devuelve, la segunda vez es igual. Multiplicamos: cuatro veinticincoavos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: cuatro veinticincoavos. Con reposición, las probabilidades no cambian entre extracciones. Si no se devolviera, la segunda sería tres novenos. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M1",
+  "eje": "Probabilidad y estadística",
+  "tema": "Promedio al retirar un dato: el equipo de básquetbol",
+  "gancho": "Sale el más alto 🏀",
+  "enunciado": "Los <b>5 titulares</b> de un equipo de básquetbol tienen una estatura promedio de <b>1,80 m</b>. Si sale el más alto, que mide <b>1,96 m</b>, ¿cuál es la estatura promedio de los <b>4</b> que quedan?",
+  "alternativas": [
+   "1,88 m",
+   "1,408 m",
+   "1,76 m",
+   "1,80 m"
+  ],
+  "valores": [
+   "47/25",
+   "176/125",
+   "44/25",
+   "9/5"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Suma de las 5 estaturas: $$5 \\cdot 1{,}80 = 9{,}00$$",
+   "Sin el más alto: $$\\frac{9{,}00 - 1{,}96}{4} = 1{,}76$$"
+  ],
+  "trampa": "Creer que el promedio no cambia (D), o promediar 1,80 con 1,96 (A).",
+  "clave": "Para agregar o quitar datos, trabaja con la <b>suma total</b> y divide por la <b>nueva</b> cantidad.",
+  "verificacion": "n, m, x = 5, Rational(180, 100), Rational(196, 100); respuesta = (n*m - x)/(n - 1)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Suma de estaturas",
+      "$5 \\cdot 1{,}80 = 9{,}00$"
+     ],
+     "voz": "Si el promedio de cinco es uno coma ochenta, la suma de las estaturas es nueve metros."
+    },
+    {
+     "lineas": [
+      "Sin el más alto",
+      "$\\dfrac{9 - 1{,}96}{4} = 1{,}76$"
+     ],
+     "voz": "Restamos uno coma noventa y seis y dividimos entre los cuatro que quedan: uno coma setenta y seis."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: uno coma setenta y seis metros. Para quitar o agregar un dato, trabaja con la suma total. Y divide por la nueva cantidad de datos, no por la original. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Números",
+  "tema": "Logaritmos con valores aproximados",
+  "gancho": "Sin calculadora 🧮",
+  "enunciado": "Si $\\log 2 \\approx 0{,}301$ y $\\log 3 \\approx 0{,}477$, ¿cuál es el valor aproximado de $\\log 12$?",
+  "alternativas": [
+   "0,778",
+   "1,079",
+   "1,556",
+   "≈ 0,287"
+  ],
+  "valores": [
+   "778/1000",
+   "1079/1000",
+   "1556/1000",
+   "287154/1000000"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Se descompone: $$12 = 2^2 \\cdot 3$$",
+   "Por propiedades: $$\\log 12 = 2\\log 2 + \\log 3 \\approx 0{,}602 + 0{,}477 = 1{,}079$$"
+  ],
+  "trampa": "Olvidar el cuadrado y sumar $\\log 2 + \\log 3$ (A), o multiplicar los logaritmos, $0{,}602 \\cdot 0{,}477$ (D).",
+  "clave": "El logaritmo de un <b>producto</b> es la <b>suma</b> de los logaritmos, y el de una potencia baja el exponente.",
+  "verificacion": "l2, l3 = Rational(301, 1000), Rational(477, 1000); respuesta = 2*l2 + l3",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Descomponemos",
+      "$12 = 2^2 \\cdot 3$"
+     ],
+     "voz": "Doce es dos al cuadrado por tres."
+    },
+    {
+     "lineas": [
+      "Propiedades",
+      "$2\\log 2 + \\log 3$"
+     ],
+     "voz": "Entonces logaritmo de doce es dos veces logaritmo de dos, más logaritmo de tres."
+    },
+    {
+     "lineas": [
+      "Reemplazamos",
+      "$0{,}602 + 0{,}477 = 1{,}079$"
+     ],
+     "voz": "Cero coma seis cero dos más cero coma cuatro siete siete: uno coma cero siete nueve."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: uno coma cero siete nueve. El logaritmo de un producto se separa en suma, nunca en multiplicación. Y el exponente baja adelante. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Números",
+  "tema": "Logaritmos de distinta base",
+  "gancho": "Ojo con el signo ➖",
+  "enunciado": "¿Cuál es el valor de $$\\log_2\\left(\\dfrac{1}{8}\\right) + \\log_3 81$$?",
+  "alternativas": [
+   "1",
+   "7",
+   "−7",
+   "−1"
+  ],
+  "valores": [
+   "1",
+   "7",
+   "-7",
+   "-1"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Como $2^{-3} = \\dfrac{1}{8}$: $$\\log_2\\left(\\frac{1}{8}\\right) = -3$$",
+   "Como $3^4 = 81$: $$\\log_3 81 = 4$$ Entonces $$-3 + 4 = 1$$"
+  ],
+  "trampa": "Olvidar que el logaritmo de una fracción menor que 1 es negativo y sumar $3 + 4$ (B), o confundir los exponentes y obtener $-4 + 3$ (D).",
+  "clave": "$\\log_b x = y$ significa $b^y = x$. Si $0 < x < 1$ y $b > 1$, el logaritmo es <b>negativo</b>.",
+  "verificacion": "respuesta = simplify(log(Rational(1, 8), 2) + log(81, 3))",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Primer logaritmo",
+      "$2^{-3} = \\dfrac{1}{8}$"
+     ],
+     "voz": "Dos elevado a menos tres es un octavo, así que el primer logaritmo vale menos tres."
+    },
+    {
+     "lineas": [
+      "Segundo logaritmo",
+      "$3^4 = 81$"
+     ],
+     "voz": "Tres a la cuarta es ochenta y uno: el segundo vale cuatro."
+    },
+    {
+     "lineas": [
+      "Sumamos",
+      "$-3 + 4 = 1$"
+     ],
+     "voz": "Menos tres más cuatro: uno."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: uno. Pregúntate siempre a qué exponente hay que elevar la base. Si el número es una fracción menor que uno, el exponente es negativo. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Números",
+  "tema": "Capitalización semestral",
+  "gancho": "Tu depósito crece 🏦",
+  "enunciado": "Se depositan <b>\\$2.000.000</b> en un banco a un interés compuesto del <b>3% semestral</b>. ¿Cuánto dinero habrá al cabo de <b>1 año</b>, sin retiros?",
+  "alternativas": [
+   "\\$2.360.000",
+   "\\$2.060.000",
+   "\\$2.121.800",
+   "\\$2.120.000"
+  ],
+  "valores": [
+   "2360000",
+   "2060000",
+   "2121800",
+   "2120000"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Un año tiene <b>2 semestres</b>, así que el interés se capitaliza 2 veces.",
+   "$$2.000.000 \\cdot 1{,}03^2 = 2.121.800$$"
+  ],
+  "trampa": "Calcular con interés simple, $2.000.000 \\cdot 1{,}06$ (D), o aplicar un solo semestre (B).",
+  "clave": "Interés compuesto: $C_f = C_0 (1 + i)^n$, donde $n$ es el número de <b>períodos</b> de la tasa.",
+  "verificacion": "C0, i, n = 2000000, Rational(3, 100), 2; respuesta = C0*(1 + i)**n",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Períodos",
+      "$1 \\text{ año} = 2 \\text{ semestres}$"
+     ],
+     "voz": "La tasa es semestral, y un año tiene dos semestres."
+    },
+    {
+     "lineas": [
+      "Capital final",
+      "$2.000.000 \\cdot 1{,}03^2$"
+     ],
+     "voz": "Dos millones por uno coma cero tres al cuadrado da dos millones ciento veintiún mil ochocientos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: dos millones ciento veintiún mil ochocientos pesos. En interés compuesto, el segundo semestre gana interés también sobre el interés del primero. Por eso supera los dos millones ciento veinte mil del interés simple. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Números",
+  "tema": "Interés simple versus compuesto",
+  "gancho": "¿Simple o compuesto? 💰",
+  "enunciado": "Se invierte <b>\\$1.000.000</b> durante <b>3 años</b> al <b>10% anual</b>. ¿Cuánto <b>más</b> se obtiene con interés compuesto que con interés simple?",
+  "alternativas": [
+   "\\$331.000",
+   "\\$300.000",
+   "\\$31.000",
+   "\\$10.000"
+  ],
+  "valores": [
+   "331000",
+   "300000",
+   "31000",
+   "10000"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Simple: $$1.000.000 \\cdot (1 + 0{,}1 \\cdot 3) = 1.300.000$$",
+   "Compuesto: $$1.000.000 \\cdot 1{,}1^3 = 1.331.000$$ Diferencia: $$31.000$$"
+  ],
+  "trampa": "Dar el interés simple ganado (B) o el interés compuesto ganado (A) en vez de la diferencia.",
+  "clave": "Simple: $C_0(1 + i\\,n)$. Compuesto: $C_0(1 + i)^n$. El compuesto gana <b>interés sobre el interés</b>.",
+  "verificacion": "C0, i, n = 1000000, Rational(1, 10), 3; respuesta = C0*(1 + i)**n - C0*(1 + i*n)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Interés simple",
+      "$1.000.000 \\cdot 1{,}3 = 1.300.000$"
+     ],
+     "voz": "Con interés simple, tres años al diez por ciento suman un treinta por ciento: un millón trescientos mil."
+    },
+    {
+     "lineas": [
+      "Interés compuesto",
+      "$1.000.000 \\cdot 1{,}1^3 = 1.331.000$"
+     ],
+     "voz": "Con compuesto, uno coma uno al cubo: un millón trescientos treinta y un mil."
+    },
+    {
+     "lineas": [
+      "Diferencia",
+      "$31.000$"
+     ],
+     "voz": "La diferencia es treinta y un mil pesos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: treinta y un mil pesos. Lee bien qué te preguntan: aquí no es el interés ganado, sino cuánto más da el compuesto. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Álgebra y funciones",
+  "tema": "Función exponencial a partir de dos datos",
+  "gancho": "Levaduras en el laboratorio 🧪",
+  "enunciado": "Un cultivo de levaduras se modela con $f(t) = a \\cdot b^t$, con $t$ en horas. Si $f(0) = 3$ y $f(2) = 48$ (en miles), ¿cuántos miles habrá a las <b>3 horas</b>?",
+  "alternativas": [
+   "70,5",
+   "96",
+   "768",
+   "192"
+  ],
+  "valores": [
+   "141/2",
+   "96",
+   "768",
+   "192"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Con $t = 0$: $$a \\cdot b^0 = a = 3$$",
+   "Con $t = 2$: $$3b^2 = 48 \\Rightarrow b = 4$$ Entonces $$f(3) = 3 \\cdot 4^3 = 192$$"
+  ],
+  "trampa": "Olvidar sacar la raíz y usar $b = 16$ (C), o suponer un crecimiento lineal (A).",
+  "clave": "En $f(t) = a \\cdot b^t$, $a$ es el <b>valor inicial</b> y $b$ el <b>factor</b> por cada unidad de tiempo.",
+  "verificacion": "a, b = symbols('a b', positive=True); s = solve([Eq(a*b**0, 3), Eq(a*b**2, 48)], [a, b], dict=True)[0]; respuesta = s[a]*s[b]**3",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Valor inicial",
+      "$f(0) = a = 3$"
+     ],
+     "voz": "Al reemplazar cero, la potencia vale uno: a es tres."
+    },
+    {
+     "lineas": [
+      "El factor",
+      "$3b^2 = 48 \\Rightarrow b = 4$"
+     ],
+     "voz": "Tres por be al cuadrado es cuarenta y ocho: be al cuadrado es dieciséis, y be es cuatro."
+    },
+    {
+     "lineas": [
+      "A las tres horas",
+      "$3 \\cdot 4^3 = 192$"
+     ],
+     "voz": "Tres por cuatro al cubo: ciento noventa y dos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: ciento noventa y dos mil levaduras. Primero saca el valor inicial con t igual a cero, y después el factor con el otro dato. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Álgebra y funciones",
+  "tema": "Función logarítmica: punto del gráfico",
+  "gancho": "¿Por dónde pasa? 📈",
+  "enunciado": "El gráfico de $f(x) = \\log_2(x - 1)$ pasa por el punto $(a, 3)$. ¿Cuál es el valor de $a$?",
+  "alternativas": [
+   "9",
+   "10",
+   "7",
+   "4"
+  ],
+  "valores": [
+   "9",
+   "10",
+   "7",
+   "4"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Se reemplaza: $$\\log_2(a - 1) = 3$$",
+   "Por definición de logaritmo: $$a - 1 = 2^3 = 8 \\Rightarrow a = 9$$"
+  ],
+  "trampa": "Restar en vez de sumar, $2^3 - 1 = 7$ (C), o elevar al revés, $3^2 + 1 = 10$ (B).",
+  "clave": "$\\log_b y = c$ equivale a $y = b^c$: el logaritmo se «deshace» con la potencia de la misma base.",
+  "verificacion": "x = symbols('x'); respuesta = solve(Eq(x - 1, 2**3), x)[0]",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Reemplazamos",
+      "$\\log_2(a - 1) = 3$"
+     ],
+     "voz": "El punto dice que cuando equis es a, la función vale tres."
+    },
+    {
+     "lineas": [
+      "Pasamos a potencia",
+      "$a - 1 = 2^3 = 8$"
+     ],
+     "voz": "Logaritmo en base dos igual a tres significa que a menos uno es dos al cubo, ocho."
+    },
+    {
+     "lineas": [
+      "Despejamos",
+      "$a = 9$"
+     ],
+     "voz": "Entonces a es nueve."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: nueve. Para despejar un logaritmo, escríbelo como potencia: la base elevada al resultado da el argumento. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Geometría",
+  "tema": "Tangente en contexto: ancho de un río",
+  "gancho": "Medir el río sin cruzarlo 🌊",
+  "enunciado": "Desde un punto $A$ en la orilla del río Biobío se ve un árbol justo enfrente. Se camina <b>30 m</b> por la orilla hasta $B$, desde donde la visual al árbol forma <b>60°</b> con la orilla. ¿Cuál es el ancho del río?",
+  "alternativas": [
+   "15 m",
+   "$10\\sqrt{3}$ m",
+   "60 m",
+   "$30\\sqrt{3}$ m"
+  ],
+  "valores": [
+   "15",
+   "10*sqrt(3)",
+   "60",
+   "30*sqrt(3)"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "El triángulo es rectángulo en $A$. El ancho es el cateto <b>opuesto</b> a 60° y los 30 m son el <b>adyacente</b>.",
+   "$$\\tan 60^\\circ = \\frac{x}{30} \\Rightarrow x = 30\\sqrt{3}$$"
+  ],
+  "trampa": "Dividir en vez de multiplicar, $\\dfrac{30}{\\sqrt{3}}$ (B), o usar coseno y obtener la hipotenusa (C).",
+  "clave": "Tangente = <b>opuesto</b> / <b>adyacente</b>. Recuerda: $\\tan 60^\\circ = \\sqrt{3}$.",
+  "verificacion": "x = symbols('x', positive=True); respuesta = solve(Eq(tan(pi/3), x/30), x)[0]",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Catetos",
+      "$\\tan 60^\\circ = \\dfrac{x}{30}$"
+     ],
+     "voz": "El ancho es opuesto al ángulo de sesenta grados, y los treinta metros son el cateto adyacente: usamos tangente."
+    },
+    {
+     "lineas": [
+      "Despejamos",
+      "$x = 30\\sqrt{3}$"
+     ],
+     "voz": "Tangente de sesenta es raíz de tres. El ancho es treinta raíz de tres metros, unos cincuenta y dos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: treinta raíz de tres metros. Ubica qué lado conoces y cuál buscas respecto del ángulo. Opuesto y adyacente, siempre tangente. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Geometría",
+  "tema": "Valores exactos de razones trigonométricas",
+  "gancho": "Ángulos notables 📐",
+  "enunciado": "¿Cuál es el valor de $$\\sin 30^\\circ \\cdot \\cos 60^\\circ + \\tan 45^\\circ$$?",
+  "alternativas": [
+   "$1 + \\dfrac{\\sqrt{3}}{4}$",
+   "2",
+   "$\\dfrac{5}{4}$",
+   "$\\dfrac{1}{4}$"
+  ],
+  "valores": [
+   "1 + sqrt(3)/4",
+   "2",
+   "5/4",
+   "1/4"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Valores notables: $$\\sin 30^\\circ = \\frac{1}{2},\\ \\cos 60^\\circ = \\frac{1}{2},\\ \\tan 45^\\circ = 1$$",
+   "$$\\frac{1}{2} \\cdot \\frac{1}{2} + 1 = \\frac{5}{4}$$"
+  ],
+  "trampa": "Creer que $\\tan 45^\\circ = 0$ (D), o sumar en vez de multiplicar (B).",
+  "clave": "Ángulos notables: $\\sin 30^\\circ = \\cos 60^\\circ = \\dfrac{1}{2}$ y $\\tan 45^\\circ = 1$.",
+  "verificacion": "respuesta = sin(pi/6)*cos(pi/3) + tan(pi/4)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Valores notables",
+      "$\\dfrac{1}{2} \\cdot \\dfrac{1}{2} + 1$"
+     ],
+     "voz": "Seno de treinta y coseno de sesenta valen un medio, y tangente de cuarenta y cinco vale uno."
+    },
+    {
+     "lineas": [
+      "Calculamos",
+      "$\\dfrac{1}{4} + 1 = \\dfrac{5}{4}$"
+     ],
+     "voz": "Un medio por un medio es un cuarto, más uno: cinco cuartos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: cinco cuartos. Aprende de memoria los valores de treinta, cuarenta y cinco y sesenta grados. Y respeta la prioridad: primero el producto. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Álgebra y funciones",
+  "tema": "Rectas coincidentes",
+  "gancho": "Dos rectas, una sola 🟰",
+  "enunciado": "¿Para qué valor de $k$ las rectas $2x + 3y = 6$ y $4x + ky = 12$ son <b>coincidentes</b>?",
+  "alternativas": [
+   "$-\\dfrac{8}{3}$",
+   "12",
+   "6",
+   "3"
+  ],
+  "valores": [
+   "-8/3",
+   "12",
+   "6",
+   "3"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Son coincidentes si una ecuación es múltiplo de la otra. Como $4 = 2 \\cdot 2$ y $12 = 2 \\cdot 6$, el factor es 2.",
+   "$$k = 2 \\cdot 3 = 6$$"
+  ],
+  "trampa": "Copiar el coeficiente sin multiplicar (D), o confundir con perpendiculares, $2 \\cdot 4 + 3k = 0$ (A).",
+  "clave": "Rectas coincidentes: coeficientes <b>proporcionales</b>, $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} = \\dfrac{c_1}{c_2}$.",
+  "verificacion": "k = symbols('k'); respuesta = solve(Eq(Rational(2, 4), 3/k), k)[0]; assert Rational(6, 12) == Rational(2, 4)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Buscamos el factor",
+      "$4 = 2 \\cdot 2,\\quad 12 = 2 \\cdot 6$"
+     ],
+     "voz": "Para ser la misma recta, la segunda ecuación debe ser la primera multiplicada por un número. Ese número es dos."
+    },
+    {
+     "lineas": [
+      "Aplicamos",
+      "$k = 2 \\cdot 3 = 6$"
+     ],
+     "voz": "Entonces k es dos por tres: seis."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: seis. Si todos los coeficientes son proporcionales, las dos ecuaciones describen la misma recta y hay infinitas soluciones. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Álgebra y funciones",
+  "tema": "Pendiente desde la ecuación general",
+  "gancho": "Despeja la y ✏️",
+  "enunciado": "¿Cuál es la <b>pendiente</b> de la recta $3x - 2y + 8 = 0$?",
+  "alternativas": [
+   "$-\\dfrac{3}{2}$",
+   "$\\dfrac{3}{2}$",
+   "4",
+   "3"
+  ],
+  "valores": [
+   "-3/2",
+   "3/2",
+   "4",
+   "3"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Se despeja $y$: $$2y = 3x + 8$$",
+   "$$y = \\frac{3}{2}x + 4$$ La pendiente es el coeficiente de $x$: $\\dfrac{3}{2}$."
+  ],
+  "trampa": "Tomar el coeficiente de $x$ sin despejar (D), equivocar el signo (A), o confundir con el coeficiente de posición (C).",
+  "clave": "En $ax + by + c = 0$, la pendiente es $m = -\\dfrac{a}{b}$.",
+  "verificacion": "x, y = symbols('x y'); recta = solve(Eq(3*x - 2*y + 8, 0), y)[0]; respuesta = diff(recta, x)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Despejamos y",
+      "$2y = 3x + 8$"
+     ],
+     "voz": "Pasamos el menos dos y al otro lado: dos y es igual a tres equis más ocho."
+    },
+    {
+     "lineas": [
+      "Forma principal",
+      "$y = \\dfrac{3}{2}x + 4$"
+     ],
+     "voz": "Dividimos por dos: la pendiente es tres medios y el coeficiente de posición es cuatro."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: tres medios. La pendiente se lee solo cuando la y está sola. Atajo: menos a sobre be, menos tres sobre menos dos. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Probabilidad y estadística",
+  "tema": "Varianza con tabla de frecuencias",
+  "gancho": "Libros en vacaciones 📚",
+  "enunciado": "En un grupo de 10 estudiantes, 3 leyeron <b>1 libro</b> en vacaciones, 4 leyeron <b>2</b> y 3 leyeron <b>3</b>. ¿Cuál es la <b>varianza</b> de la cantidad de libros leídos?",
+  "alternativas": [
+   "≈ 0,67",
+   "≈ 0,77",
+   "2",
+   "0,6"
+  ],
+  "valores": [
+   "2/3",
+   "sqrt(15)/5",
+   "2",
+   "3/5"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Media: $$\\frac{3 \\cdot 1 + 4 \\cdot 2 + 3 \\cdot 3}{10} = 2$$",
+   "Varianza: $$\\frac{3(1-2)^2 + 4 \\cdot 0 + 3(3-2)^2}{10} = 0{,}6$$"
+  ],
+  "trampa": "Dar la media (C), dividir por 9 (A), o dar la desviación estándar $\\sqrt{0{,}6}$ (B).",
+  "clave": "Varianza: promedio de los <b>cuadrados de las distancias</b> a la media, multiplicando cada una por su frecuencia.",
+  "verificacion": "datos = [1]*3 + [2]*4 + [3]*3; m = Rational(sum(datos), len(datos)); respuesta = Rational(sum((d - m)**2 for d in datos), len(datos))",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "La media",
+      "$\\bar{x} = \\dfrac{20}{10} = 2$"
+     ],
+     "voz": "En total se leyeron veinte libros entre diez estudiantes: la media es dos."
+    },
+    {
+     "lineas": [
+      "Distancias al cuadrado",
+      "$\\dfrac{3 \\cdot 1 + 3 \\cdot 1}{10} = 0{,}6$"
+     ],
+     "voz": "Seis estudiantes están a una unidad de la media, y cuatro justo en ella. Seis sobre diez: cero coma seis."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: cero coma seis. La varianza no es la desviación estándar: la desviación es su raíz. Fíjate cuál te piden. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Probabilidad y estadística",
+  "tema": "Desviación estándar: tiempos de viaje",
+  "gancho": "¿Qué tan parejo es el viaje? 🚌",
+  "enunciado": "Los tiempos de viaje de Tomás al colegio, en minutos, durante 5 días fueron: <b>6, 8, 10, 12 y 14</b>. ¿Cuál es la <b>desviación estándar</b>?",
+  "alternativas": [
+   "$\\sqrt{10}$ min",
+   "2,4 min",
+   "$2\\sqrt{2}$ min",
+   "8 min"
+  ],
+  "valores": [
+   "sqrt(10)",
+   "12/5",
+   "2*sqrt(2)",
+   "8"
+  ],
+  "correcta": 2,
+  "pasos": [
+   "Media: $$\\frac{6 + 8 + 10 + 12 + 14}{5} = 10$$",
+   "Varianza: $$\\frac{16 + 4 + 0 + 4 + 16}{5} = 8 \\Rightarrow \\sigma = \\sqrt{8} = 2\\sqrt{2}$$"
+  ],
+  "trampa": "Quedarse con la varianza (D), promediar las distancias sin elevar al cuadrado (B), o dividir por 4 (A).",
+  "clave": "$\\sigma = \\sqrt{\\dfrac{\\sum (x_i - \\bar{x})^2}{n}}$: primero la varianza y después su <b>raíz</b>.",
+  "verificacion": "datos = [6, 8, 10, 12, 14]; m = Rational(sum(datos), 5); respuesta = sqrt(Rational(sum((d - m)**2 for d in datos), 5))",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "La media",
+      "$\\bar{x} = 10$"
+     ],
+     "voz": "La media de los cinco tiempos es diez minutos."
+    },
+    {
+     "lineas": [
+      "La varianza",
+      "$\\dfrac{16 + 4 + 0 + 4 + 16}{5} = 8$"
+     ],
+     "voz": "Las distancias al cuadrado suman cuarenta. Divididas por cinco: ocho."
+    },
+    {
+     "lineas": [
+      "La raíz",
+      "$\\sigma = \\sqrt{8} = 2\\sqrt{2}$"
+     ],
+     "voz": "La desviación estándar es raíz de ocho: dos raíz de dos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la ce: dos raíz de dos minutos. No te quedes en la varianza. La desviación estándar es su raíz, y vuelve a estar en minutos. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Probabilidad y estadística",
+  "tema": "Combinaciones: saludos en una reunión",
+  "gancho": "Todos se saludan 🤝",
+  "enunciado": "En una reunión de apoderados hay <b>12 personas</b>. Si cada una saluda de mano <b>una vez</b> a cada una de las demás, ¿cuántos saludos hay en total?",
+  "alternativas": [
+   "11",
+   "66",
+   "144",
+   "132"
+  ],
+  "valores": [
+   "11",
+   "66",
+   "144",
+   "132"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Cada saludo es un par de personas, y el orden no importa.",
+   "$$\\binom{12}{2} = \\frac{12 \\cdot 11}{2} = 66$$"
+  ],
+  "trampa": "Contar cada saludo dos veces, $12 \\cdot 11$ (D), o hacer $12^2$ (C).",
+  "clave": "Si se eligen grupos donde el <b>orden no importa</b>, se usa $\\dbinom{n}{k}$.",
+  "verificacion": "respuesta = binomial(12, 2)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Pares sin orden",
+      "$\\dbinom{12}{2}$"
+     ],
+     "voz": "Un saludo entre Ana y Pedro es el mismo que entre Pedro y Ana: el orden no importa."
+    },
+    {
+     "lineas": [
+      "Calculamos",
+      "$\\dfrac{12 \\cdot 11}{2} = 66$"
+     ],
+     "voz": "Doce por once es ciento treinta y dos, pero cada saludo está contado dos veces: sesenta y seis."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: sesenta y seis. Cuando el orden no importa, divide por las repeticiones. Ciento treinta y dos cuenta cada saludo dos veces. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Probabilidad y estadística",
+  "tema": "Combinaciones con un integrante fijo",
+  "gancho": "Sofía va sí o sí 🎤",
+  "enunciado": "De <b>10 estudiantes</b> se elegirá un equipo de debate de <b>4 integrantes</b>. Si <b>Sofía</b> debe estar sí o sí en el equipo, ¿cuántos equipos distintos se pueden formar?",
+  "alternativas": [
+   "210",
+   "504",
+   "126",
+   "84"
+  ],
+  "valores": [
+   "210",
+   "504",
+   "126",
+   "84"
+  ],
+  "correcta": 3,
+  "pasos": [
+   "Sofía ya tiene su cupo: quedan <b>3 cupos</b> para <b>9 estudiantes</b>.",
+   "$$\\binom{9}{3} = \\frac{9 \\cdot 8 \\cdot 7}{3 \\cdot 2 \\cdot 1} = 84$$"
+  ],
+  "trampa": "Ignorar la condición, $\\dbinom{10}{4}$ (A), elegir 4 de los 9 restantes (C), o considerar el orden, $9 \\cdot 8 \\cdot 7$ (B).",
+  "clave": "Si alguien <b>debe</b> estar, se le asigna su lugar y se combinan los cupos que quedan con las personas que quedan.",
+  "verificacion": "respuesta = binomial(10 - 1, 4 - 1)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Fijamos a Sofía",
+      "$3 \\text{ cupos},\\ 9 \\text{ personas}$"
+     ],
+     "voz": "Sofía ya está. Quedan tres cupos para los otros nueve estudiantes."
+    },
+    {
+     "lineas": [
+      "Combinamos",
+      "$\\dbinom{9}{3} = 84$"
+     ],
+     "voz": "Nueve por ocho por siete, dividido por seis: ochenta y cuatro equipos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la de: ochenta y cuatro. Una condición obligatoria se resuelve primero: ubica a quien debe estar y combina el resto. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Probabilidad y estadística",
+  "tema": "Probabilidad sin reposición: dulces",
+  "gancho": "Dos dulces al azar 🍬",
+  "enunciado": "Una bolsa tiene <b>5 dulces de frutilla</b> y <b>3 de menta</b>. Se sacan <b>2 dulces</b> al azar, uno tras otro y <b>sin devolverlos</b>. ¿Cuál es la probabilidad de que ambos sean de frutilla?",
+  "alternativas": [
+   "$\\dfrac{25}{64}$",
+   "$\\dfrac{5}{14}$",
+   "$\\dfrac{5}{16}$",
+   "$\\dfrac{4}{7}$"
+  ],
+  "valores": [
+   "25/64",
+   "5/14",
+   "5/16",
+   "4/7"
+  ],
+  "correcta": 1,
+  "pasos": [
+   "Primer dulce de frutilla: $$\\frac{5}{8}$$",
+   "Queda 1 dulce menos de frutilla y 1 menos en total: $$\\frac{5}{8} \\cdot \\frac{4}{7} = \\frac{20}{56} = \\frac{5}{14}$$"
+  ],
+  "trampa": "Calcular como si se devolviera el dulce, $\\left(\\dfrac{5}{8}\\right)^2$ (A), o no restar el total, $\\dfrac{5}{8} \\cdot \\dfrac{4}{8}$ (C).",
+  "clave": "Sin reposición, la segunda extracción cambia: se restan uno del grupo <b>y</b> uno del total.",
+  "verificacion": "fr, men = 5, 3; respuesta = Rational(fr, fr + men)*Rational(fr - 1, fr + men - 1)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Primera extracción",
+      "$\\dfrac{5}{8}$"
+     ],
+     "voz": "Al principio hay cinco de frutilla en ocho dulces."
+    },
+    {
+     "lineas": [
+      "Segunda, sin devolver",
+      "$\\dfrac{5}{8} \\cdot \\dfrac{4}{7} = \\dfrac{5}{14}$"
+     ],
+     "voz": "Ahora quedan cuatro de frutilla en siete. Cinco octavos por cuatro séptimos: cinco catorceavos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la be: cinco catorceavos. Si no se devuelve, baja el numerador y también el denominador. Si olvidas uno de los dos, caes en una alternativa trampa. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Probabilidad y estadística",
+  "tema": "Binomial: varianza",
+  "gancho": "Tiros libres 🏀",
+  "enunciado": "Una basquetbolista acierta cada tiro libre con probabilidad <b>0,7</b>, de forma independiente. Si lanza <b>20 tiros libres</b>, ¿cuál es la <b>varianza</b> de la cantidad de aciertos?",
+  "alternativas": [
+   "4,2",
+   "14",
+   "0,21",
+   "6"
+  ],
+  "valores": [
+   "21/5",
+   "14",
+   "21/100",
+   "6"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Es binomial con $n = 20$ y $p = 0{,}7$.",
+   "$$\\text{Var} = n \\cdot p \\cdot (1 - p) = 20 \\cdot 0{,}7 \\cdot 0{,}3 = 4{,}2$$"
+  ],
+  "trampa": "Dar la esperanza, $20 \\cdot 0{,}7$ (B), calcular $20 \\cdot 0{,}3$ (D), u olvidar multiplicar por $n$ (C).",
+  "clave": "Binomial: esperanza $n p$ y varianza $n p (1 - p)$.",
+  "verificacion": "n, p = 20, Rational(7, 10); respuesta = n*p*(1 - p)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Modelo binomial",
+      "$n = 20,\\ p = 0{,}7$"
+     ],
+     "voz": "Son veinte tiros independientes con la misma probabilidad: es una binomial."
+    },
+    {
+     "lineas": [
+      "Varianza",
+      "$20 \\cdot 0{,}7 \\cdot 0{,}3 = 4{,}2$"
+     ],
+     "voz": "La varianza es ene por pe por uno menos pe: veinte por cero coma siete por cero coma tres, cuatro coma dos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: cuatro coma dos. No confundas: la esperanza es ene por pe, catorce aciertos. La varianza agrega el factor uno menos pe. Sigue a math paes punto c, ele."
+   }
+  }
+ },
+ {
+  "nivel": "M2",
+  "eje": "Probabilidad y estadística",
+  "tema": "Función de probabilidad con constante",
+  "gancho": "Encuentra la k 🔎",
+  "enunciado": "Una variable aleatoria $X$ toma los valores 1, 2, 3 y 4, con $P(X = x) = k \\cdot x$. ¿Cuál es $P(X \\geq 3)$?",
+  "alternativas": [
+   "$\\dfrac{7}{10}$",
+   "7",
+   "$\\dfrac{1}{2}$",
+   "$\\dfrac{3}{10}$"
+  ],
+  "valores": [
+   "7/10",
+   "7",
+   "1/2",
+   "3/10"
+  ],
+  "correcta": 0,
+  "pasos": [
+   "Las probabilidades suman 1: $$k(1 + 2 + 3 + 4) = 10k = 1 \\Rightarrow k = \\frac{1}{10}$$",
+   "$$P(X \\geq 3) = \\frac{3}{10} + \\frac{4}{10} = \\frac{7}{10}$$"
+  ],
+  "trampa": "Calcular $P(X \\leq 2)$ (D), suponer valores equiprobables (C), u olvidar la $k$ (B).",
+  "clave": "En toda función de probabilidad, la <b>suma</b> de todas las probabilidades es 1.",
+  "verificacion": "k = symbols('k'); kv = solve(Eq(sum(k*x for x in range(1, 5)), 1), k)[0]; respuesta = kv*3 + kv*4",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Suma igual a uno",
+      "$10k = 1 \\Rightarrow k = \\dfrac{1}{10}$"
+     ],
+     "voz": "Las cuatro probabilidades deben sumar uno: k más dos k más tres k más cuatro k es diez k. Entonces k es un décimo."
+    },
+    {
+     "lineas": [
+      "Tres o cuatro",
+      "$\\dfrac{3}{10} + \\dfrac{4}{10} = \\dfrac{7}{10}$"
+     ],
+     "voz": "Mayor o igual a tres es tres décimos más cuatro décimos: siete décimos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta correcta es la a: siete décimos. Cuando aparece una constante desconocida, usa que todas las probabilidades suman uno. Sigue a math paes punto c, ele."
+   }
+  }
+ }
+]

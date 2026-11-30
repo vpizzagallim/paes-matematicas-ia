@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Probabilidad y estadística",
+ "tema": "Probabilidad clásica: divisores en la rifa",
+ "gancho": "La rifa del curso 🎟️",
+ "enunciado": "En la rifa del curso hay números del <b>1 al 30</b> y se saca uno al azar. ¿Cuál es la probabilidad de que el número sea un <b>divisor de 30</b>?",
+ "alternativas": [
+  "$\\dfrac{4}{15}$",
+  "$\\dfrac{1}{30}$",
+  "$\\dfrac{7}{30}$",
+  "$\\dfrac{1}{5}$"
+ ],
+ "valores": [
+  "4/15",
+  "1/30",
+  "7/30",
+  "1/5"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Divisores de 30: $$1, 2, 3, 5, 6, 10, 15, 30$$ Son 8.",
+  "$$P = \\frac{8}{30} = \\frac{4}{15}$$"
+ ],
+ "trampa": "Olvidar el 1 y el 30 (D), o olvidar solo uno de ellos (C).",
+ "clave": "Al listar divisores, incluye siempre el <b>1</b> y el <b>propio número</b>.",
+ "verificacion": "respuesta = Rational(len(divisors(30)), 30)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Divisores de 30",
+     "$1, 2, 3, 5, 6, 10, 15, 30$"
+    ],
+    "voz": "Los divisores de treinta son ocho: uno, dos, tres, cinco, seis, diez, quince y treinta."
+   },
+   {
+    "lineas": [
+     "Probabilidad",
+     "$\\dfrac{8}{30} = \\dfrac{4}{15}$"
+    ],
+    "voz": "Ocho casos favorables de treinta: cuatro quinceavos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: cuatro quinceavos. Al listar divisores, no olvides el uno ni el mismo número. Son los que más se escapan. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "415"
+}

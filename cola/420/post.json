@@ -1,0 +1,40 @@
+{
+ "formato": "dato",
+ "musica": "rock",
+ "texto_post": "💡 La mediana: el error que todos cometen es no ordenar los datos 📊 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Estadistica #TipsPAES",
+ "pizarra_dato": {
+  "cartel": "💡 DATO PAES",
+  "subtitulo": "Cómo sacar la mediana",
+  "intro_voz": "Dato PAES: cómo sacar la mediana sin caer en la trampa.",
+  "titulo": "Mediana",
+  "pasos": [
+   {
+    "lineas": [
+     "Primero, ordena",
+     "$7, 2, 9, 4 \\to 2, 4, 7, 9$"
+    ],
+    "voz": "Lo primero es ordenar los datos de menor a mayor. Si no, la mediana sale mal."
+   },
+   {
+    "lineas": [
+     "Si son impares: el del medio",
+     "$2, 4, 7 \\to 4$"
+    ],
+    "voz": "Si la cantidad de datos es impar, la mediana es el dato del centro."
+   },
+   {
+    "lineas": [
+     "Si son pares: promedio de los dos centrales",
+     "$\\dfrac{4 + 7}{2} = 5{,}5$"
+    ],
+    "voz": "Si es par, promedias los dos del centro. Cuatro más siete, dividido en dos: cinco coma cinco."
+   }
+  ],
+  "remate": "Ordena primero",
+  "cierre": {
+   "voz": "Ordena primero, y después busca el centro."
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-12"
+}

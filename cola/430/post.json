@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Probabilidad y estadística",
+ "tema": "Combinaciones: saludos en una reunión",
+ "gancho": "Todos se saludan 🤝",
+ "enunciado": "En una reunión de apoderados hay <b>12 personas</b>. Si cada una saluda de mano <b>una vez</b> a cada una de las demás, ¿cuántos saludos hay en total?",
+ "alternativas": [
+  "11",
+  "66",
+  "144",
+  "132"
+ ],
+ "valores": [
+  "11",
+  "66",
+  "144",
+  "132"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "Cada saludo es un par de personas, y el orden no importa.",
+  "$$\\binom{12}{2} = \\frac{12 \\cdot 11}{2} = 66$$"
+ ],
+ "trampa": "Contar cada saludo dos veces, $12 \\cdot 11$ (D), o hacer $12^2$ (C).",
+ "clave": "Si se eligen grupos donde el <b>orden no importa</b>, se usa $\\dbinom{n}{k}$.",
+ "verificacion": "respuesta = binomial(12, 2)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Pares sin orden",
+     "$\\dbinom{12}{2}$"
+    ],
+    "voz": "Un saludo entre Ana y Pedro es el mismo que entre Pedro y Ana: el orden no importa."
+   },
+   {
+    "lineas": [
+     "Calculamos",
+     "$\\dfrac{12 \\cdot 11}{2} = 66$"
+    ],
+    "voz": "Doce por once es ciento treinta y dos, pero cada saludo está contado dos veces: sesenta y seis."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: sesenta y seis. Cuando el orden no importa, divide por las repeticiones. Ciento treinta y dos cuenta cada saludo dos veces. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "430"
+}

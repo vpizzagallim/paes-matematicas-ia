@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Geometría",
+ "tema": "Punto medio de un segmento: punto de encuentro",
+ "gancho": "¿Dónde nos juntamos? 📍",
+ "enunciado": "En un plano cartesiano, la casa de Sofía está en $(-2, 5)$ y su colegio en $(6, 1)$. Quiere juntarse con una amiga justo en el <b>punto medio</b> entre ambos lugares. ¿Cuáles son sus coordenadas?",
+ "alternativas": [
+  "$(4, 6)$",
+  "$(4, 2)$",
+  "$(8, -4)$",
+  "$(2, 3)$"
+ ],
+ "valores": [
+  "4+6*I",
+  "4+2*I",
+  "8-4*I",
+  "2+3*I"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Se promedian las abscisas: $$\\frac{-2 + 6}{2} = 2$$",
+  "Se promedian las ordenadas: $$\\frac{5 + 1}{2} = 3$$"
+ ],
+ "trampa": "Sumar sin dividir por 2 (A), o restar las coordenadas, que da el vector entre los puntos (C).",
+ "clave": "Punto medio: $\\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)$, el <b>promedio</b> de los extremos.",
+ "verificacion": "x1, y1, x2, y2 = -2, 5, 6, 1; respuesta = Rational(x1 + x2, 2) + I*Rational(y1 + y2, 2)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Promedio de las x",
+     "$\\dfrac{-2 + 6}{2} = 2$"
+    ],
+    "voz": "Para el punto medio se promedian las coordenadas. En x: menos dos más seis, dividido en dos, da dos."
+   },
+   {
+    "lineas": [
+     "Promedio de las y",
+     "$\\dfrac{5 + 1}{2} = 3$"
+    ],
+    "voz": "En y: cinco más uno, dividido en dos, da tres."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: el punto dos, tres. El punto medio es el promedio de los extremos. Si restas las coordenadas, obtienes el vector entre ellos, no el lugar de encuentro. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "391"
+}

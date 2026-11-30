@@ -1,0 +1,91 @@
+{
+ "formato": "sketch",
+ "musica": "payaso",
+ "texto_post": "La abuela le dio $30.000 de Navidad a Benja y su hermana, en razón 2 : 3 🎄💸 ¿Cuánto le tocó a Benja? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Navidad #Razones",
+ "escenas": [
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "feliz",
+   "entrada": "caminando",
+   "voz": "¡La abuela nos regaló treinta mil pesos! Mitad y mitad, ¿cierto?",
+   "efecto": "boing",
+   "t_efecto": 0.75
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "sorpresa",
+   "cartel": "🎄 «Repártanlo en razón 2&nbsp;:&nbsp;3»<br>Benja 2 · Hermana 3",
+   "efecto": "bocina",
+   "t_cartel": 0.1,
+   "sacudir": true,
+   "dur_min": 2.4
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "llora",
+   "voz": "¿Por qué ella recibe más?",
+   "efecto": "trombon"
+  },
+  {
+   "fondo": "aula",
+   "personaje": "profe",
+   "expresion": "feliz",
+   "entrada": "derecha",
+   "cartel": "¿Lo sacas en 15 segundos? 🧠",
+   "t_cartel": 0.9,
+   "y_cartel": 700,
+   "voz": "Porque tú rompiste el florero, Benja. ¿Cuánto te tocó?"
+  }
+ ],
+ "problema": {
+  "nivel": "M1",
+  "enunciado": "Una abuela reparte <b>\\$30.000</b> entre Benja y su hermana en la razón <b>2 : 3</b>, respectivamente. ¿Cuánto recibe <b>Benja</b>?",
+  "alternativas": [
+   "\\$12.000",
+   "\\$18.000",
+   "\\$15.000",
+   "\\$10.000"
+  ],
+  "valores": [
+   "12000",
+   "18000",
+   "15000",
+   "10000"
+  ],
+  "correcta": 0,
+  "verificacion": "x = symbols('x'); k = solve(Eq(2*x + 3*x, 30000), x)[0]; respuesta = 2*k",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Partes totales",
+      "$2 + 3 = 5$"
+     ],
+     "voz": "La razón dos es a tres da cinco partes en total."
+    },
+    {
+     "lineas": [
+      "Valor de una parte",
+      "$30.000 \\div 5 = 6.000$"
+     ],
+     "voz": "Cada parte vale treinta mil dividido en cinco: seis mil."
+    },
+    {
+     "lineas": [
+      "Benja: 2 partes",
+      "$2 \\cdot 6.000 = 12.000$"
+     ],
+     "voz": "Benja recibe dos partes: doce mil pesos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta es la a: doce mil pesos. En un reparto proporcional, suma primero las partes."
+   }
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-15"
+}

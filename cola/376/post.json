@@ -1,0 +1,84 @@
+{
+ "formato": "sketch",
+ "musica": "payaso",
+ "texto_post": "Benja declaró vacaciones y durmió 14 horas seguidas 😴🛌 ¿Qué fracción del día pasó durmiendo? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Vacaciones #Fracciones",
+ "escenas": [
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "feliz",
+   "entrada": "caminando",
+   "voz": "¡Se acabaron las clases! Hoy duermo todo lo que quiera.",
+   "efecto": "boing",
+   "t_efecto": 0.75
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "sorpresa",
+   "cartel": "😴 Se acostó a las 2:00<br>Despertó a las 16:00",
+   "efecto": "bocina",
+   "t_cartel": 0.1,
+   "sacudir": true,
+   "dur_min": 2.4
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "nervioso",
+   "voz": "¿Por qué está oscureciendo? ¡Si recién desayuné!",
+   "efecto": "trombon"
+  },
+  {
+   "fondo": "aula",
+   "personaje": "profe",
+   "expresion": "feliz",
+   "entrada": "derecha",
+   "cartel": "¿Lo sacas en 15 segundos? 🧠",
+   "t_cartel": 0.9,
+   "y_cartel": 700,
+   "voz": "Benja, al menos dime qué parte del día te pasaste durmiendo."
+  }
+ ],
+ "problema": {
+  "nivel": "M1",
+  "enunciado": "Benja se acuesta a las <b>2:00</b> y despierta a las <b>16:00</b> del mismo día. ¿Qué <b>fracción del día</b> (24 horas) pasó durmiendo?",
+  "alternativas": [
+   "$\\dfrac{7}{12}$",
+   "$\\dfrac{7}{50}$",
+   "$\\dfrac{5}{12}$",
+   "$\\dfrac{2}{3}$"
+  ],
+  "valores": [
+   "7/12",
+   "7/50",
+   "5/12",
+   "2/3"
+  ],
+  "correcta": 0,
+  "verificacion": "horas = 16 - 2; respuesta = Rational(horas, 24)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Horas durmiendo",
+      "$16 - 2 = 14 \\text{ h}$"
+     ],
+     "voz": "De las dos a las dieciséis horas hay catorce horas."
+    },
+    {
+     "lineas": [
+      "Fracción del día",
+      "$\\dfrac{14}{24} = \\dfrac{7}{12}$"
+     ],
+     "voz": "Catorce de veinticuatro horas, simplificado, son siete doceavos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta es la a: siete doceavos. Más de la mitad del día, Benja."
+   }
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-01"
+}

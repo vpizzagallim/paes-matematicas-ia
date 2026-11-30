@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Números",
+ "tema": "Horas decimales a horas y minutos",
+ "gancho": "¿Cuánto dura el viaje? 🚌",
+ "enunciado": "Un viaje en bus de Santiago a La Serena dura <b>6,4 horas</b>. ¿Cuánto es eso en horas y minutos?",
+ "alternativas": [
+  "6 h 24 min",
+  "6 h 30 min",
+  "6 h 40 min",
+  "6 h 4 min"
+ ],
+ "valores": [
+  "384",
+  "390",
+  "400",
+  "364"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "La parte decimal son horas, no minutos: $$0{,}4 \\text{ h} = 0{,}4 \\cdot 60 = 24 \\text{ min}$$",
+  "Total: $$6 \\text{ h } 24 \\text{ min}$$"
+ ],
+ "trampa": "Leer el 0,4 como 40 minutos (C) o como 4 minutos (D).",
+ "clave": "Una hora tiene <b>60 minutos</b>, no 100: multiplica la parte decimal por 60.",
+ "verificacion": "respuesta = Rational(64, 10)*60",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "La parte decimal",
+     "$0{,}4 \\cdot 60 = 24$"
+    ],
+    "voz": "Seis horas y cero coma cuatro de hora. Cero coma cuatro por sesenta minutos son veinticuatro minutos."
+   },
+   {
+    "lineas": [
+     "Juntamos",
+     "$6 \\text{ h } 24 \\text{ min}$"
+    ],
+    "voz": "El viaje dura seis horas y veinticuatro minutos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: seis horas y veinticuatro minutos. Las horas no son decimales normales: una hora tiene sesenta minutos. Cero coma cuatro horas no son cuarenta minutos. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "433"
+}

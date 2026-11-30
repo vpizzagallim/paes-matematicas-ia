@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Números",
+ "tema": "Rapidez constante: trote en el parque",
+ "gancho": "Ritmo de trote 🏃",
+ "enunciado": "Catalina trota a ritmo constante y recorre <b>3 km en 18 minutos</b>. A ese mismo ritmo, ¿cuánto demora en recorrer <b>5 km</b>?",
+ "alternativas": [
+  "23 minutos",
+  "20 minutos",
+  "30 minutos",
+  "10,8 minutos"
+ ],
+ "valores": [
+  "23",
+  "20",
+  "30",
+  "54/5"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Minutos por kilómetro: $$18 : 3 = 6$$",
+  "Para 5 km: $$6 \\cdot 5 = 30 \\text{ minutos}$$"
+ ],
+ "trampa": "Sumar los 2 km de diferencia a los minutos (B), o invertir la proporción, $\\dfrac{18 \\cdot 3}{5}$ (D).",
+ "clave": "A ritmo constante, tiempo y distancia son <b>directamente proporcionales</b>: calcula el tiempo por unidad.",
+ "verificacion": "x = symbols('x'); respuesta = solve(Eq(Rational(18, 3), x/5), x)[0]",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Por kilómetro",
+     "$18 : 3 = 6 \\text{ min}$"
+    ],
+    "voz": "Dieciocho minutos en tres kilómetros son seis minutos por kilómetro."
+   },
+   {
+    "lineas": [
+     "Para cinco kilómetros",
+     "$6 \\cdot 5 = 30 \\text{ min}$"
+    ],
+    "voz": "Seis por cinco: treinta minutos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: treinta minutos. Más distancia al mismo ritmo significa más tiempo en la misma proporción. Si te sale menos de dieciocho minutos, armaste la proporción al revés. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "379"
+}

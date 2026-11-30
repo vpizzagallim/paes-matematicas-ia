@@ -1,0 +1,85 @@
+{
+ "formato": "sketch",
+ "musica": "payaso",
+ "texto_post": "Benja quedó a cargo de comprar la carne para Año Nuevo 🥩🎆 ¿Cuánto le sale? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #AñoNuevo #Proporcionalidad",
+ "escenas": [
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "feliz",
+   "entrada": "caminando",
+   "voz": "Mi tío me encargó la carne para el asado de Año Nuevo.",
+   "efecto": "boing",
+   "t_efecto": 0.75
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "sorpresa",
+   "cartel": "🥩 300 g por persona · 14 personas<br>$9.990 el kilo",
+   "tam": 60,
+   "efecto": "redoble",
+   "t_cartel": 0.1,
+   "dur_min": 2.6
+  },
+  {
+   "fondo": "pieza",
+   "personaje": "benja",
+   "expresion": "llora",
+   "voz": "¡Pensé que eran cuatro millones!",
+   "efecto": "trombon",
+   "sacudir": true
+  },
+  {
+   "fondo": "aula",
+   "personaje": "profe",
+   "expresion": "feliz",
+   "entrada": "derecha",
+   "cartel": "¿Lo sacas en 15 segundos? 🧠",
+   "t_cartel": 0.9,
+   "y_cartel": 700,
+   "voz": "Ojo con los gramos y los kilos, Benja. ¿Cuánto cuesta de verdad?"
+  }
+ ],
+ "problema": {
+  "nivel": "M1",
+  "enunciado": "Para un asado se calculan <b>300 g</b> de carne por persona y van <b>14 personas</b>. Si el kilo cuesta <b>\\$9.990</b>, ¿cuánto cuesta la carne?",
+  "alternativas": [
+   "\\$41.958",
+   "\\$419.580",
+   "\\$39.960",
+   "\\$29.970"
+  ],
+  "valores": [
+   "41958",
+   "419580",
+   "39960",
+   "29970"
+  ],
+  "correcta": 0,
+  "verificacion": "kg = Rational(300*14, 1000); respuesta = kg*9990",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Carne total",
+      "$300 \\cdot 14 = 4.200 \\text{ g} = 4{,}2 \\text{ kg}$"
+     ],
+     "voz": "Trescientos gramos por catorce: cuatro mil doscientos gramos, que son cuatro coma dos kilos."
+    },
+    {
+     "lineas": [
+      "Precio",
+      "$4{,}2 \\cdot 9.990 = 41.958$"
+     ],
+     "voz": "Cuatro coma dos por nueve mil novecientos noventa: cuarenta y un mil novecientos cincuenta y ocho pesos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta es la a: cuarenta y un mil novecientos cincuenta y ocho pesos. Mil gramos son un kilo: no te comas un cero."
+   }
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-13"
+}

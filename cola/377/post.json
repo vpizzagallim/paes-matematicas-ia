@@ -1,0 +1,56 @@
+{
+ "nivel": "M2",
+ "eje": "Números",
+ "tema": "Logaritmos con valores aproximados",
+ "gancho": "Sin calculadora 🧮",
+ "enunciado": "Si $\\log 2 \\approx 0{,}301$ y $\\log 3 \\approx 0{,}477$, ¿cuál es el valor aproximado de $\\log 12$?",
+ "alternativas": [
+  "0,778",
+  "1,079",
+  "1,556",
+  "≈ 0,287"
+ ],
+ "valores": [
+  "778/1000",
+  "1079/1000",
+  "1556/1000",
+  "287154/1000000"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "Se descompone: $$12 = 2^2 \\cdot 3$$",
+  "Por propiedades: $$\\log 12 = 2\\log 2 + \\log 3 \\approx 0{,}602 + 0{,}477 = 1{,}079$$"
+ ],
+ "trampa": "Olvidar el cuadrado y sumar $\\log 2 + \\log 3$ (A), o multiplicar los logaritmos, $0{,}602 \\cdot 0{,}477$ (D).",
+ "clave": "El logaritmo de un <b>producto</b> es la <b>suma</b> de los logaritmos, y el de una potencia baja el exponente.",
+ "verificacion": "l2, l3 = Rational(301, 1000), Rational(477, 1000); respuesta = 2*l2 + l3",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Descomponemos",
+     "$12 = 2^2 \\cdot 3$"
+    ],
+    "voz": "Doce es dos al cuadrado por tres."
+   },
+   {
+    "lineas": [
+     "Propiedades",
+     "$2\\log 2 + \\log 3$"
+    ],
+    "voz": "Entonces logaritmo de doce es dos veces logaritmo de dos, más logaritmo de tres."
+   },
+   {
+    "lineas": [
+     "Reemplazamos",
+     "$0{,}602 + 0{,}477 = 1{,}079$"
+    ],
+    "voz": "Cero coma seis cero dos más cero coma cuatro siete siete: uno coma cero siete nueve."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: uno coma cero siete nueve. El logaritmo de un producto se separa en suma, nunca en multiplicación. Y el exponente baja adelante. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "377"
+}

@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Geometría",
+ "tema": "Volumen al duplicar la arista: cubos de hielo",
+ "gancho": "Hielo XL 🧊",
+ "enunciado": "Una cubetera hace cubos de hielo de <b>3 cm</b> de arista. Una nueva hace cubos de <b>6 cm</b> de arista. ¿Cuántas veces mayor es el <b>volumen</b> de un cubo nuevo?",
+ "alternativas": [
+  "6",
+  "8",
+  "4",
+  "2"
+ ],
+ "valores": [
+  "6",
+  "8",
+  "4",
+  "2"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "Volúmenes: $$3^3 = 27 \\text{ cm}^3 \\qquad 6^3 = 216 \\text{ cm}^3$$",
+  "Se comparan: $$216 : 27 = 8$$"
+ ],
+ "trampa": "Pensar que si la arista se duplica, el volumen también (D), o confundirlo con el área (C).",
+ "clave": "Si las longitudes se multiplican por $k$, las áreas se multiplican por $k^2$ y los volúmenes por $k^3$.",
+ "verificacion": "a = 3; respuesta = Rational((2*a)**3, a**3)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Volúmenes",
+     "$3^3 = 27 \\quad 6^3 = 216$"
+    ],
+    "voz": "El cubo de tres centímetros tiene veintisiete centímetros cúbicos. El de seis, doscientos dieciséis."
+   },
+   {
+    "lineas": [
+     "Comparamos",
+     "$216 \\div 27 = 8$"
+    ],
+    "voz": "Doscientos dieciséis dividido en veintisiete: ocho veces."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: ocho veces. Si las longitudes se multiplican por dos, el área se multiplica por cuatro y el volumen por ocho: dos al cubo. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "414"
+}

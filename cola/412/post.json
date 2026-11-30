@@ -1,0 +1,40 @@
+{
+ "formato": "dato",
+ "musica": "rock",
+ "texto_post": "💡 Fracciones, decimales y porcentajes que tienes que saber de memoria 🧠 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Fracciones #TipsPAES",
+ "pizarra_dato": {
+  "cartel": "💡 DATO PAES",
+  "subtitulo": "Equivalencias clave",
+  "intro_voz": "Dato PAES: equivalencias que te ahorran tiempo en la prueba.",
+  "titulo": "Equivalencias",
+  "pasos": [
+   {
+    "lineas": [
+     "Un cuarto",
+     "$\\dfrac{1}{4} = 0{,}25 = 25\\%$"
+    ],
+    "voz": "Un cuarto es cero coma veinticinco, o sea, veinticinco por ciento."
+   },
+   {
+    "lineas": [
+     "Un quinto",
+     "$\\dfrac{1}{5} = 0{,}2 = 20\\%$"
+    ],
+    "voz": "Un quinto es cero coma dos: veinte por ciento."
+   },
+   {
+    "lineas": [
+     "Un octavo",
+     "$\\dfrac{1}{8} = 0{,}125 = 12{,}5\\%$"
+    ],
+    "voz": "Y un octavo es cero coma uno dos cinco: doce coma cinco por ciento."
+   }
+  ],
+  "remate": "¡Apréndelas! 📌",
+  "cierre": {
+   "voz": "Con estas equivalencias, muchos porcentajes salen de cabeza."
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-10"
+}

@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Números",
+ "tema": "Estimación de raíces: lado de un patio",
+ "gancho": "¿Entre qué números está? 📏",
+ "enunciado": "Un patio cuadrado tiene <b>70 m²</b> de área. ¿Entre qué números enteros consecutivos está la medida de su <b>lado</b>, en metros?",
+ "alternativas": [
+  "Entre 7 y 8",
+  "Entre 8 y 9",
+  "Entre 35 y 36",
+  "Entre 9 y 10"
+ ],
+ "valores": [
+  "7",
+  "8",
+  "35",
+  "9"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "El lado es $$\\sqrt{70}$$",
+  "Se buscan los cuadrados perfectos vecinos: $$8^2 = 64 < 70 < 81 = 9^2$$ Por lo tanto, $$8 < \\sqrt{70} < 9$$"
+ ],
+ "trampa": "Dividir el área por 2, como si la raíz fuera la mitad (C), o guiarse por el primer dígito de 70 (A).",
+ "clave": "Para ubicar $\\sqrt{n}$, busca los <b>cuadrados perfectos</b> que encierran a $n$.",
+ "verificacion": "respuesta = floor(sqrt(70))",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "El lado es la raíz",
+     "$\\ell = \\sqrt{70}$"
+    ],
+    "voz": "Si el área es setenta, el lado es raíz de setenta."
+   },
+   {
+    "lineas": [
+     "Cuadrados vecinos",
+     "$64 < 70 < 81$"
+    ],
+    "voz": "Ocho al cuadrado es sesenta y cuatro, y nueve al cuadrado es ochenta y uno. Setenta queda entremedio."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: entre ocho y nueve. Para estimar una raíz, busca los cuadrados perfectos más cercanos. Sacar la mitad no tiene nada que ver con la raíz. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "373"
+}

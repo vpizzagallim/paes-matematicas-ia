@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Probabilidad y estadística",
+ "tema": "Función de probabilidad con constante",
+ "gancho": "Encuentra la k 🔎",
+ "enunciado": "Una variable aleatoria $X$ toma los valores 1, 2, 3 y 4, con $P(X = x) = k \\cdot x$. ¿Cuál es $P(X \\geq 3)$?",
+ "alternativas": [
+  "$\\dfrac{7}{10}$",
+  "7",
+  "$\\dfrac{1}{2}$",
+  "$\\dfrac{3}{10}$"
+ ],
+ "valores": [
+  "7/10",
+  "7",
+  "1/2",
+  "3/10"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Las probabilidades suman 1: $$k(1 + 2 + 3 + 4) = 10k = 1 \\Rightarrow k = \\frac{1}{10}$$",
+  "$$P(X \\geq 3) = \\frac{3}{10} + \\frac{4}{10} = \\frac{7}{10}$$"
+ ],
+ "trampa": "Calcular $P(X \\leq 2)$ (D), suponer valores equiprobables (C), u olvidar la $k$ (B).",
+ "clave": "En toda función de probabilidad, la <b>suma</b> de todas las probabilidades es 1.",
+ "verificacion": "k = symbols('k'); kv = solve(Eq(sum(k*x for x in range(1, 5)), 1), k)[0]; respuesta = kv*3 + kv*4",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Suma igual a uno",
+     "$10k = 1 \\Rightarrow k = \\dfrac{1}{10}$"
+    ],
+    "voz": "Las cuatro probabilidades deben sumar uno: k más dos k más tres k más cuatro k es diez k. Entonces k es un décimo."
+   },
+   {
+    "lineas": [
+     "Tres o cuatro",
+     "$\\dfrac{3}{10} + \\dfrac{4}{10} = \\dfrac{7}{10}$"
+    ],
+    "voz": "Mayor o igual a tres es tres décimos más cuatro décimos: siete décimos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: siete décimos. Cuando aparece una constante desconocida, usa que todas las probabilidades suman uno. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "447"
+}

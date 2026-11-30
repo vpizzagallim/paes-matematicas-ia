@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Álgebra y funciones",
+ "tema": "Comparación de funciones afines: planes de gimnasio",
+ "gancho": "¿Qué gimnasio conviene? 🏋️",
+ "enunciado": "El gimnasio A cobra <b>\\$30.000</b> de matrícula y <b>\\$18.000</b> mensuales. El gimnasio B no cobra matrícula y cuesta <b>\\$23.000</b> mensuales. ¿Desde cuántos meses completos el gimnasio A resulta <b>más barato</b>?",
+ "alternativas": [
+  "5",
+  "7",
+  "2",
+  "6"
+ ],
+ "valores": [
+  "5",
+  "7",
+  "2",
+  "6"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "Costos en $m$ meses: $$A = 30.000 + 18.000m \\qquad B = 23.000m$$",
+  "A es más barato si $$30.000 + 18.000m < 23.000m \\ \\Rightarrow\\ m > 6$$ El primer entero es 7."
+ ],
+ "trampa": "Quedarse con el empate en 6 meses (D), o dividir la matrícula por la mensualidad, $30.000 : 18.000$ (C).",
+ "clave": "Para comparar dos planes, plantea la <b>inecuación</b> y revisa si el empate cuenta o no.",
+ "verificacion": "m = 1\nwhile not (30000 + 18000*m < 23000*m): m += 1\nrespuesta = Integer(m)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Planteamos",
+     "$30.000 + 18.000m < 23.000m$"
+    ],
+    "voz": "El gimnasio A cuesta treinta mil más dieciocho mil por mes. El B, veintitrés mil por mes."
+   },
+   {
+    "lineas": [
+     "Resolvemos",
+     "$30.000 < 5.000m \\Rightarrow m > 6$"
+    ],
+    "voz": "Treinta mil es menor que cinco mil m, o sea, m mayor que seis. En el mes seis empatan."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: siete meses. En el mes seis los dos cuestan lo mismo. Para que A sea más barato, tienes que pasar el empate. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "427"
+}

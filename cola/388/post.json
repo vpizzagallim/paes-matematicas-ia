@@ -1,0 +1,39 @@
+{
+ "formato": "dato",
+ "musica": "rock",
+ "texto_post": "💡 La pendiente de una recta con dos puntos, sin enredarte 📈 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #FuncionLineal #TipsPAES",
+ "pizarra_dato": {
+  "cartel": "💡 DATO PAES",
+  "subtitulo": "Pendiente con dos puntos",
+  "intro_voz": "Dato PAES: cómo sacar la pendiente de una recta con dos puntos.",
+  "titulo": "Pendiente",
+  "pasos": [
+   {
+    "lineas": [
+     "Diferencia de y sobre diferencia de x",
+     "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$"
+    ],
+    "voz": "La pendiente es la diferencia de las ye dividida por la diferencia de las equis."
+   },
+   {
+    "lineas": [
+     "Ejemplo: (1, 3) y (4, 9)",
+     "$m = \\dfrac{9 - 3}{4 - 1} = 2$"
+    ],
+    "voz": "Con los puntos uno tres y cuatro nueve: nueve menos tres es seis, cuatro menos uno es tres. Pendiente dos."
+   },
+   {
+    "lineas": [
+     "Mismo orden arriba y abajo"
+    ],
+    "voz": "Ojo: si arriba restas el segundo menos el primero, abajo también."
+   }
+  ],
+  "remate": "Δy sobre Δx",
+  "cierre": {
+   "voz": "Diferencia de las ye sobre diferencia de las equis, siempre en el mismo orden."
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-04"
+}

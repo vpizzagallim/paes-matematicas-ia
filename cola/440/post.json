@@ -1,0 +1,83 @@
+{
+ "formato": "sketch",
+ "musica": "payaso",
+ "texto_post": "Benja llegó al paradero a las 8:05… y la micro pasa cada 12 minutos 🚌⏰ ¿Cuánto espera? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Micro #Tiempo",
+ "escenas": [
+  {
+   "fondo": "aula",
+   "personaje": "benja",
+   "expresion": "feliz",
+   "entrada": "caminando",
+   "voz": "Llegué al paradero. La micro pasa altiro, seguro.",
+   "efecto": "boing",
+   "t_efecto": 0.75
+  },
+  {
+   "fondo": "aula",
+   "personaje": "benja",
+   "expresion": "sorpresa",
+   "cartel": "🚌 Pasó a las 7:50<br>Pasa cada 12 minutos",
+   "efecto": "redoble",
+   "t_cartel": 0.1,
+   "dur_min": 2.4
+  },
+  {
+   "fondo": "aula",
+   "personaje": "benja",
+   "expresion": "nervioso",
+   "voz": "¿Cuánto me queda esperando acá al sol?",
+   "efecto": "tictac"
+  },
+  {
+   "fondo": "aula",
+   "personaje": "profe",
+   "expresion": "feliz",
+   "entrada": "derecha",
+   "cartel": "¿Lo sacas en 15 segundos? 🧠",
+   "t_cartel": 0.9,
+   "y_cartel": 700,
+   "voz": "Cuenta de doce en doce desde las siete cincuenta, Benja."
+  }
+ ],
+ "problema": {
+  "nivel": "M1",
+  "enunciado": "Una micro pasó a las <b>7:50</b> y pasa cada <b>12 minutos</b>. Si Benja llega al paradero a las <b>8:05</b>, ¿cuántos minutos <b>espera</b> la siguiente?",
+  "alternativas": [
+   "9",
+   "3",
+   "12",
+   "15"
+  ],
+  "valores": [
+   "9",
+   "3",
+   "12",
+   "15"
+  ],
+  "correcta": 0,
+  "verificacion": "t = 7*60 + 50; llega = 8*60 + 5\nwhile t < llega: t += 12\nrespuesta = Integer(t - llega)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Horarios de la micro",
+      "$7{:}50 \\to 8{:}02 \\to 8{:}14$"
+     ],
+     "voz": "Desde las siete cincuenta, de doce en doce: ocho cero dos y ocho catorce."
+    },
+    {
+     "lineas": [
+      "Espera",
+      "$8{:}14 - 8{:}05 = 9 \\text{ min}$"
+     ],
+     "voz": "La de las ocho cero dos ya se fue. Espera hasta las ocho catorce: nueve minutos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta es la a: nueve minutos. Por tres minutos, Benja. Por tres minutos."
+   }
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-17"
+}

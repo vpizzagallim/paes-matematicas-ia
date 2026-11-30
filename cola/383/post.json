@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Geometría",
+ "tema": "Corona circular: la plaza con pileta",
+ "gancho": "Pasto alrededor de la pileta ⛲",
+ "enunciado": "Una plaza circular tiene <b>radio 10 m</b>. En su centro hay una pileta circular de <b>radio 6 m</b> y el resto se cubre con pasto. ¿Cuál es el <b>área con pasto</b>?",
+ "alternativas": [
+  "$16\\pi$ m²",
+  "$8\\pi$ m²",
+  "$136\\pi$ m²",
+  "$64\\pi$ m²"
+ ],
+ "valores": [
+  "16*pi",
+  "8*pi",
+  "136*pi",
+  "64*pi"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Área de toda la plaza: $$\\pi \\cdot 10^2 = 100\\pi$$",
+  "Se resta la pileta: $$100\\pi - \\pi \\cdot 6^2 = 64\\pi$$"
+ ],
+ "trampa": "Restar los radios antes de elevar, $(10 - 6)^2\\pi$ (A), o sumar las áreas (C).",
+ "clave": "Área de un anillo: $\\pi R^2 - \\pi r^2$. Se restan <b>áreas</b>, no radios.",
+ "verificacion": "R, r = 10, 6; respuesta = pi*R**2 - pi*r**2",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Círculo grande",
+     "$\\pi \\cdot 10^2 = 100\\pi$"
+    ],
+    "voz": "El área de toda la plaza es pi por diez al cuadrado: cien pi."
+   },
+   {
+    "lineas": [
+     "Le quitamos la pileta",
+     "$100\\pi - 36\\pi = 64\\pi$"
+    ],
+    "voz": "La pileta ocupa pi por seis al cuadrado, treinta y seis pi. Restamos: sesenta y cuatro pi metros cuadrados."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: sesenta y cuatro pi metros cuadrados. Para un anillo, resta las áreas completas, no los radios. Diez menos seis, al cuadrado, da dieciséis pi, y eso es mucho menos pasto del real. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "383"
+}

@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Álgebra y funciones",
+ "tema": "Valorización de expresiones con negativos",
+ "gancho": "Ojo con los signos ➖",
+ "enunciado": "Si $a = -2$ y $b = 3$, ¿cuál es el valor de $$a^2 - 2ab + b$$?",
+ "alternativas": [
+  "11",
+  "−5",
+  "−13",
+  "19"
+ ],
+ "valores": [
+  "11",
+  "-5",
+  "-13",
+  "19"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Se reemplaza con paréntesis: $$(-2)^2 - 2(-2)(3) + 3$$",
+  "Se calcula: $$4 + 12 + 3 = 19$$"
+ ],
+ "trampa": "Calcular $(-2)^2$ como $-4$ (A), o equivocarse con el signo de $-2ab$ (B).",
+ "clave": "Al reemplazar un número negativo, ponlo <b>siempre entre paréntesis</b>.",
+ "verificacion": "a, b = -2, 3; respuesta = Integer(a**2 - 2*a*b + b)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Con paréntesis",
+     "$(-2)^2 - 2(-2)(3) + 3$"
+    ],
+    "voz": "Reemplazamos a por menos dos, siempre entre paréntesis."
+   },
+   {
+    "lineas": [
+     "Calculamos",
+     "$4 + 12 + 3 = 19$"
+    ],
+    "voz": "Menos dos al cuadrado es cuatro. Menos dos por menos dos por tres es más doce. Más tres: diecinueve."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: diecinueve. Con negativos, el paréntesis te salva: menos dos al cuadrado es cuatro, no menos cuatro. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "374"
+}

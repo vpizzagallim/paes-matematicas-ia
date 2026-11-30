@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Álgebra y funciones",
+ "tema": "Ecuación lineal: arriendo de bicicleta",
+ "gancho": "Pedaleando por la ciudad 🚲",
+ "enunciado": "Arrendar una bicicleta pública cuesta <b>\\$500</b> por desbloquearla más <b>\\$120</b> por minuto. Si Tomás pagó <b>\\$3.620</b>, ¿cuántos minutos la usó?",
+ "alternativas": [
+  "≈ 30,2",
+  "31",
+  "≈ 34,3",
+  "26"
+ ],
+ "valores": [
+  "181/6",
+  "31",
+  "103/3",
+  "26"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Si $m$ son los minutos: $$500 + 120m = 3.620$$",
+  "$$120m = 3.120 \\ \\Rightarrow\\ m = 26$$"
+ ],
+ "trampa": "Dividir el total por 120 sin restar el desbloqueo (A), o sumar los \\$500 en vez de restarlos (C).",
+ "clave": "En un cobro <b>fijo + variable</b>, primero se descuenta el cargo fijo y luego se divide por la tarifa.",
+ "verificacion": "m = symbols('m'); respuesta = solve(Eq(500 + 120*m, 3620), m)[0]",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Planteamos",
+     "$500 + 120m = 3.620$"
+    ],
+    "voz": "Quinientos fijos más ciento veinte por minuto da tres mil seiscientos veinte."
+   },
+   {
+    "lineas": [
+     "Despejamos",
+     "$120m = 3.120 \\Rightarrow m = 26$"
+    ],
+    "voz": "Restamos quinientos: tres mil ciento veinte. Dividido en ciento veinte: veintiséis minutos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: veintiséis minutos. Primero saca el cobro fijo y después divide por la tarifa. Si te da un decimal raro, revisa el planteamiento. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "442"
+}

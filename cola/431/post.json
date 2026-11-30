@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Probabilidad y estadística",
+ "tema": "Mediana en diagrama de tallo y hojas",
+ "gancho": "Tallo y hojas 🌱",
+ "enunciado": "Los puntajes de 9 estudiantes en un control se muestran en un diagrama de tallo y hojas (4 | 2 significa 42):<br><b>4 | 2 5 5 8</b><br><b>5 | 0 3 7</b><br><b>6 | 1 4</b><br>¿Cuál es la <b>mediana</b>?",
+ "alternativas": [
+  "50",
+  "22",
+  "45",
+  "53"
+ ],
+ "valores": [
+  "50",
+  "22",
+  "45",
+  "53"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Los datos ordenados son: $$42, 45, 45, 48, 50, 53, 57, 61, 64$$",
+  "Con 9 datos, la mediana es el 5.º: $$50$$"
+ ],
+ "trampa": "Confundir la mediana con la moda (C), o calcular el rango (B).",
+ "clave": "En un tallo y hojas los datos ya están <b>ordenados</b>: la mediana es el dato central.",
+ "verificacion": "d = [42, 45, 45, 48, 50, 53, 57, 61, 64]; respuesta = Integer(sorted(d)[len(d)//2])",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Leemos los datos",
+     "$42, 45, 45, 48, 50, \\ldots$"
+    ],
+    "voz": "Cada hoja junto a su tallo forma un dato: cuarenta y dos, cuarenta y cinco, y así. Son nueve datos, ya ordenados."
+   },
+   {
+    "lineas": [
+     "El del centro",
+     "$\\text{quinto dato} = 50$"
+    ],
+    "voz": "Con nueve datos, la mediana es el quinto: cincuenta."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: cincuenta puntos. En el tallo y hojas los datos ya vienen ordenados. Solo cuenta hasta el centro, y no confundas la mediana con la moda, que es cuarenta y cinco. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "431"
+}

@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Números",
+ "tema": "Capitalización semestral",
+ "gancho": "Tu depósito crece 🏦",
+ "enunciado": "Se depositan <b>\\$2.000.000</b> en un banco a un interés compuesto del <b>3% semestral</b>. ¿Cuánto dinero habrá al cabo de <b>1 año</b>, sin retiros?",
+ "alternativas": [
+  "\\$2.360.000",
+  "\\$2.060.000",
+  "\\$2.121.800",
+  "\\$2.120.000"
+ ],
+ "valores": [
+  "2360000",
+  "2060000",
+  "2121800",
+  "2120000"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Un año tiene <b>2 semestres</b>, así que el interés se capitaliza 2 veces.",
+  "$$2.000.000 \\cdot 1{,}03^2 = 2.121.800$$"
+ ],
+ "trampa": "Calcular con interés simple, $2.000.000 \\cdot 1{,}06$ (D), o aplicar un solo semestre (B).",
+ "clave": "Interés compuesto: $C_f = C_0 (1 + i)^n$, donde $n$ es el número de <b>períodos</b> de la tasa.",
+ "verificacion": "C0, i, n = 2000000, Rational(3, 100), 2; respuesta = C0*(1 + i)**n",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Períodos",
+     "$1 \\text{ año} = 2 \\text{ semestres}$"
+    ],
+    "voz": "La tasa es semestral, y un año tiene dos semestres."
+   },
+   {
+    "lineas": [
+     "Capital final",
+     "$2.000.000 \\cdot 1{,}03^2$"
+    ],
+    "voz": "Dos millones por uno coma cero tres al cuadrado da dos millones ciento veintiún mil ochocientos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: dos millones ciento veintiún mil ochocientos pesos. En interés compuesto, el segundo semestre gana interés también sobre el interés del primero. Por eso supera los dos millones ciento veinte mil del interés simple. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "386"
+}

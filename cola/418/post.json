@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Números",
+ "tema": "División de decimales: botellas de agua",
+ "gancho": "Llenando botellas 💧",
+ "enunciado": "Una familia reparte <b>12 litros</b> de agua de un bidón en botellas de <b>1,5 litros</b>. ¿Cuántas botellas llena completamente?",
+ "alternativas": [
+  "80",
+  "8",
+  "18",
+  "10,5"
+ ],
+ "valores": [
+  "80",
+  "8",
+  "18",
+  "21/2"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "Se divide el total por la capacidad: $$12 : 1{,}5$$",
+  "Amplificando por 10: $$120 : 15 = 8$$"
+ ],
+ "trampa": "Multiplicar en vez de dividir (C), correr mal la coma (A) o restar $12 - 1{,}5$ (D).",
+ "clave": "Para dividir por un decimal, amplifica ambos números por 10, 100… hasta que el divisor sea entero.",
+ "verificacion": "respuesta = Integer(12) / Rational(3, 2)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Dividimos",
+     "$12 : 1{,}5$"
+    ],
+    "voz": "Hay que ver cuántas veces cabe uno coma cinco en doce."
+   },
+   {
+    "lineas": [
+     "Sin la coma",
+     "$120 : 15 = 8$"
+    ],
+    "voz": "Multiplicamos ambos por diez: ciento veinte dividido en quince da ocho."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: ocho botellas. Para dividir por un decimal, amplifica los dos números por diez y la coma desaparece. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "418"
+}

@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Álgebra y funciones",
+ "tema": "Pendiente desde la ecuación general",
+ "gancho": "Despeja la y ✏️",
+ "enunciado": "¿Cuál es la <b>pendiente</b> de la recta $3x - 2y + 8 = 0$?",
+ "alternativas": [
+  "$-\\dfrac{3}{2}$",
+  "$\\dfrac{3}{2}$",
+  "4",
+  "3"
+ ],
+ "valores": [
+  "-3/2",
+  "3/2",
+  "4",
+  "3"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "Se despeja $y$: $$2y = 3x + 8$$",
+  "$$y = \\frac{3}{2}x + 4$$ La pendiente es el coeficiente de $x$: $\\dfrac{3}{2}$."
+ ],
+ "trampa": "Tomar el coeficiente de $x$ sin despejar (D), equivocar el signo (A), o confundir con el coeficiente de posición (C).",
+ "clave": "En $ax + by + c = 0$, la pendiente es $m = -\\dfrac{a}{b}$.",
+ "verificacion": "x, y = symbols('x y'); recta = solve(Eq(3*x - 2*y + 8, 0), y)[0]; respuesta = diff(recta, x)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Despejamos y",
+     "$2y = 3x + 8$"
+    ],
+    "voz": "Pasamos el menos dos y al otro lado: dos y es igual a tres equis más ocho."
+   },
+   {
+    "lineas": [
+     "Forma principal",
+     "$y = \\dfrac{3}{2}x + 4$"
+    ],
+    "voz": "Dividimos por dos: la pendiente es tres medios y el coeficiente de posición es cuatro."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: tres medios. La pendiente se lee solo cuando la y está sola. Atajo: menos a sobre be, menos tres sobre menos dos. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "417"
+}

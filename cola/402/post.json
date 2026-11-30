@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Números",
+ "tema": "Producto de raíces: área de un rectángulo",
+ "gancho": "Raíces que se multiplican ✖️",
+ "enunciado": "Un rectángulo mide $\\sqrt{12}$ cm de largo y $\\sqrt{3}$ cm de ancho. ¿Cuál es su <b>área</b>?",
+ "alternativas": [
+  "$2\\sqrt{3}$ cm²",
+  "$\\sqrt{15}$ cm²",
+  "36 cm²",
+  "6 cm²"
+ ],
+ "valores": [
+  "2*sqrt(3)",
+  "sqrt(15)",
+  "36",
+  "6"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Raíces del mismo índice se multiplican por dentro: $$\\sqrt{12} \\cdot \\sqrt{3} = \\sqrt{36}$$",
+  "Y $$\\sqrt{36} = 6$$"
+ ],
+ "trampa": "Sumar los números de adentro, $\\sqrt{12 + 3}$ (B), u olvidar sacar la raíz al final (C).",
+ "clave": "$\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}$, pero $\\sqrt{a} + \\sqrt{b} \\ne \\sqrt{a + b}$.",
+ "verificacion": "respuesta = sqrt(12)*sqrt(3)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Multiplicamos por dentro",
+     "$\\sqrt{12} \\cdot \\sqrt{3} = \\sqrt{36}$"
+    ],
+    "voz": "El área es largo por ancho. Raíz de doce por raíz de tres es raíz de treinta y seis."
+   },
+   {
+    "lineas": [
+     "Sacamos la raíz",
+     "$\\sqrt{36} = 6$"
+    ],
+    "voz": "Y raíz de treinta y seis es seis."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: seis centímetros cuadrados. Las raíces del mismo índice se multiplican por dentro. Con la suma no pasa lo mismo. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "402"
+}

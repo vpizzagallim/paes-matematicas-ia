@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Probabilidad y estadística",
+ "tema": "Promedio con transformación lineal: puntaje a nota",
+ "gancho": "De puntaje a nota 📝",
+ "enunciado": "En una prueba, el promedio del curso fue <b>42 puntos</b>. Cada puntaje $p$ se transforma en nota con la fórmula $$N = \\dfrac{p}{10} + 1$$ ¿Cuál es el <b>promedio de las notas</b> del curso?",
+ "alternativas": [
+  "4,3",
+  "4,2",
+  "5,2",
+  "7"
+ ],
+ "valores": [
+  "43/10",
+  "21/5",
+  "26/5",
+  "7"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Cada nota se obtiene dividiendo por 10 y sumando 1.",
+  "El promedio sufre la misma transformación: $$\\frac{42}{10} + 1 = 5{,}2$$"
+ ],
+ "trampa": "Olvidar sumar 1 (B), o sumar antes de dividir, $\\dfrac{42 + 1}{10}$ (A).",
+ "clave": "Si a cada dato se le aplica $a \\cdot x + b$, el promedio también queda $a \\cdot \\bar{x} + b$.",
+ "verificacion": "p = symbols('p'); N = p/10 + 1; respuesta = N.subs(p, 42)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Fórmula de cada nota",
+     "$N = \\dfrac{p}{10} + 1$"
+    ],
+    "voz": "Cada nota se obtiene dividiendo el puntaje por diez y sumando uno."
+   },
+   {
+    "lineas": [
+     "Se aplica al promedio",
+     "$\\dfrac{42}{10} + 1 = 5{,}2$"
+    ],
+    "voz": "El promedio cambia igual: cuarenta y dos dividido en diez es cuatro coma dos, más uno, cinco coma dos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: cinco coma dos. Si a todos los datos los multiplicas y les sumas algo, el promedio sufre exactamente la misma operación. No hace falta calcular nota por nota. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "385"
+}

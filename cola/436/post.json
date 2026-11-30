@@ -1,0 +1,40 @@
+{
+ "formato": "dato",
+ "musica": "rock",
+ "texto_post": "💡 Racionalizar en 20 segundos: sacar la raíz del denominador ✨ Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Raices #TipsPAES",
+ "pizarra_dato": {
+  "cartel": "💡 DATO PAES",
+  "subtitulo": "Racionalizar",
+  "intro_voz": "Dato PAES: cómo racionalizar, o sea, sacar la raíz del denominador.",
+  "titulo": "Racionalizar",
+  "pasos": [
+   {
+    "lineas": [
+     "Amplifica por la misma raíz",
+     "$\\dfrac{1}{\\sqrt{2}} \\cdot \\dfrac{\\sqrt{2}}{\\sqrt{2}}$"
+    ],
+    "voz": "Multiplica arriba y abajo por la misma raíz que está en el denominador."
+   },
+   {
+    "lineas": [
+     "Abajo queda un entero",
+     "$= \\dfrac{\\sqrt{2}}{2}$"
+    ],
+    "voz": "Raíz de dos por raíz de dos es dos. Queda raíz de dos sobre dos."
+   },
+   {
+    "lineas": [
+     "Otro ejemplo",
+     "$\\dfrac{6}{\\sqrt{3}} = \\dfrac{6\\sqrt{3}}{3} = 2\\sqrt{3}$"
+    ],
+    "voz": "Seis sobre raíz de tres es seis raíz de tres sobre tres: dos raíz de tres."
+   }
+  ],
+  "remate": "Amplifica por la raíz",
+  "cierre": {
+   "voz": "Si una alternativa tiene la raíz abajo y otra arriba, pueden ser la misma. Racionaliza y compara."
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-16"
+}

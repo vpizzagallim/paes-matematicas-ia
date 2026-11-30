@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Álgebra y funciones",
+ "tema": "Rectas coincidentes",
+ "gancho": "Dos rectas, una sola 🟰",
+ "enunciado": "¿Para qué valor de $k$ las rectas $2x + 3y = 6$ y $4x + ky = 12$ son <b>coincidentes</b>?",
+ "alternativas": [
+  "$-\\dfrac{8}{3}$",
+  "12",
+  "6",
+  "3"
+ ],
+ "valores": [
+  "-8/3",
+  "12",
+  "6",
+  "3"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Son coincidentes si una ecuación es múltiplo de la otra. Como $4 = 2 \\cdot 2$ y $12 = 2 \\cdot 6$, el factor es 2.",
+  "$$k = 2 \\cdot 3 = 6$$"
+ ],
+ "trampa": "Copiar el coeficiente sin multiplicar (D), o confundir con perpendiculares, $2 \\cdot 4 + 3k = 0$ (A).",
+ "clave": "Rectas coincidentes: coeficientes <b>proporcionales</b>, $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} = \\dfrac{c_1}{c_2}$.",
+ "verificacion": "k = symbols('k'); respuesta = solve(Eq(Rational(2, 4), 3/k), k)[0]; assert Rational(6, 12) == Rational(2, 4)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Buscamos el factor",
+     "$4 = 2 \\cdot 2,\\quad 12 = 2 \\cdot 6$"
+    ],
+    "voz": "Para ser la misma recta, la segunda ecuación debe ser la primera multiplicada por un número. Ese número es dos."
+   },
+   {
+    "lineas": [
+     "Aplicamos",
+     "$k = 2 \\cdot 3 = 6$"
+    ],
+    "voz": "Entonces k es dos por tres: seis."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: seis. Si todos los coeficientes son proporcionales, las dos ecuaciones describen la misma recta y hay infinitas soluciones. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "413"
+}

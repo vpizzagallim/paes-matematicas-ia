@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Probabilidad y estadística",
+ "tema": "Promedio al retirar un dato: el equipo de básquetbol",
+ "gancho": "Sale el más alto 🏀",
+ "enunciado": "Los <b>5 titulares</b> de un equipo de básquetbol tienen una estatura promedio de <b>1,80 m</b>. Si sale el más alto, que mide <b>1,96 m</b>, ¿cuál es la estatura promedio de los <b>4</b> que quedan?",
+ "alternativas": [
+  "1,88 m",
+  "1,408 m",
+  "1,76 m",
+  "1,80 m"
+ ],
+ "valores": [
+  "47/25",
+  "176/125",
+  "44/25",
+  "9/5"
+ ],
+ "correcta": 2,
+ "pasos": [
+  "Suma de las 5 estaturas: $$5 \\cdot 1{,}80 = 9{,}00$$",
+  "Sin el más alto: $$\\frac{9{,}00 - 1{,}96}{4} = 1{,}76$$"
+ ],
+ "trampa": "Creer que el promedio no cambia (D), o promediar 1,80 con 1,96 (A).",
+ "clave": "Para agregar o quitar datos, trabaja con la <b>suma total</b> y divide por la <b>nueva</b> cantidad.",
+ "verificacion": "n, m, x = 5, Rational(180, 100), Rational(196, 100); respuesta = (n*m - x)/(n - 1)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Suma de estaturas",
+     "$5 \\cdot 1{,}80 = 9{,}00$"
+    ],
+    "voz": "Si el promedio de cinco es uno coma ochenta, la suma de las estaturas es nueve metros."
+   },
+   {
+    "lineas": [
+     "Sin el más alto",
+     "$\\dfrac{9 - 1{,}96}{4} = 1{,}76$"
+    ],
+    "voz": "Restamos uno coma noventa y seis y dividimos entre los cuatro que quedan: uno coma setenta y seis."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la ce: uno coma setenta y seis metros. Para quitar o agregar un dato, trabaja con la suma total. Y divide por la nueva cantidad de datos, no por la original. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "446"
+}

@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Probabilidad y estadística",
+ "tema": "Varianza con tabla de frecuencias",
+ "gancho": "Libros en vacaciones 📚",
+ "enunciado": "En un grupo de 10 estudiantes, 3 leyeron <b>1 libro</b> en vacaciones, 4 leyeron <b>2</b> y 3 leyeron <b>3</b>. ¿Cuál es la <b>varianza</b> de la cantidad de libros leídos?",
+ "alternativas": [
+  "≈ 0,67",
+  "≈ 0,77",
+  "2",
+  "0,6"
+ ],
+ "valores": [
+  "2/3",
+  "sqrt(15)/5",
+  "2",
+  "3/5"
+ ],
+ "correcta": 3,
+ "pasos": [
+  "Media: $$\\frac{3 \\cdot 1 + 4 \\cdot 2 + 3 \\cdot 3}{10} = 2$$",
+  "Varianza: $$\\frac{3(1-2)^2 + 4 \\cdot 0 + 3(3-2)^2}{10} = 0{,}6$$"
+ ],
+ "trampa": "Dar la media (C), dividir por 9 (A), o dar la desviación estándar $\\sqrt{0{,}6}$ (B).",
+ "clave": "Varianza: promedio de los <b>cuadrados de las distancias</b> a la media, multiplicando cada una por su frecuencia.",
+ "verificacion": "datos = [1]*3 + [2]*4 + [3]*3; m = Rational(sum(datos), len(datos)); respuesta = Rational(sum((d - m)**2 for d in datos), len(datos))",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "La media",
+     "$\\bar{x} = \\dfrac{20}{10} = 2$"
+    ],
+    "voz": "En total se leyeron veinte libros entre diez estudiantes: la media es dos."
+   },
+   {
+    "lineas": [
+     "Distancias al cuadrado",
+     "$\\dfrac{3 \\cdot 1 + 3 \\cdot 1}{10} = 0{,}6$"
+    ],
+    "voz": "Seis estudiantes están a una unidad de la media, y cuatro justo en ella. Seis sobre diez: cero coma seis."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la de: cero coma seis. La varianza no es la desviación estándar: la desviación es su raíz. Fíjate cuál te piden. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "421"
+}

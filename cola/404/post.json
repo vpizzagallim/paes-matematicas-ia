@@ -1,0 +1,40 @@
+{
+ "formato": "dato",
+ "musica": "rock",
+ "texto_post": "💡 Subir 10% y después bajar 10% NO te deja igual 😱 Guárdalo 📌 #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #Porcentajes #TipsPAES",
+ "pizarra_dato": {
+  "cartel": "💡 DATO PAES",
+  "subtitulo": "Porcentajes sucesivos",
+  "intro_voz": "Dato PAES: subir diez por ciento y después bajar diez por ciento no te deja igual.",
+  "titulo": "Sucesivos",
+  "pasos": [
+   {
+    "lineas": [
+     "Subir 10%: por 1,1",
+     "$100 \\cdot 1{,}1 = 110$"
+    ],
+    "voz": "Subir un diez por ciento es multiplicar por uno coma uno. Cien pasa a ciento diez."
+   },
+   {
+    "lineas": [
+     "Bajar 10%: por 0,9",
+     "$110 \\cdot 0{,}9 = 99$"
+    ],
+    "voz": "Bajar un diez por ciento es multiplicar por cero coma nueve. Ciento diez pasa a noventa y nueve."
+   },
+   {
+    "lineas": [
+     "Se multiplican los factores",
+     "$1{,}1 \\cdot 0{,}9 = 0{,}99$"
+    ],
+    "voz": "En total se multiplicó por cero coma nueve nueve: bajó un uno por ciento."
+   }
+  ],
+  "remate": "Los % se multiplican",
+  "cierre": {
+   "voz": "Los porcentajes sucesivos se multiplican, no se suman ni se restan."
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-08"
+}

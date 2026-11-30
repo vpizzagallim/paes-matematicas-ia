@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Álgebra y funciones",
+ "tema": "Ecuación cuadrática: no dividir por x",
+ "gancho": "No pierdas una solución ⚠️",
+ "enunciado": "¿Cuáles son <b>todas</b> las soluciones de la ecuación $$x^2 = 5x$$?",
+ "alternativas": [
+  "$x = 0$ y $x = 5$",
+  "Solo $x = 0$",
+  "$x = -5$ y $x = 5$",
+  "Solo $x = 5$"
+ ],
+ "valores": [
+  "FiniteSet(0, 5)",
+  "FiniteSet(0)",
+  "FiniteSet(-5, 5)",
+  "FiniteSet(5)"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Se iguala a cero: $$x^2 - 5x = 0$$",
+  "Se factoriza: $$x(x - 5) = 0 \\ \\Rightarrow\\ x = 0 \\text{ o } x = 5$$"
+ ],
+ "trampa": "Dividir ambos lados por $x$ y perder la solución $x = 0$ (D), o creer que hay un $\\pm$ como en $x^2 = 25$ (C).",
+ "clave": "Nunca dividas por la incógnita: <b>iguala a cero y factoriza</b>.",
+ "verificacion": "x = symbols('x'); respuesta = FiniteSet(*solve(Eq(x**2, 5*x), x))",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Igualamos a cero",
+     "$x^2 - 5x = 0$"
+    ],
+    "voz": "Pasamos todo a un lado: x al cuadrado menos cinco x igual cero."
+   },
+   {
+    "lineas": [
+     "Factorizamos",
+     "$x(x - 5) = 0$"
+    ],
+    "voz": "Factor común x. Un producto es cero si uno de los factores es cero: x igual cero o x igual cinco."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: x igual cero y x igual cinco. Si divides por x, se te escapa la solución cero. Iguala a cero y factoriza. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "419"
+}

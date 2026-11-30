@@ -1,0 +1,83 @@
+{
+ "formato": "sketch",
+ "musica": "payaso",
+ "texto_post": "Benja trabaja de empaque en el súper para comprarse un celular 📱🛒 ¿Cuántos turnos le faltan? #PAES #PAES2027 #PAESMatematica #Matematica #Chile #ProfePi #TrabajoDeVerano #Porcentajes",
+ "escenas": [
+  {
+   "fondo": "aula",
+   "personaje": "benja",
+   "expresion": "feliz",
+   "entrada": "caminando",
+   "voz": "Conseguí pega de empaque en el súper. ¡Celular nuevo, allá voy!",
+   "efecto": "boing",
+   "t_efecto": 0.75
+  },
+  {
+   "fondo": "aula",
+   "personaje": "benja",
+   "expresion": "sorpresa",
+   "cartel": "📱 Celular: $90.000<br>💰 Ya tiene el 30%",
+   "efecto": "redoble",
+   "t_cartel": 0.1,
+   "dur_min": 2.4
+  },
+  {
+   "fondo": "aula",
+   "personaje": "benja",
+   "expresion": "nervioso",
+   "voz": "Saco tres mil quinientos en propinas por turno. ¿Cuántos turnos me faltan?",
+   "efecto": "tictac"
+  },
+  {
+   "fondo": "aula",
+   "personaje": "profe",
+   "expresion": "feliz",
+   "entrada": "derecha",
+   "cartel": "¿Lo sacas en 15 segundos? 🧠",
+   "t_cartel": 0.9,
+   "y_cartel": 700,
+   "voz": "Primero calcula lo que te falta, Benja. Después divides."
+  }
+ ],
+ "problema": {
+  "nivel": "M1",
+  "enunciado": "Un celular cuesta <b>\\$90.000</b> y Benja ya tiene el <b>30%</b>. Si gana <b>\\$3.500</b> por turno, ¿cuál es la <b>menor</b> cantidad de turnos que necesita para juntar lo que le falta?",
+  "alternativas": [
+   "18",
+   "26",
+   "8",
+   "17"
+  ],
+  "valores": [
+   "18",
+   "26",
+   "8",
+   "17"
+  ],
+  "correcta": 0,
+  "verificacion": "falta = 90000 - Rational(30, 100)*90000; t = 0\nwhile t*3500 < falta: t += 1\nrespuesta = Integer(t)",
+  "pizarra": {
+   "pasos": [
+    {
+     "lineas": [
+      "Lo que le falta",
+      "$90.000 \\cdot 0{,}7 = 63.000$"
+     ],
+     "voz": "Si ya tiene el treinta por ciento, le falta el setenta: sesenta y tres mil pesos."
+    },
+    {
+     "lineas": [
+      "Turnos",
+      "$63.000 \\div 3.500 = 18$"
+     ],
+     "voz": "Sesenta y tres mil dividido en tres mil quinientos: dieciocho turnos justos."
+    }
+   ],
+   "cierre": {
+    "voz": "La respuesta es la a: dieciocho turnos. Si divides el precio completo, te sobran como ocho turnos de trabajo."
+   }
+  }
+ },
+ "tipo": "especial",
+ "uid": "s1130-11"
+}

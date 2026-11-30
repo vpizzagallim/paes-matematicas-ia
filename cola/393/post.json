@@ -1,0 +1,49 @@
+{
+ "nivel": "M1",
+ "eje": "Probabilidad y estadística",
+ "tema": "Probabilidad de al menos uno: tres monedas",
+ "gancho": "¿Quién lava la loza? 🪙",
+ "enunciado": "Para decidir quién lava la loza, Tomás lanza <b>3 monedas</b>. Si sale <b>al menos una cara</b>, le toca a su hermana. ¿Cuál es la probabilidad de que le toque a su hermana?",
+ "alternativas": [
+  "$\\dfrac{1}{2}$",
+  "$\\dfrac{7}{8}$",
+  "$\\dfrac{1}{8}$",
+  "$\\dfrac{3}{8}$"
+ ],
+ "valores": [
+  "1/2",
+  "7/8",
+  "1/8",
+  "3/8"
+ ],
+ "correcta": 1,
+ "pasos": [
+  "Lo contrario de «al menos una cara» es «ninguna cara»: $$\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$$",
+  "Por complemento: $$1 - \\frac{1}{8} = \\frac{7}{8}$$"
+ ],
+ "trampa": "Pensar que cada moneda da un $\\dfrac{1}{2}$ y quedarse con eso (A), o calcular «exactamente una cara» (D).",
+ "clave": "Para «al menos uno», calcula el <b>complemento</b>: $P = 1 - P(\\text{ninguno})$.",
+ "verificacion": "from itertools import product\ncasos = list(product('CS', repeat=3))\nrespuesta = Rational(sum(1 for c in casos if 'C' in c), len(casos))",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Lo contrario: ninguna cara",
+     "$\\left(\\dfrac{1}{2}\\right)^3 = \\dfrac{1}{8}$"
+    ],
+    "voz": "Lo contrario de al menos una cara es que salgan puros sellos: un medio al cubo, un octavo."
+   },
+   {
+    "lineas": [
+     "Restamos a uno",
+     "$1 - \\dfrac{1}{8} = \\dfrac{7}{8}$"
+    ],
+    "voz": "Entonces la probabilidad pedida es uno menos un octavo: siete octavos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la be: siete octavos. Cuando leas al menos uno, piensa en el contrario: ninguno. Es mucho más corto de calcular. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "393"
+}

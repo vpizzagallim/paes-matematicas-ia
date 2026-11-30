@@ -1,0 +1,49 @@
+{
+ "nivel": "M2",
+ "eje": "Probabilidad y estadística",
+ "tema": "Binomial: varianza",
+ "gancho": "Tiros libres 🏀",
+ "enunciado": "Una basquetbolista acierta cada tiro libre con probabilidad <b>0,7</b>, de forma independiente. Si lanza <b>20 tiros libres</b>, ¿cuál es la <b>varianza</b> de la cantidad de aciertos?",
+ "alternativas": [
+  "4,2",
+  "14",
+  "0,21",
+  "6"
+ ],
+ "valores": [
+  "21/5",
+  "14",
+  "21/100",
+  "6"
+ ],
+ "correcta": 0,
+ "pasos": [
+  "Es binomial con $n = 20$ y $p = 0{,}7$.",
+  "$$\\text{Var} = n \\cdot p \\cdot (1 - p) = 20 \\cdot 0{,}7 \\cdot 0{,}3 = 4{,}2$$"
+ ],
+ "trampa": "Dar la esperanza, $20 \\cdot 0{,}7$ (B), calcular $20 \\cdot 0{,}3$ (D), u olvidar multiplicar por $n$ (C).",
+ "clave": "Binomial: esperanza $n p$ y varianza $n p (1 - p)$.",
+ "verificacion": "n, p = 20, Rational(7, 10); respuesta = n*p*(1 - p)",
+ "pizarra": {
+  "pasos": [
+   {
+    "lineas": [
+     "Modelo binomial",
+     "$n = 20,\\ p = 0{,}7$"
+    ],
+    "voz": "Son veinte tiros independientes con la misma probabilidad: es una binomial."
+   },
+   {
+    "lineas": [
+     "Varianza",
+     "$20 \\cdot 0{,}7 \\cdot 0{,}3 = 4{,}2$"
+    ],
+    "voz": "La varianza es ene por pe por uno menos pe: veinte por cero coma siete por cero coma tres, cuatro coma dos."
+   }
+  ],
+  "cierre": {
+   "voz": "La respuesta correcta es la a: cuatro coma dos. No confundas: la esperanza es ene por pe, catorce aciertos. La varianza agrega el factor uno menos pe. Sigue a math paes punto c, ele."
+  }
+ },
+ "id": "443"
+}
